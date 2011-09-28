@@ -1,0 +1,23 @@
+##What is oak?
+
+Oak brings a **mind bending** approach to ASP.NET MVC.  It uses dynamic constructs that allow you to create web applications quickly (and under test).
+
+###Sample Project
+The best way to see oak in action is to run the sample project.  The sample project is called DynamicBlog.  
+To run sample:
+
+####Pre-reqs
+- download and install IIS Express (because it's awesome)
+- download and install ruby 1.9.2 (because it's awesome)
+- download source
+
+####Firing Up The Environment
+- open DynamicBlog.sln which is located in the DynamicBlog folder
+- if needed, change the web and app config files to map to your sql environment, the default connection string is: Data Source=(local);Initial Catalog=DynamicBlog;Integrated Security=true; **(you'll need to create a database called DynamicBlog...just the database)**
+- navigate to the DynamicBlog source code directory using a command prompt that supports ruby 
+- run the following ruby commands in order:
+    - rake _(this will build the solution)_
+    - rake server _(this command starts up IIS Express at port 3000)_
+    - rake tests _(this command will run all tests for the project and create your database)_
+    - rake sample _(this command will seed the dynamic blog with sample data)_
+    - open up your browser and navigate to http://localhost:3000/
