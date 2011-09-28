@@ -22,3 +22,16 @@ To run sample:
     - rake tests _(this command will run all tests for the project and create your database)_
     - rake sample _(this command will seed the dynamic blog with sample data)_
     - open up your browser and navigate to http://localhost:3000/
+
+###What's Next?
+Dynamic Blog will give you the lay of the land.  After that, you can dig into this stuff:
+
+- Installing oak and rake-dot-net for your project
+- Using rake-dot-net to deploy your application
+- Creating schema using Oak.Seed
+- Retrieving data using Massive.DynamicRepository
+- Adding validation using Oak.DynamicModel
+- Adding associations using Oak.DynamicModel
+- Creating sample data using Oak.Seed
+- Continuous deployment using specwatchr
+- Continuous testing using NSpec
