@@ -13,7 +13,8 @@ To run sample:
 
 ####Firing Up The Environment
 - open DynamicBlog.sln which is located in the DynamicBlog folder
-- if needed, change the web and app config files to map to your sql environment, the default connection string is: Data Source=(local);Initial Catalog=DynamicBlog;Integrated Security=true; **(you'll need to create a database called DynamicBlog...just the database)**
+- if needed, change the web and app config files to map to your sql environment, the default connection string is: Data Source=(local);Initial Catalog=DynamicBlog;Integrated Security=true; 
+- create a database called DynamicBlog...just the database
 - navigate to the DynamicBlog source code directory using a command prompt that supports ruby 
 - run the following ruby commands in order:
     - rake _(this will build the solution)_
