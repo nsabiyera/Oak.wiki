@@ -1,1 +1,1 @@
-Welcome to the Oak wiki!
+Oak brings a mind bending approach to web development in .Net.  It uses dynamic constructs that allow you to create web applications quickly (and under test).
