@@ -1,1 +1,18 @@
-When you have oak installed, a SeedController.cs file is added to your MVC application.  This give hook point gives rake-dot-net the ability to generate schema and sample data.
+When you have oak installed, a SeedController.cs file is added to your MVC application.  The SeedController exposes schema api's that can be executed via HTTP requests (http requests must come locally).  Rake-dot-net has commands built in that interact with these hook points.  **Executing the command rake reset will run the PurgeDb() and All() controller actions defined in SeedController**.
+
+    [LocalOnly]
+    public class SeedController : Controller
+    {
+        public ActionResult All()
+        {
+          //schema generate code goes here.  
+        }
+
+        [HttpPost]
+        public ActionResult PurgeDb()
+        {
+            Seed.PurgeDb();
+
+            return new EmptyResult();
+        }        
+    }
