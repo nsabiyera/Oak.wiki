@@ -33,7 +33,7 @@ Once you have defined the basic DynamicModel, you can add validation by adding t
     }
 
 
-By adding the `public IEnumerable<dynamic> Validates()` method your DynamicModel gets access to the following api:
+By adding the `public IEnumerable<dynamic> Validates()` method to your DynamicModel will get you access to the following api:
     
     dynamic blog = new Blog(new { Title = "Some Title" }); //DynamicModel must be assigned to dynamic
     blog.IsValid();  //this method will execute validation and either return true or false
