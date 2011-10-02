@@ -173,11 +173,8 @@ Here are the validation options that are currently available along with sample u
         public IEnumerable<dynamic> Validates()
         {
             yield return new Numericality("AveragePoints");
-
             yield return new Numericality("Age") { OnlyInteger = true };
-
             yield return new Numericality("HeightInInches") { GreaterThan = 60, LessThan = 72 };
-
             yield return new Numericality("WeightInPounds") { GreaterThanOrEqualTo = 185, LessThanOrEqualTo = 300 };
             yield return new Numericality("NumberOfFingers") { EqualTo = 10 };
             yield return new Numericality("LuckyEvenNumber") { Even = true };
@@ -187,5 +184,76 @@ Here are the validation options that are currently available along with sample u
 
 ####Presence
 
+    dynamic book = new Book();
+    book.IsValid(); //book will be invalid
+    book.Title = "Some Title";
+    book.Body = "Some Body";
+    book.IsValid(); //book will now be valid
+
+    public class Book : DynamicModel
+    {
+        public Book() : this(new { })
+        {
+
+        }
+
+        public Book(dynamic dto)
+        {
+            Init(dto);
+        }
+
+        public IEnumerable<dynamic> Validates()
+        {
+            yield return new Presence("Title");
+            yield return new Presence("Body");
+        }
+    }
+
 ####Uniqueness
+
+    //given    
+    Seed seed = new Seed();
+
+    seed.CreateTable("Users", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Email = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+    var userId = new { Email = "user@example.com" }.InsertInto("Users");
+
+    dynamic user = new User();
+    user.Email = "nottaken@example.com";
+    user.IsValid(); //this should be true
+    user.Email = "user@example.com";
+    user.IsValid(); //this should be false
     
+    public class Users : DynamicRepository
+    {
+        public Users()
+        {
+            Projection = d => new User(d);
+        }
+    }
+
+    public class User : DynamicModel
+    {
+        Users users;
+
+        public User() : this(new { })
+        {
+        }
+
+        public User(dynamic dto)
+        {
+            users = new Users();
+
+            Init(dto);
+        }
+
+        public IEnumerable<dynamic> Validates()
+        {
+            yield return new Uniqueness("Email", users);
+        }
+    }
+
+
