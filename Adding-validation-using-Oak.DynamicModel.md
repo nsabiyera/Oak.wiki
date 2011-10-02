@@ -73,6 +73,29 @@ Here are the validation options that are currently available along with sample u
 
 ####Confirmation
 
+    dynamic person = new Person();
+    person.Email = "user@example.com";
+    person.EmailConfirmation = "user@example.com";
+    person.IsValid(); //this will evaluate to true
+
+    public class Person : DynamicModel
+    {
+        public Person() : this(new { })
+        {
+        }
+
+        public Person(dynamic dto)
+        {
+            Init(dto);
+        }
+
+        public IEnumerable<dynamic> Validates()
+        {
+            yield return new Confirmation("Email"); //an EmailConfirmation property will get added for you
+        }
+    }
+  
+
 ####Exclusion
 
 ####Format
