@@ -16,3 +16,15 @@ When you have oak installed, a SeedController.cs file is added to your MVC appli
             return new EmptyResult();
         }        
     }
+
+Here are some sample Seed commands that you can use to generate schema:
+    public ActionResult CreateSampleTable()
+    {
+        Seed.CreateTable("SampleTable", new dynamic[] 
+        { 
+            new { Id = "uniqueidentifier", PrimaryKey = true },
+            new { Foo = "nvarchar(max)", Default = "Hello" },
+            new { Bar = "int", Nullable = false }
+        }).ExecuteNonQuery();
+    }
+        
