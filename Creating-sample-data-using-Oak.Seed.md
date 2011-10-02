@@ -1,1 +1,1 @@
-Creating sample data using Oak.Seed
+When you have oak installed, a SeedController.cs file is added to your MVC application. The SeedController exposes schema api's that can be executed via HTTP requests (http requests must come locally). Rake-dot-net has commands built in that interact with these hook points. Executing the command rake sample will run PurgeDb(), All(), SampleEntries() controller actions defined in SeedController.
