@@ -12,4 +12,8 @@ This page will step you though how to get oak, rake and nspec tests running for 
 8. In your test project, add a reference to your web project, System.Web (4.0), and System.Web.Mvc (3.0)
 9. We need to also ensure that internal classes you define are visible across your projects, in your web application, under the Properties folder there is an AssemblyInfo.cs file.  Add the following line to it: [assembly: InternalsVisibleTo("YOURTESTPROJECT")]
 10. Under the Properties folder in your test project, there is an AssemblyInfor.cs file.  Add the following line to it: [assembly:InternalsVisibleTo("YOURWEBPROJECT")]
-11. When you installed rake-dot-net, a dev.yml file was added in the solution directory.  Open it up and 
+11. When you installed rake-dot-net, a dev.yml file was added in the solution directory.  Open it up and update the entries for your application: solution name, mvc project directory, test dll, and iis express install location [sample dev.yml file](https://github.com/amirrajan/Oak/blob/master/DynamicBlog/dev.yml)
+12. Start command prompt with ruby and navigate to your solution directory
+13. Run the following command: rake _(this will build your mvc application and deploy to a directory)_
+14. Run the following command: rake server _(this will start up iis express)_
+15. Run the following command: rake tests _(this will run all nspec tests)_
