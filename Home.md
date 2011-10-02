@@ -27,7 +27,6 @@ To run sample:
 Dynamic Blog will give you the lay of the land.  After that, you can dig into this stuff:
 
 - Using oak and rake-dot-net for Your Project
-- Using rake-dot-net to deploy your application
 - Creating schema using Oak.Seed
 - Retrieving data using Massive.DynamicRepository
 - Adding validation using Oak.DynamicModel
