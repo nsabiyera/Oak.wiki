@@ -17,7 +17,7 @@ When you have oak installed, a SeedController.cs file is added to your MVC appli
         }        
     }
 
-Here are some sample Seed commands that you can use to generate schema:
+Here is an example of creating a table that has a unique identifier as a primary key:
     
     public ActionResult All()
     {
@@ -28,7 +28,9 @@ Here are some sample Seed commands that you can use to generate schema:
             new { Bar = "int", Nullable = false }
         }).ExecuteNonQuery();
     }
-        
+
+Here is an example of creating a table that has a an auto increment primary key:        
+
     public ActionResult All()
     {
         Seed.CreateTable("AnotherSampleTable", new dynamic[] 
