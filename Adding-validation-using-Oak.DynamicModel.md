@@ -117,6 +117,25 @@ Here are the validation options that are currently available along with sample u
 
 ####Format
 
+    dynamic product = new Product();
+    product.Code = "ABD";
+    product.IsValid(); //this will evaluate to true
+    product.Code = "1121212";
+    product.IsValid(); //this will evaluate to false
+    
+    public class Product : DynamicModel
+    {
+        public Product()
+        {
+            Init();
+        }
+
+        public IEnumerable<dynamic> Validates()
+        {
+            yield return new Format("Code") { With = @"\A[a-zA-z]+\z" };
+        }
+    }
+
 ####Inclusion
 
 ####Numericality
