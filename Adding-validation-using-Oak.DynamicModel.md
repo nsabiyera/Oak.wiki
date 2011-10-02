@@ -98,6 +98,23 @@ Here are the validation options that are currently available along with sample u
 
 ####Exclusion
 
+    dynamic registration = new Registration();
+    registration.UserName = "admin";
+    registration.IsValid(); //this will be false
+
+    public class Registration : DynamicModel
+    {
+        public Registration()
+        {
+            Init();
+        }
+
+        public IEnumerable<dynamic> Validates()
+        {
+            yield return new Exclusion("UserName") { In = new[] { "admin", "administrator" } };
+        }
+    }
+
 ####Format
 
 ####Inclusion
