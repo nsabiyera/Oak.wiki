@@ -39,3 +39,11 @@ Here is an example of creating a table that has a an auto increment primary key:
             new { Foo = "nvarchar(max)", Default = "Hello", Nullable = false },
         }).ExecuteNonQuery();
     }
+
+Here is how you can add columns to an existing table:
+
+    Seed.AddColumns("SampleTable", new dynamic[] 
+    {
+        new { AnotherColumn = "bigint" },
+        new { YetAnotherColumn = "nvarchar(max)" }
+    }).ExecuteNonQuery();
