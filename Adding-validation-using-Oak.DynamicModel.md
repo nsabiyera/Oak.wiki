@@ -40,4 +40,48 @@ By adding the `public IEnumerable<dynamic> Validates()` method to your DynamicMo
     blog.FirstError();  //this method will return a string with the first error
     blog.Errors();  //returns a List<KeyValuePair<string, string>> of all errors
     blog.IsPropertyValid("Title"); //returns true of false for a single property
+
+###Validation Options
+Here are the validation options that are currently available along with sample usage.
+
+####Acceptance
+ 
+    dynamic legalDocument = new LegalDocument();
+    legalDocument = new LegalDocument();
+    legalDocument.TermsOfService = true;
+    legalDocument.TypedOutAcceptance = "I Agree";
+    legalDocument.IsValid(); //this will evaluate to true
+
+    public class LegalDocument : DynamicModel
+    {
+        public LegalDocument()
+        {
+            Init();
+        }
+
+        public IEnumerable<dynamic> Validates()
+        {
+            yield return new Acceptance("TermsOfService");
+
+            yield return new Acceptance("TypedOutAcceptance")
+            {
+                Accept = "I Agree",
+                ErrorMessage = "You have not typed out the acceptance. Type I Accept."
+            };
+        }
+    }
+
+####Confirmation
+
+####Exclusion
+
+####Format
+
+####Inclusion
+
+####Numericality
+
+####Presence
+
+####Uniqueness
     
