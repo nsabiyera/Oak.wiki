@@ -9,7 +9,7 @@ To run sample:
 ####Pre-reqs
 - [download and install IIS Express](http://www.microsoft.com/download/en/details.aspx?id=1038)
 - [download and install ruby 1.9.2](http://rubyinstaller.org/downloads/)
-- download source
+- [download source](https://github.com/amirrajan/Oak/archives/master)
 
 ####Firing Up The Environment
 - open DynamicBlog.sln which is located in the DynamicBlog folder
