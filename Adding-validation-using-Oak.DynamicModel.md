@@ -138,6 +138,25 @@ Here are the validation options that are currently available along with sample u
 
 ####Inclusion
 
+    dynamic coffee = new Coffee();
+    coffee.Size = "small";
+    coffee.IsValid(); //this will evaluate to true
+    coffee.Size = "tall";
+    coffee.IsValid(); //this will evaluate to false
+    
+    public class Coffee : DynamicModel
+    {
+        public Coffee()
+        {
+            Init();
+        }
+
+        public IEnumerable<dynamic> Validates()
+        {
+            yield return new Inclusion("Size") { In = new[] { "small", "medium", "large" } };
+        }
+    }
+
 ####Numericality
 
 ####Presence
