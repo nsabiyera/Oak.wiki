@@ -29,7 +29,7 @@ To run sample:
 Dynamic Blog will give you the lay of the land.  After that, you can dig into this stuff:
 
 - [Using oak and rake-dot-net for Your Project](https://github.com/amirrajan/Oak/wiki/Using-oak-and-rake-dot-net-for-Your-Project)
-- Creating schema using Oak.Seed
+- [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
 - Retrieving data using Massive.DynamicRepository
 - Adding validation using Oak.DynamicModel
 - Adding associations using Oak.DynamicModel
