@@ -16,7 +16,7 @@ To run sample:
 - if needed, change the web _(~/DynamicBlog/DynamicBlog/web.config)_ and app config _(~/DynamicBlog/DynamicBlog.Tests/app.config)_ files to map to your sql environment, the default connection string is: Data Source=(local);Initial Catalog=DynamicBlog;Integrated Security=true; 
 - create a database called DynamicBlog...just the database
 - open dev.yml _(~/DynamicBlog/dev.yml)_ and verify that the iis_express entry is mapped correctly _(the default entry assumes a 64bit install path)_
-- navigate to the DynamicBlog solution directory _(~/DynamicBlog) using a command prompt that supports ruby 
+- navigate to the DynamicBlog solution directory _(~/DynamicBlog)_ using a command prompt that supports ruby 
 - run the following ruby commands in order:
     - rake _(this will build the solution)_
     - rake server _(this command starts up IIS Express at port 3000)_
