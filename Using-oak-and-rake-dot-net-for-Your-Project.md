@@ -1,1 +1,15 @@
-todo
+##Installing oak, nspec and rake-dot-net
+
+This page will step you though how to get oak, rake and nspec tests running for your MVC application.  You will need a Visual Studio install that has [nuget](http://www.nuget.org).
+
+1. Open Visual Studio
+2. Create a new MVC 3 web application (make sure that when you create the project the "Create directory for solution" is checked). 
+3. Run the following command in the package manager console: install-package oak
+4. Run the following command in the package manager console: install-package rake-dot-net
+5. Add a .Net 4.0 class library to your solution and give it a name that ends in ".Tests" (eg. BlogWebsite.Tests)
+6. Select the class library you just created from the package manager console "Default project:" drop down
+7. Run the following command in the package manager console: install-package nspec
+8. In your test project, add a reference to your web project, System.Web (4.0), and System.Web.Mvc (3.0)
+9. We need to also ensure that internal classes you define are visible across your projects, in your web application, under the Properties folder there is an AssemblyInfo.cs file.  Add the following line to it: [assembly: InternalsVisibleTo("YOURTESTPROJECT")]
+10. Under the Properties folder in your test project, there is an AssemblyInfor.cs file.  Add the following line to it: [assembly:InternalsVisibleTo("YOURWEBPROJECT")]
+11. When you installed rake-dot-net, a dev.yml file was added in the solution directory.  Open it up and 
