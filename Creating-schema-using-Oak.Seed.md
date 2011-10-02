@@ -47,3 +47,15 @@ Here is how you can add columns to an existing table:
         new { AnotherColumn = "bigint" },
         new { YetAnotherColumn = "nvarchar(max)" }
     }).ExecuteNonQuery();
+
+For anything not directly supported by Seed, you can create an AdHoc change:
+
+    var reader = "select * from SampleTable".ExecuteReader();
+    while(reader.Read())
+    {
+        //additional processing
+    }
+
+    var name = "select top 1 name from sysobjects".ExecuteScalar() as string;
+
+    "drop table SampleTable".ExecuteNonQuery();
