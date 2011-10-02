@@ -40,6 +40,28 @@ Here is an example of creating a table that has a an auto increment primary key:
         }).ExecuteNonQuery();
     }
 
+Here is an example of two tables where one has a foreign key to another:
+
+    [HttpPost]
+    public ActionResult All()
+    {
+        Seed.CreateTable("Blogs", new dynamic[] 
+        {
+            new { Id = "int", Identity = true, PrimaryKey = "true" },
+            new { Title = "nvarchar(1000)" },
+            new { Body = "nvarchar(max)" }
+        }).ExecuteNonQuery();
+
+        Seed.CreateTable("Comments", new dynamic[] //created comments table and added sample data
+        {
+            new { Id = "int", Identity = true, PrimaryKey = "true" },
+            new { BlogId = "int", ForeignKey = "Blogs(Id)" },
+            new { Text = "nvarchar(max)" }
+        }).ExecuteNonQuery();
+
+        return new EmptyResult();
+    }
+
 Here is how you can add columns to an existing table:
 
     Seed.AddColumns("SampleTable", new dynamic[] 
