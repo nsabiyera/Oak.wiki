@@ -1,1 +1,1 @@
-Creating schema using Oak.Seed
+When you have oak installed, a SeedController.cs file is added to your MVC application.  This give hook point gives rake-dot-net the ability to generate schema and sample data.
