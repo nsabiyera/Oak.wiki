@@ -52,7 +52,7 @@ Here is an example of two tables where one has a foreign key to another:
             new { Body = "nvarchar(max)" }
         }).ExecuteNonQuery();
 
-        Seed.CreateTable("Comments", new dynamic[] //created comments table and added sample data
+        Seed.CreateTable("Comments", new dynamic[] 
         {
             new { Id = "int", Identity = true, PrimaryKey = "true" },
             new { BlogId = "int", ForeignKey = "Blogs(Id)" },
