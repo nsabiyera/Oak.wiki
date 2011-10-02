@@ -23,6 +23,7 @@ To run sample:
     - rake tests _(this command will run all tests for the project and create your database)_
     - rake sample _(this command will seed the dynamic blog with sample data)_
     - open up your browser and navigate to http://localhost:3000/
+- use the application, look at the test project, and all the implementation code
 
 ###What's Next?
 Dynamic Blog will give you the lay of the land.  After that, you can dig into this stuff:
