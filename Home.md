@@ -1,6 +1,6 @@
 ##What is oak?
 
-Oak brings a **mind bending** approach to ASP.NET MVC.  It uses dynamic constructs that allow you to create web applications quickly (and under test).
+Oak brings a different approach to ASP.NET MVC.  It uses dynamic constructs that allow you to create web applications quickly (and under test).
 
 ###Sample Project
 The best way to see oak in action is to run the sample project.  The sample project is called DynamicBlog.  
