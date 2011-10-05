@@ -79,3 +79,44 @@ Let's assume that a blog with Id **1** has a few comments:
     var newComment = blog.Comments().New(); //this method will create a comment associated with this blog
     var anotherNewComment = 
         blog.Comments().New(new { Text = "Some Value" }); //same thing except it sets properties too
+
+###Associations
+
+Here is a list of Associations supported by oak:
+
+####BelongsTo
+A comment belongs to a blog.
+#####Schema
+    seed.CreateTable("Blogs", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Title = "nvarchar(255)" },
+        new { Body = "nvarchar(max)" }
+    }).ExecuteNonQuery();
+
+    seed.CreateTable("Comments", new dynamic[] {
+         new { Id = "int", Identity = true, PrimaryKey = true },
+         new { BlogId = "int", ForeignKey = "Blogs(Id)" },
+         new { Text = "nvarchar(1000)" }
+    }).ExecuteNonQuery();
+#####Declaration
+    public class Comment : DynamicModel
+    {
+        Blogs blogs;
+
+        public Comment(dynamic dto)
+        {
+            blogs = new Blogs();
+
+            Init(dto);
+        }
+
+        public IEnumerable<dynamic> Associates()
+        {
+            yield return
+            new BelongsTo(blogs);
+        }
+    }
+#####Methods Available
+    Comments comments = new Comments();
+    var comment = comments.Single(/*some id*/);
+    var blog = comment.Blog(); //Blog method is added to Comment
