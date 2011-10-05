@@ -77,4 +77,5 @@ Let's assume that a blog with Id **1** has a few comments:
     blog.Comments(); //HasMany added a method Comments()
     blog.CommentsIds(); //HasMany added a method CommentIds() 
     var newComment = blog.Comments().New(); //this method will create a comment associated with this blog
-    var anotherNewComment = blog.Comments().New(new { Text = "Some Value" }); //same thing except it sets properties too
+    var anotherNewComment = 
+        blog.Comments().New(new { Text = "Some Value" }); //same thing except it sets properties too
