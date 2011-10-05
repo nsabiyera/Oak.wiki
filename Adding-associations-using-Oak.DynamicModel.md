@@ -180,6 +180,13 @@ An author has one profile.
         new { Name = "nvarchar(255)" }
     }).ExecuteNonQuery();
 
+    seed.CreateTable("Profiles", new dynamic[] 
+    {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { AuthorId = "int", ForeignKey = "Authors(Id)" },
+        new { Email = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
 ####Declaration
     public class Author : DynamicModel
     {
@@ -205,10 +212,20 @@ An author has one profile.
 An author has one profile.
 
 ####Schema
-    seed.CreateTable("Authors", new dynamic[] 
-    {
+    seed.CreateTable("Customers", new dynamic[] { 
         new { Id = "int", Identity = true, PrimaryKey = true },
         new { Name = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+    seed.CreateTable("Suppliers", new dynamic[] { 
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Name = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+    seed.CreateTable("DistributionChannels", new dynamic[] { 
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { CustomerId = "int", ForeignKey = "Customers(Id)" },
+        new { SupplierId = "int", ForeignKey = "Suppliers(Id)" }
     }).ExecuteNonQuery();
 
 ####Declaration
