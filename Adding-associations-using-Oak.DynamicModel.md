@@ -161,3 +161,12 @@ A user has many games through a library.
             yield return new HasManyThrough(repository: games, through: library);
         }
     }
+
+
+####Methods Available
+Let's assume that a blog with Id **1** has a few comments:
+
+    Users users = new Users();
+    dynamic user = users.Single(1);
+    user.Games();
+    user.GameIds();
