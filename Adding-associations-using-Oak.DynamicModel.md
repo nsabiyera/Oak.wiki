@@ -34,14 +34,12 @@ Once you have defined the basic DynamicModel, you can add associations by adding
 
 By adding the `public IEnumerable<dynamic> Associates()` method to your DynamicModel will get methods specific to the associations you declare.  
 
-
-
-###Associations
+##Associations
 Here is a list of Associations supported by oak:
 
-####HasMany
+###HasMany
 
-#####Schema
+####Schema
 Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
     
     Seed seed = new Seed();
@@ -59,7 +57,7 @@ Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/am
         new { Text = "nvarchar(1000)" }
     }).ExecuteNonQuery();
 
-#####Declaration
+####Declaration
 For example, if Blogs HasMany Comments:
 
     public class Blog : DynamicModel
@@ -90,10 +88,10 @@ Let's assume that a blog with Id **1** has a few comments:
     var anotherNewComment = 
         blog.Comments().New(new { Text = "Some Value" }); //same thing except it sets properties too
 
-####BelongsTo
+###BelongsTo
 A comment belongs to a blog.
 
-#####Schema
+####Schema
     seed.CreateTable("Blogs", new dynamic[] {
         new { Id = "int", Identity = true, PrimaryKey = true },
         new { Title = "nvarchar(255)" },
@@ -105,7 +103,7 @@ A comment belongs to a blog.
          new { BlogId = "int", ForeignKey = "Blogs(Id)" },
          new { Text = "nvarchar(1000)" }
     }).ExecuteNonQuery();
-#####Declaration
+####Declaration
     public class Comment : DynamicModel
     {
         Blogs blogs;
@@ -120,15 +118,15 @@ A comment belongs to a blog.
             yield return new BelongsTo(blogs);
         }
     }
-#####Methods Available
+####Methods Available
     Comments comments = new Comments();
     var comment = comments.Single(/*some id*/);
     var blog = comment.Blog(); //Blog method is added to Comment
 
-####HasManyThrough
+###HasManyThrough
 A user has many games through a library.
 
-#####Schema
+####Schema
     seed.CreateTable("Users", new dynamic[] {
         new { Id = "int", Identity = true, PrimaryKey = true },
         new { Email = "nvarchar(255)" }
@@ -145,7 +143,7 @@ A user has many games through a library.
         new { GameId = "int", ForeignKey = "Games(Id)" },
     }).ExecuteNonQuery();
 
-#####Declaration
+####Declaration
     public class User : DynamicModel
     {
         Games games;
@@ -164,7 +162,7 @@ A user has many games through a library.
     }
 
 
-#####Methods Available
+####Methods Available
 Let's assume that a blog with Id **1** has a few comments:
 
     Users users = new Users();
@@ -172,17 +170,17 @@ Let's assume that a blog with Id **1** has a few comments:
     user.Games();
     user.GameIds();
 
-####HasOne
+###HasOne
 An author has one profile.
 
-#####Schema
+####Schema
     seed.CreateTable("Authors", new dynamic[] 
     {
         new { Id = "int", Identity = true, PrimaryKey = true },
         new { Name = "nvarchar(255)" }
     }).ExecuteNonQuery();
 
-#####Declaration
+####Declaration
     public class Author : DynamicModel
     {
         Profiles profiles;
@@ -198,22 +196,22 @@ An author has one profile.
         }
     }
 
-#####Methods Available
+####Methods Available
     Authors authors = new Authors();
     dynamic author = authors.Single(/* some id */);
     author.Profile();
 
-####HasOneThrough
+###HasOneThrough
 An author has one profile.
 
-#####Schema
+####Schema
     seed.CreateTable("Authors", new dynamic[] 
     {
         new { Id = "int", Identity = true, PrimaryKey = true },
         new { Name = "nvarchar(255)" }
     }).ExecuteNonQuery();
 
-#####Declaration
+####Declaration
     public class Customer : DynamicModel
     {
         Suppliers suppliers;
@@ -231,7 +229,7 @@ An author has one profile.
         }
     }
 
-#####Methods Available
+####Methods Available
     Customers customers = new Customers();
     dynamic customer = customers.Single(/* some id */);
     customer.Supplier();
