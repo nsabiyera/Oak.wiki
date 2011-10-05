@@ -73,7 +73,7 @@ Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/am
 Let's assume that a blog with Id **1** has a few comments:
 
     Blogs blogs = new Blogs();
-    dynamic blog = blogs.Single(1);
+    dynamic blog = blogs.Single(1); //retrieve a blog with id 1 using the dynamic repository
     blog.Comments(); //HasMany added a method Comments()
     blog.CommentsIds(); //HasMany added a method CommentIds() 
     var newComment = blog.Comments().New(); //this method will create a comment associated with this blog
