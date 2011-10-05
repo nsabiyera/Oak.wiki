@@ -1,0 +1,80 @@
+DynamicModel is a C# rendition of ActiveModel.  A DynamicModel MUST be defined as follows:
+
+    public class Blog : DynamicModel
+    {
+        public Blog() : this(new { }) //parameterless contructor is optional
+        { 
+        }
+
+        public Blog(dynamic dto)
+        {
+            Init(dto); //init MUST be called and MUST be the last line of the constructor
+        }
+    }
+
+Once you have defined the basic DynamicModel, you can add associations by adding the following method:
+    
+    public class Blog : DynamicModel
+    {
+        public Blog() : this(new { }) //parameterless contructor is optional
+        { 
+        }
+
+        public Blog(dynamic dto)
+        {
+            Init(dto); //init MUST be called and MUST be the last line of the constructor
+        }
+
+        //adding this method to your DynamicModel gives it validation capabilities
+        public IEnumerable<dynamic> Associates()
+        {
+            yield return //some form of validation.
+        }
+    }
+
+By adding the `public IEnumerable<dynamic> Associates()` method to your DynamicModel will get methods specific to the associations you declare.  
+
+For example, if Blogs HasMany Comments:
+
+    public class Blog : DynamicModel
+    {
+        Comments comments;
+        public Blog() : this(new { }) { }
+
+        public Blog(dynamic entity)
+        {
+            comments = new Comments();
+            Init(entity);
+        }
+
+        public IEnumerable<dynamic> Associates()
+        {
+            yield return new HasMany(comments);
+        }
+    }
+
+Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
+    
+    Seed seed = new Seed();
+    seed.PurgeDb();
+
+    seed.CreateTable("Blogs", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Title = "nvarchar(255)" },
+        new { Body = "nvarchar(max)" }
+    }).ExecuteNonQuery();
+
+    seed.CreateTable("Comments", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { BlogId = "int", ForeignKey = "Blogs(Id)" },
+        new { Text = "nvarchar(1000)" }
+    }).ExecuteNonQuery();
+
+Let's assume that a blog with Id **1** has a few comments:
+
+    Blogs blogs = new Blogs();
+    dynamic blog = blogs.Single(1);
+    blog.Comments(); //HasMany added a method Comments()
+    blog.CommentsIds(); //HasMany added a method CommentIds() 
+    var newComment = blog.Comments().New(); //this method will create a comment associated with this blog
+    var anotherNewComment = blog.Comments().New(new { Text = "Some Value" }); //same thing except it sets properties too
