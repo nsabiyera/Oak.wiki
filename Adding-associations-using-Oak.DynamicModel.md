@@ -92,6 +92,7 @@ Let's assume that a blog with Id **1** has a few comments:
 
 ####BelongsTo
 A comment belongs to a blog.
+
 #####Schema
     seed.CreateTable("Blogs", new dynamic[] {
         new { Id = "int", Identity = true, PrimaryKey = true },
@@ -163,10 +164,74 @@ A user has many games through a library.
     }
 
 
-####Methods Available
+#####Methods Available
 Let's assume that a blog with Id **1** has a few comments:
 
     Users users = new Users();
     dynamic user = users.Single(1);
     user.Games();
     user.GameIds();
+
+####HasOne
+An author has one profile.
+
+#####Schema
+    seed.CreateTable("Authors", new dynamic[] 
+    {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Name = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+#####Declaration
+    public class Author : DynamicModel
+    {
+        Profiles profiles;
+        public Author(dynamic dto)
+        {
+            profiles = new Profiles();
+            Init(dto);
+        }
+
+        public IEnumerable<dynamic> Associates()
+        {
+            yield return new HasOne(profiles);
+        }
+    }
+
+#####Methods Available
+    Authors authors = new Authors();
+    dynamic author = authors.Single(/* some id */);
+    author.Profile();
+
+####HasOneThrough
+An author has one profile.
+
+#####Schema
+    seed.CreateTable("Authors", new dynamic[] 
+    {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Name = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+#####Declaration
+    public class Customer : DynamicModel
+    {
+        Suppliers suppliers;
+        DistributionChannels distributionChannel;
+        public Customer(dynamic dto)
+        {
+            suppliers = new Suppliers();
+            distributionChannel = new DistributionChannels();
+            Init(dto);
+        }
+
+        public IEnumerable<dynamic> Associates()
+        {
+            yield return new HasOneThrough(suppliers, through: distributionChannel);
+        }
+    }
+
+#####Methods Available
+    Customers customers = new Customers();
+    dynamic customer = customers.Single(/* some id */);
+    customer.Supplier();
