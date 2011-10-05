@@ -33,7 +33,7 @@ Dynamic Blog will give you the lay of the land.  After that, you can dig into th
 - [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 - [Retrieving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-data-using-Massive.DynamicRepository)
 - [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)
-- Adding associations using Oak.DynamicModel
+- [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)
 - Change tracking in Oak.DynamicModel
 - Continuous deployment using specwatchr
 - Continuous testing using NSpec
