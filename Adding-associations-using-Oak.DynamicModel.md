@@ -34,6 +34,32 @@ Once you have defined the basic DynamicModel, you can add associations by adding
 
 By adding the `public IEnumerable<dynamic> Associates()` method to your DynamicModel will get methods specific to the associations you declare.  
 
+
+
+###Associations
+Here is a list of Associations supported by oak:
+
+####HasMany
+
+#####Schema
+Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
+    
+    Seed seed = new Seed();
+    seed.PurgeDb();
+
+    seed.CreateTable("Blogs", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Title = "nvarchar(255)" },
+        new { Body = "nvarchar(max)" }
+    }).ExecuteNonQuery();
+
+    seed.CreateTable("Comments", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { BlogId = "int", ForeignKey = "Blogs(Id)" },
+        new { Text = "nvarchar(1000)" }
+    }).ExecuteNonQuery();
+
+#####Declaration
 For example, if Blogs HasMany Comments:
 
     public class Blog : DynamicModel
@@ -53,23 +79,7 @@ For example, if Blogs HasMany Comments:
         }
     }
 
-Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
-    
-    Seed seed = new Seed();
-    seed.PurgeDb();
-
-    seed.CreateTable("Blogs", new dynamic[] {
-        new { Id = "int", Identity = true, PrimaryKey = true },
-        new { Title = "nvarchar(255)" },
-        new { Body = "nvarchar(max)" }
-    }).ExecuteNonQuery();
-
-    seed.CreateTable("Comments", new dynamic[] {
-        new { Id = "int", Identity = true, PrimaryKey = true },
-        new { BlogId = "int", ForeignKey = "Blogs(Id)" },
-        new { Text = "nvarchar(1000)" }
-    }).ExecuteNonQuery();
-
+####Methods Available
 Let's assume that a blog with Id **1** has a few comments:
 
     Blogs blogs = new Blogs();
@@ -79,10 +89,6 @@ Let's assume that a blog with Id **1** has a few comments:
     var newComment = blog.Comments().New(); //this method will create a comment associated with this blog
     var anotherNewComment = 
         blog.Comments().New(new { Text = "Some Value" }); //same thing except it sets properties too
-
-###Associations
-
-Here is a list of Associations supported by oak:
 
 ####BelongsTo
 A comment belongs to a blog.
@@ -102,18 +108,15 @@ A comment belongs to a blog.
     public class Comment : DynamicModel
     {
         Blogs blogs;
-
         public Comment(dynamic dto)
         {
             blogs = new Blogs();
-
             Init(dto);
         }
 
         public IEnumerable<dynamic> Associates()
         {
-            yield return
-            new BelongsTo(blogs);
+            yield return new BelongsTo(blogs);
         }
     }
 #####Methods Available
