@@ -123,3 +123,41 @@ A comment belongs to a blog.
     Comments comments = new Comments();
     var comment = comments.Single(/*some id*/);
     var blog = comment.Blog(); //Blog method is added to Comment
+
+####HasManyThrough
+A user has many games through a library.
+
+#####Schema
+    seed.CreateTable("Users", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Email = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+    seed.CreateTable("Games", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { Title = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+    seed.CreateTable("Library", new dynamic[] {
+        new { Id = "int", Identity = true, PrimaryKey = true },
+        new { UserId = "int", ForeignKey = "Users(Id)" },
+        new { GameId = "int", ForeignKey = "Games(Id)" },
+    }).ExecuteNonQuery();
+
+#####Declaration
+    public class User : DynamicModel
+    {
+        Games games;
+        Library library;
+        public User(dynamic entity)
+        {
+            games = new Games();
+            library = new Library();
+            Init(entity);
+        }
+
+        public IEnumerable<dynamic> Associates()
+        {
+            yield return new HasManyThrough(repository: games, through: library);
+        }
+    }
