@@ -29,7 +29,7 @@ To run sample:
 ###What's Next?
 Dynamic Blog will give you the lay of the land.  After that, you can dig into this stuff:
 
-- [Using oak and rake-dot-net for Your Project](https://github.com/amirrajan/Oak/wiki/Using-oak-and-rake-dot-net-for-Your-Project)
+- [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 - [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
 - [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 - [Retrieving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-data-using-Massive.DynamicRepository)
