@@ -2,10 +2,13 @@
 
 This page will step you though how to get oak, rake and nspec tests running for your MVC application.  You will need a Visual Studio install that has [nuget](http://www.nuget.org).
 
+###Setup Web App
 1. Open Visual Studio
 2. Create a new MVC 3 web application (make sure that when you create the project the "Create directory for solution" is checked). 
 3. Run the following command in the package manager console: install-package oak
 4. Run the following command in the package manager console: install-package rake-dot-net
+
+###Bootstrap Web App
 5. Add the following line to your global asax to boot strap dynamic model binding: 
 <pre>
 protected void Application_Start()
@@ -15,6 +18,8 @@ protected void Application_Start()
         ModelBinders.Binders.Add(typeof(object), new ParamsModelBinder());
     }
 </pre>    
+
+###Setup Tests
 6. Add a .Net 4.0 class library to your solution and give it a name that ends in ".Tests" (eg. BlogWebsite.Tests)
 7. Select the class library you just created from the package manager console "Default project:" drop down
 8. Run the following command in the package manager console: install-package nspec
@@ -22,6 +27,8 @@ protected void Application_Start()
 10. We need to also ensure that internal classes you define are visible across your projects, in your web application, under the Properties folder there is an AssemblyInfo.cs file.  Add the following line to it: [assembly: InternalsVisibleTo("YOURTESTPROJECT")]
 11. Under the Properties folder in your test project, there is an AssemblyInfor.cs file.  Add the following line to it: [assembly:InternalsVisibleTo("YOURWEBPROJECT")]
 12. When you installed rake-dot-net, a dev.yml file was added in the solution directory.  Open it up and update the entries for your application: solution name, mvc project directory, test dll, and iis express install location [sample dev.yml file](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/BorrowedGames/dev.yml)
+
+###Run App
 13. Start command prompt with ruby and navigate to your solution directory
 14. Run the following command: rake _(this will build your mvc application and deploy to a directory)_
 15. Run the following command: rake server _(this will start up iis express)_
