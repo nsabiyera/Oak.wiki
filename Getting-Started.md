@@ -11,12 +11,14 @@ This page will step you though how to get oak, rake and nspec tests running for 
 ###Bootstrap Web App
 5. Add the following line to your global asax to boot strap dynamic model binding: 
 <pre>
-protected void Application_Start()
-    {
-        [...]
+using Oak;
 
-        ModelBinders.Binders.Add(typeof(object), new ParamsModelBinder());
-    }
+protected void Application_Start()
+{
+    [...]
+
+    ModelBinders.Binders.Add(typeof(object), new ParamsModelBinder());
+}
 </pre>    
 
 ###Setup Tests
