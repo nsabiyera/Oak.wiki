@@ -6,9 +6,9 @@ DynamicModel is a C# rendition of ActiveModel.  A DynamicModel MUST be defined a
         { 
         }
 
-        public Blog(dynamic dto)
+        public Blog(dynamic dto) : base(dto)
         {
-            Init(dto); //init MUST be called and MUST be the last line of the constructor
+
         }
     }
 
@@ -20,9 +20,9 @@ Once you have defined the basic DynamicModel, you can add associations by adding
         { 
         }
 
-        public Blog(dynamic dto)
+        public Blog(dynamic dto) : base(dto)
         {
-            Init(dto); //init MUST be called and MUST be the last line of the constructor
+            
         }
 
         //adding this method to your DynamicModel gives it validation capabilities
@@ -65,10 +65,9 @@ For example, if Blogs HasMany Comments:
         Comments comments;
         public Blog() : this(new { }) { }
 
-        public Blog(dynamic entity)
+        public Blog(dynamic entity) : base(dto)
         {
             comments = new Comments();
-            Init(entity);
         }
 
         public IEnumerable<dynamic> Associates()
@@ -107,10 +106,9 @@ A comment belongs to a blog.
     public class Comment : DynamicModel
     {
         Blogs blogs;
-        public Comment(dynamic dto)
+        public Comment(dynamic dto) : base(dto)
         {
             blogs = new Blogs();
-            Init(dto);
         }
 
         public IEnumerable<dynamic> Associates()
@@ -148,11 +146,10 @@ A user has many games through a library.
     {
         Games games;
         Library library;
-        public User(dynamic entity)
+        public User(dynamic entity) : base(dto)
         {
             games = new Games();
             library = new Library();
-            Init(entity);
         }
 
         public IEnumerable<dynamic> Associates()
@@ -191,10 +188,9 @@ An author has one profile.
     public class Author : DynamicModel
     {
         Profiles profiles;
-        public Author(dynamic dto)
+        public Author(dynamic dto) : base(dto)
         {
             profiles = new Profiles();
-            Init(dto);
         }
 
         public IEnumerable<dynamic> Associates()
@@ -233,11 +229,10 @@ An author has one profile.
     {
         Suppliers suppliers;
         DistributionChannels distributionChannel;
-        public Customer(dynamic dto)
+        public Customer(dynamic dto) : base(dto)
         {
             suppliers = new Suppliers();
             distributionChannel = new DistributionChannels();
-            Init(dto);
         }
 
         public IEnumerable<dynamic> Associates()
