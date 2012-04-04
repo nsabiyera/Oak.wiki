@@ -6,9 +6,9 @@ DynamicModel is a C# rendition of ActiveModel.  A DynamicModel MUST be defined a
         { 
         }
 
-        public Blog(dynamic dto)
+        public Blog(dynamic dto) : base(dto)
         {
-            Init(dto); //init MUST be called and MUST be the last line of the constructor
+            
         }
     }
 
@@ -20,9 +20,9 @@ Once you have defined the basic DynamicModel, you can add validation by adding t
         { 
         }
 
-        public Blog(dynamic dto)
+        public Blog(dynamic dto) : base(dto)
         {
-            Init(dto); //init MUST be called and MUST be the last line of the constructor
+            
         }
 
         //adding this method to your DynamicModel gives it validation capabilities
@@ -56,7 +56,7 @@ Here are the validation options that are currently available along with sample u
     {
         public LegalDocument()
         {
-            Init();
+           
         }
 
         public IEnumerable<dynamic> Validates()
@@ -86,7 +86,7 @@ Here are the validation options that are currently available along with sample u
 
         public Person(dynamic dto)
         {
-            Init(dto);
+            
         }
 
         public IEnumerable<dynamic> Validates()
@@ -106,7 +106,7 @@ Here are the validation options that are currently available along with sample u
     {
         public Registration()
         {
-            Init();
+            
         }
 
         public IEnumerable<dynamic> Validates()
@@ -127,7 +127,7 @@ Here are the validation options that are currently available along with sample u
     {
         public Product()
         {
-            Init();
+            
         }
 
         public IEnumerable<dynamic> Validates()
@@ -148,7 +148,7 @@ Here are the validation options that are currently available along with sample u
     {
         public Coffee()
         {
-            Init();
+            
         }
 
         public IEnumerable<dynamic> Validates()
@@ -167,7 +167,7 @@ Here are the validation options that are currently available along with sample u
 
         public Player(dynamic dto)
         {
-            Init(dto);
+            
         }
 
         public IEnumerable<dynamic> Validates()
@@ -199,7 +199,7 @@ Here are the validation options that are currently available along with sample u
 
         public Book(dynamic dto)
         {
-            Init(dto);
+            
         }
 
         public IEnumerable<dynamic> Validates()
@@ -247,7 +247,7 @@ Here are the validation options that are currently available along with sample u
         {
             users = new Users();
 
-            Init(dto);
+            
         }
 
         public IEnumerable<dynamic> Validates()
@@ -264,7 +264,7 @@ Validation can be executed conditionally:
     {
         public Order()
         {
-            Init();
+            
         }
 
         public IEnumerable<dynamic> Validates()
