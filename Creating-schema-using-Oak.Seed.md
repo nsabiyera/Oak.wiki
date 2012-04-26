@@ -1,4 +1,9 @@
-When you have oak installed, a SeedController.cs file is added to your MVC application.  The SeedController exposes schema api's that can be executed via HTTP requests (http requests must come locally).  Rake-dot-net has commands built in that interact with these hook points.  **Executing the command _rake reset_ will run the PurgeDb() and All() controller actions defined in SeedController**.
+When you have oak installed, a SeedController.cs file is added to your MVC application.  The SeedController.cs file has an additional class defined in there called Schema.  The Schema class along with the SeedController exposes schema api's that can be executed via HTTP requests (http requests must come locally).  Rake-dot-net has commands built in that interact with these hook points.  **Executing the command _rake reset_ will run the PurgeDb() and All() controller actions defined in SeedController**.
+
+    public class Schema
+    {
+        //your scripts will go here
+    }
 
     [LocalOnly]
     public class SeedController : Controller
@@ -19,26 +24,53 @@ When you have oak installed, a SeedController.cs file is added to your MVC appli
 
 Here is an example of creating a table that has a unique identifier as a primary key:
     
-    public ActionResult All()
+    public class Schema
     {
-        Seed.CreateTable("SampleTable", new dynamic[] 
-        { 
-            new { Id = "uniqueidentifier", PrimaryKey = true },
-            new { Foo = "nvarchar(max)", Default = "Hello" },
-            new { Bar = "int", Nullable = false }
-        }).ExecuteNonQuery();
+        public IEnumerable<Func<string>> Scripts()
+        {
+            yield return CreateSampleTable;
+        }
+
+        public string CreateSampleTable()
+        {
+            return Seed.CreateTable("SampleTable", new dynamic[] 
+            { 
+                new { Id = "uniqueidentifier", PrimaryKey = true },
+                new { Foo = "nvarchar(max)", Default = "Hello" },
+                new { Bar = "int", Nullable = false }
+            });
+        }
     }
 
-Here is an example of creating a table that has a an auto increment primary key:        
+Here is an example of creating a table that has a an auto increment primary key:  
 
-    public ActionResult All()
+    public class Schema
     {
-        Seed.CreateTable("AnotherSampleTable", new dynamic[] 
-        { 
-            new { Id = "int", Identity = true, PrimaryKey = true },
-            new { Foo = "nvarchar(max)", Default = "Hello", Nullable = false },
-        }).ExecuteNonQuery();
-    }
+        public IEnumerable<Func<string>> Scripts()
+        {
+            yield return CreateSampleTable;
+
+            yield return AnotherWay;
+        }
+
+        public string CreateSampleTable()
+        {
+            return Seed.CreateTable("CreateSampleTable", new dynamic[] 
+            { 
+                new { Id = "int", Identity = true, PrimaryKey = true },
+                new { Foo = "nvarchar(max)", Default = "Hello", Nullable = false },
+            });
+        }
+
+        public string AnotherWay()
+        {
+            return Seed.CreateTable("AnotherWay", new dynamic[] 
+            { 
+                Seed.Id(),
+                new { Foo = "nvarchar(max)", Default = "Hello", Nullable = false },
+            });
+        }
+    }      
 
 Here is an example of two tables where one has a foreign key to another:
 
