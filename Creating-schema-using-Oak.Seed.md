@@ -2,7 +2,7 @@ When you have oak installed, a SeedController.cs file is added to your MVC appli
 
     public class Schema
     {
-        public IEnumerable<Func<string>> Scripts()
+        public IEnumerable<Func<dynamic>> Scripts()
         {
             //your scripts will go here
         }
