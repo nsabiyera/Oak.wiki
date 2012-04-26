@@ -2,6 +2,14 @@
 
 This page will step you though how to get oak, rake and nspec tests running for your MVC application.  You will need a Visual Studio install that has [nuget](http://www.nuget.org).
 
+##The Easy Way
+
+There is a WarmuP template for Oak that is already set up with the most recent packages.  Refer to [Oak's github page](http://amirrajan.github.com/Oak) for instructions on how to boot strap an app with Oak using WarmuP.
+
+##Manual Setup (if you must)
+
+You can add Oak to an existing application using the some or all of the steps below.  If you're starting a new project, it's better to use WarmuP which is literally a one line command after prerequisites are set up.
+
 ###Setup Web App
 1. Open Visual Studio
 2. Create a new MVC 3 web application (make sure that when you create the project the "Create directory for solution" is checked). 
@@ -17,7 +25,7 @@ This page will step you though how to get oak, rake and nspec tests running for 
     {
         [...]
 
-        ModelBinders.Binders.Add(typeof(object), new ParamsModelBinder());
+        BootStrap.Init();
     }
 </pre>    
 
@@ -29,6 +37,7 @@ This page will step you though how to get oak, rake and nspec tests running for 
 10. We need to also ensure that internal classes you define are visible across your projects, in your web application, under the Properties folder there is an AssemblyInfo.cs file.  Add the following line to it: [assembly: InternalsVisibleTo("YOURTESTPROJECT")]
 11. Under the Properties folder in your test project, there is an AssemblyInfor.cs file.  Add the following line to it: [assembly:InternalsVisibleTo("YOURWEBPROJECT")]
 12. When you installed rake-dot-net, a dev.yml file was added in the solution directory.  Open it up and update the entries for your application: solution name, mvc project directory, test dll, and iis express install location [sample dev.yml file](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/DynamicBlog/dev.yml)
+13. Again, it's better to just use WarmuP to boot strap a new application, I would recommend these steps if you want to add Oak to an existing application.
 
 ###Run App
 13. Start command prompt with ruby and navigate to your solution directory
