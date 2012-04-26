@@ -2,15 +2,21 @@ When you have oak installed, a SeedController.cs file is added to your MVC appli
 
     public class Schema
     {
-        //your scripts will go here
+        public IEnumerable<Func<string>> Scripts()
+        {
+            //your scripts will go here
+        }
     }
 
     [LocalOnly]
     public class SeedController : Controller
     {
+        [HttpPost]
         public ActionResult All()
         {
-          //schema generate code goes here.  
+            Schema.Scripts().ForEach<dynamic>(s => Seed.ExecuteNonQuery(s()));
+
+            return new EmptyResult();
         }
 
         [HttpPost]
@@ -74,25 +80,19 @@ Here is an example of creating a table that has a an auto increment primary key:
 
 Here is an example of two tables where one has a foreign key to another:
 
-    [HttpPost]
-    public ActionResult All()
+    Seed.CreateTable("Blogs", new dynamic[] 
     {
-        Seed.CreateTable("Blogs", new dynamic[] 
-        {
-            new { Id = "int", Identity = true, PrimaryKey = "true" },
-            new { Title = "nvarchar(1000)" },
-            new { Body = "nvarchar(max)" }
-        }).ExecuteNonQuery();
+        new { Id = "int", Identity = true, PrimaryKey = "true" },
+        new { Title = "nvarchar(1000)" },
+        new { Body = "nvarchar(max)" }
+    });
 
-        Seed.CreateTable("Comments", new dynamic[] 
-        {
-            new { Id = "int", Identity = true, PrimaryKey = "true" },
-            new { BlogId = "int", ForeignKey = "Blogs(Id)" },
-            new { Text = "nvarchar(max)" }
-        }).ExecuteNonQuery();
-
-        return new EmptyResult();
-    }
+    Seed.CreateTable("Comments", new dynamic[] 
+    {
+        new { Id = "int", Identity = true, PrimaryKey = "true" },
+        new { BlogId = "int", ForeignKey = "Blogs(Id)" },
+        new { Text = "nvarchar(max)" }
+    });
 
 Here is how you can add columns to an existing table:
 
@@ -100,16 +100,22 @@ Here is how you can add columns to an existing table:
     {
         new { AnotherColumn = "bigint" },
         new { YetAnotherColumn = "nvarchar(max)" }
-    }).ExecuteNonQuery();
+    });
 
 For anything not directly supported by Seed, you can create an AdHoc change:
 
-    var reader = "select * from SampleTable".ExecuteReader();
-    while(reader.Read())
+    public IEnumerable<string> AdHocChange()
     {
-        //additional processing
+        var reader = "select * from SampleTable".ExecuteReader();
+
+        while (reader.Read())
+        {
+            //do stuff here like yield return strings
+        }
+
+        var name = "select top 1 name from sysobjects".ExecuteScalar() as string;
+
+        yield return "drop table SampleTable";
+
+        yield return "drop table AnotherSampleTable";
     }
-
-    var name = "select top 1 name from sysobjects".ExecuteScalar() as string;
-
-    "drop table SampleTable".ExecuteNonQuery();
