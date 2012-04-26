@@ -16,5 +16,6 @@ Dynamic Blog and Borrowed Games will give you the lay of the land.  After that, 
 - [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)
 - [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)
 - Change tracking in Oak.DynamicModel
+- Gemini: C# dynamic typing
 - Continuous deployment using specwatchr
 - Continuous testing using NSpec
