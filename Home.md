@@ -1,4 +1,4 @@
-##What is oak?
+##What is Oak?
 
 Oak brings a different approach to ASP.NET MVC.  It uses dynamic constructs that allow you to create web applications quickly (and under test).
 
@@ -8,14 +8,14 @@ Oak brings a different approach to ASP.NET MVC.  It uses dynamic constructs that
 
 - install-package oak : This is the full Oak suite, it includes MVC model binders, schema generation, Oak's DynamicModel and supporting classes, an altered version of Massive (DynamicRepository), and Oak's core dynamic construct Gemini.
 
-- install-package cambium : This is the part of oak the excludes the MVC specific components and excludes schema generation.  Cambium includes Oak's DynamicModel, an altered version of Massive (DynamicRepository), and Oak's core dynamic construct Gemini.
+- install-package cambium : This is the part of Oak the excludes the MVC specific components and excludes schema generation.  Cambium includes Oak's DynamicModel, an altered version of Massive (DynamicRepository), and Oak's core dynamic construct Gemini.
 
 - install-package seed : This is the schema generation of Oak. This nuget package also includes the altered version of Massive (used to insert sample data).  It doesn't contain any of the MVC model binders, or Oak's DynamicModel/supporting classes.
 
 - install-package gemini : This will install just the core dynamic construct that all the dynamic goodness in Oak is built upon.
 
 ###Sample Project
-The best way to see oak in action is to run the sample projects.  The sample projects are: Dynamic Blog and BorrowedGames.
+The best way to see Oak in action is to run the sample projects.  The sample projects are: Dynamic Blog and BorrowedGames.
 To run the sample refer to the [Oak's github page](http://amirrajan.github.com/Oak) 
 
 ###What's Next?
