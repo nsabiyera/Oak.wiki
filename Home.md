@@ -15,7 +15,7 @@ Dynamic Blog and Borrowed Games will give you the lay of the land.  After that, 
 - [Retrieving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-data-using-Massive.DynamicRepository)
 - [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)
 - [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)
-- Change tracking in Oak.DynamicModel
+- [Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)
 - Gemini: C# dynamic typing
 - Continuous deployment using specwatchr
 - Continuous testing using NSpec
