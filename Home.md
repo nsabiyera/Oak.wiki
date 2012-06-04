@@ -2,9 +2,9 @@
 
 Oak brings a different approach to ASP.NET MVC.  It uses dynamic constructs that allow you to create web applications quickly (and under test).
 
-##Can oak only be used with ASP.NET MVC?
+##Can Oak only be used outside of ASP.NET MVC?
 
-You can use parts of Oak in any .Net project.  The suite has been split up into a few Nuget packages:
+<strong>YES.</strong> You can use parts of Oak in any .Net project.  The suite has been split up into a few Nuget packages:
 
 - install-package oak : This is the full Oak suite, it includes MVC model binders, schema generation, Oak's DynamicModel and supporting classes, an altered version of Massive (DynamicRepository), and Oak's core dynamic construct Gemini.
 
