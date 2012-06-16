@@ -1,6 +1,8 @@
 ##What is Oak?
 
-Oak brings **frictionless development** to ASP.NET MVC.
+Oak brings **frictionless development** to ASP.NET MVC. 
+- You can watch the screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
+- [Here is a blog series](http://amirrajan.net/Blog/dynamic-asp.net-mvc) on dynamic ASP.NET MVC that you may want to skim through.
 
 ##Can Oak only be used outside of ASP.NET MVC?
 
@@ -15,7 +17,7 @@ Oak brings **frictionless development** to ASP.NET MVC.
 - install-package gemini : This will install just the core dynamic construct that all the dynamic goodness in Oak is built upon.
 
 ###Sample Project
-The best way to see Oak in action is to run the sample projects.  The sample projects are: Dynamic Blog and BorrowedGames.
+The best way to see Oak in action is to run the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps).  The sample projects are: Dynamic Blog, Battle Ship, CRIB, and BorrowedGames.
 To run the sample refer to the [Oak's github page](http://amirrajan.github.com/Oak) 
 
 ###What's Next?
