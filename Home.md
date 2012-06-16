@@ -1,7 +1,7 @@
 ##What is Oak?
 
 Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
-- Watch the two 10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
+- Read through and watch the two 10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
 - [Here is a blog series](http://amirrajan.net/Blog/dynamic-asp.net-mvc) on dynamic ASP.NET MVC that you may want to skim through.
 
 ##Can Oak be used outside of ASP.NET MVC?
