@@ -19,7 +19,7 @@ The best way to see Oak in action is to run the sample projects.  The sample pro
 To run the sample refer to the [Oak's github page](http://amirrajan.github.com/Oak) 
 
 ###What's Next?
-Dynamic Blog and Borrowed Games will give you the lay of the land.  After that, you can dig into this stuff:
+The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak) for instructions on building the sample apps).  After that, you can dig into this stuff:
 
 - [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 - [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
