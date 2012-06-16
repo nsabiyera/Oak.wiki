@@ -1,6 +1,6 @@
 ##What is Oak?
 
-Oak brings **frictionless development to ** to ASP.NET MVC.
+Oak brings **frictionless development** to ASP.NET MVC.
 
 ##Can Oak only be used outside of ASP.NET MVC?
 
