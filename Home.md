@@ -4,7 +4,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
 - Watch the two 10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
 - [Here is a blog series](http://amirrajan.net/Blog/dynamic-asp.net-mvc) on dynamic ASP.NET MVC that you may want to skim through.
 
-##Can Oak only be used outside of ASP.NET MVC?
+##Can Oak be used outside of ASP.NET MVC?
 <strong>YES.</strong> You can use parts of Oak in any .Net project.  The suite has been split up into a few Nuget packages:
 
 - install-package oak : This is the full Oak suite, it includes MVC model binders, schema generation, Oak's DynamicModel and supporting classes, an altered version of Massive (DynamicRepository), and Oak's core dynamic construct Gemini.
