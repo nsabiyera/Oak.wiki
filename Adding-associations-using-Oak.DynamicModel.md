@@ -253,11 +253,8 @@ An author has one profile.
 ####Declaration
     public class Author : DynamicModel
     {
-        Profiles profiles;
-        public Author(dynamic dto) : base(dto)
-        {
-            profiles = new Profiles();
-        }
+        Profiles profiles = new Profiles();
+        public Author(dynamic dto) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
@@ -272,7 +269,7 @@ An author has one profile.
 
 ###HasOneThrough
 ---
-An author has one profile.
+An customer has one supplier through a distribution channel.
 
 ####Schema
     seed.CreateTable("Customers", new dynamic[] { 
@@ -294,13 +291,10 @@ An author has one profile.
 ####Declaration
     public class Customer : DynamicModel
     {
-        Suppliers suppliers;
-        DistributionChannels distributionChannel;
-        public Customer(dynamic dto) : base(dto)
-        {
-            suppliers = new Suppliers();
-            distributionChannel = new DistributionChannels();
-        }
+        Suppliers suppliers = new Suppliers();
+        DistributionChannels distributionChannel = new DistributionChannels();
+
+        public Customer(dynamic dto) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
