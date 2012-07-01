@@ -174,12 +174,14 @@ A student has many courses, courses have many students.
 
 ####Methods Available
 Let's assume a student with an Id **1** has a few courses:
+
     Students students = new Users();
     dynamic student = students.Single(1);
     student.Courses();
     student.CourseIds();
 
 Let's assume a course with an Id **1** has a few students:
+
     Courses courses = new Courses();
     dynamic course = courses.Single(1);
     course.Students();
