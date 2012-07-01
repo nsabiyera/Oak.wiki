@@ -135,9 +135,9 @@ A student has many courses, courses have many students.
         new { Name = "nvarchar(255)" }
     }).ExecuteNonQuery();
 
-    //==============================================================================
+    //==================================================================================
     //the cross reference table's name is both the tables paired up ***alphabetically***
-    //==============================================================================
+    //==================================================================================
     seed.CreateTable("CoursesStudents", new dynamic[] { 
         seed.Id(),
         new { CourseId = "int" },
@@ -175,10 +175,11 @@ A student has many courses, courses have many students.
 ####Methods Available
 Let's assume a student with an Id **1** has a few courses:
 
-    Students students = new Users();
+    Students students = new Students();
     dynamic student = students.Single(1);
     student.Courses();
     student.CourseIds();
+    student.Courses().First().Student(); //reference back to the student that the course belongs to
 
 Let's assume a course with an Id **1** has a few students:
 
@@ -186,6 +187,7 @@ Let's assume a course with an Id **1** has a few students:
     dynamic course = courses.Single(1);
     course.Students();
     course.StudentIds();
+    course.Students().First().Course(); //reference back to the course that the student belongs to
 
 ###HasManyThrough
 A user has many games through a library.
