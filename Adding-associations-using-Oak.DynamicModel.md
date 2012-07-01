@@ -26,19 +26,20 @@ Once you have defined the basic DynamicModel, you can add associations by adding
         }
 
         //adding this method to your DynamicModel gives it validation capabilities
-        public IEnumerable<dynamic> Associates()
+        IEnumerable<dynamic> Associates()
         {
             yield return //you associations will go here.
         }
     }
 
-By adding the `public IEnumerable<dynamic> Associates()` method to your DynamicModel will get methods specific to the associations you declare.  
+By adding the `IEnumerable<dynamic> Associates()` method to your DynamicModel will get methods specific to the associations you declare.  
 
 ##Associations
 Here is a list of Associations supported by oak:
 
 ###HasMany
 ---
+A blog has many comments.
 
 ####Schema
 Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
@@ -63,13 +64,10 @@ For example, if Blogs HasMany Comments:
 
     public class Blog : DynamicModel
     {
-        Comments comments;
+        Comments comments = new Comments();
         public Blog() : this(new { }) { }
 
-        public Blog(dynamic entity) : base(dto)
-        {
-            comments = new Comments();
-        }
+        public Blog(dynamic entity) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
@@ -90,7 +88,6 @@ Let's assume that a blog with Id **1** has a few comments:
 
 ###BelongsTo
 ---
-
 A comment belongs to a blog.
 
 ####Schema
@@ -105,20 +102,19 @@ A comment belongs to a blog.
          new { BlogId = "int", ForeignKey = "Blogs(Id)" },
          new { Text = "nvarchar(1000)" }
     }).ExecuteNonQuery();
+
 ####Declaration
     public class Comment : DynamicModel
     {
-        Blogs blogs;
-        public Comment(dynamic dto) : base(dto)
-        {
-            blogs = new Blogs();
-        }
+        Blogs blogs = new Blogs();
+        public Comment(dynamic dto) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
             yield return new BelongsTo(blogs);
         }
     }
+
 ####Methods Available
     Comments comments = new Comments();
     var comment = comments.Single(/*some id*/);
@@ -217,20 +213,16 @@ A user has many games through a library.
 ####Declaration
     public class User : DynamicModel
     {
-        Games games;
-        Library library;
-        public User(dynamic entity) : base(dto)
-        {
-            games = new Games();
-            library = new Library();
-        }
+        Games games = new Games();
+        Library library = new Library();
+
+        public User(dynamic entity) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
             yield return new HasManyThrough(repository: games, through: library);
         }
     }
-
 
 ####Methods Available
 Let's assume that a blog with Id **1** has a few comments:
