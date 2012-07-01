@@ -38,6 +38,7 @@ By adding the `public IEnumerable<dynamic> Associates()` method to your DynamicM
 Here is a list of Associations supported by oak:
 
 ###HasMany
+---
 
 ####Schema
 Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
@@ -88,6 +89,8 @@ Let's assume that a blog with Id **1** has a few comments:
         blog.Comments().New(new { Text = "Some Value" }); //same thing except it sets properties too
 
 ###BelongsTo
+---
+
 A comment belongs to a blog.
 
 ####Schema
@@ -122,6 +125,7 @@ A comment belongs to a blog.
     var blog = comment.Blog(); //Blog method is added to Comment
 
 ###HasManyAndBelongsTo
+---
 A student has many courses, courses have many students.
 
 ####Schema
@@ -190,6 +194,7 @@ Let's assume a course with an Id **1** has a few students:
     course.Students().First().Course(); //reference back to the course that the student belongs to
 
 ###HasManyThrough
+---
 A user has many games through a library.
 
 ####Schema
@@ -236,6 +241,7 @@ Let's assume that a blog with Id **1** has a few comments:
     user.GameIds();
 
 ###HasOne
+---
 An author has one profile.
 
 ####Schema
@@ -273,6 +279,7 @@ An author has one profile.
     author.Profile();
 
 ###HasOneThrough
+---
 An author has one profile.
 
 ####Schema
