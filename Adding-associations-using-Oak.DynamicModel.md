@@ -121,6 +121,70 @@ A comment belongs to a blog.
     var comment = comments.Single(/*some id*/);
     var blog = comment.Blog(); //Blog method is added to Comment
 
+###HasManyAndBelongsTo
+A student has many courses, courses have many students.
+
+####Schema
+    seed.CreateTable("Students", new dynamic[] { 
+        seed.Id(),
+        new { Name = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+    seed.CreateTable("Courses", new dynamic[] { 
+        seed.Id(),
+        new { Name = "nvarchar(255)" }
+    }).ExecuteNonQuery();
+
+    //==============================================================================
+    //the cross reference table's name is both the tables paired up ***alphabetically***
+    //==============================================================================
+    seed.CreateTable("CoursesStudents", new dynamic[] { 
+        seed.Id(),
+        new { CourseId = "int" },
+        new { StudentId = "int" }
+    }).ExecuteNonQuery();
+
+    
+####Declaration
+    public class Student : DynamicModel
+    {
+        Students students = new Students();
+        Courses courses = new Courses();
+
+        public User(dynamic entity) : base(dto) { }
+
+        public IEnumerable<dynamic> Associates()
+        {
+            yield return new HasManyAndBelongsTo(repository: courses, references: students);
+        }
+    }
+
+    public class Course : DynamicModel
+    {
+        Students students = new Students();
+        Courses courses = new Courses();
+
+        public Course(dynamic entity) : base(dto) { }
+
+        public IEnumerable<dynamic> Associates()
+        {
+            yield return new HasManyAndBelongsTo(repository: students, references: courses);
+        }
+    }
+
+####Methods Available
+Let's assume a student with an Id **1** has a few courses:
+    Students students = new Users();
+    dynamic student = students.Single(1);
+    student.Courses();
+    student.CourseIds();
+
+Let's assume a course with an Id **1** has a few students:
+    Courses courses = new Courses();
+    dynamic course = courses.Single(1);
+    course.Students();
+    course.StudentIds();
+
 ###HasManyThrough
 A user has many games through a library.
 
