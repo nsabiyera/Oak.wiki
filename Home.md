@@ -22,18 +22,23 @@ To run the sample refer to the [Oak's github page](http://amirrajan.github.com/O
 ###What's Next?
 The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak) for instructions on building the sample apps).  After that, you can dig into this stuff:
 
+###Getting Started
+- [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
+
 ###Oak's Entity Model - Cambium
 - [Retrieving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-data-using-Massive.DynamicRepository)
 - [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)
 - [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)
 - [Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)
 
-
-- [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
+###Oak's Schema Generation - Seed
 - [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
 - [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
+###Oak's Core Dynamic Construct - Gemini
+- Gemini: C# dynamic typing (TODO)
 
-- Gemini: C# dynamic typing
-- Continuous deployment using specwatchr
-- Continuous testing using NSpec
+###Supporting Frameworks
+- Continuous testing using [NSpec](http://nspec.org)
+- Continuous deployment using [specwatchr](http://nspec.org/continuoustesting)
+- UI Automation using [canopy](http://lefthandedgoat.github.com/canopy)
