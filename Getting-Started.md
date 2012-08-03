@@ -6,9 +6,12 @@ This page will step you though how to get oak, rake and nspec tests running for 
 
 There is a WarmuP template for Oak that is already set up with the most recent packages.  Refer to the **Boot Strap Your Own App** section on [Oak's github page](http://amirrajan.github.com/Oak) for instructions on how to boot strap an app with Oak using WarmuP.
 
-##Manual Setup (if you must)
+##Manual Setup (for existing applications)
 
 You can add Oak to an existing application using the some or all of the steps below.  If you're starting a new project, it's better to use WarmuP which is literally a one line command after prerequisites are set up.
+
+###Install Prerequisites 
+1. The prerequisites are on [Oak's GitHub Page](http://amirrajan.github.com/Oak)
 
 ###Setup Web App
 1. Open Visual Studio
@@ -35,7 +38,7 @@ You can add Oak to an existing application using the some or all of the steps be
 8. Run the following command in the package manager console: install-package nspec
 9. In your test project, add a reference to your web project, System.Web (4.0), and System.Web.Mvc (3.0)
 10. We need to also ensure that internal classes you define are visible across your projects, in your web application, under the Properties folder there is an AssemblyInfo.cs file.  Add the following line to it: [assembly: InternalsVisibleTo("YOURTESTPROJECT")]
-11. Under the Properties folder in your test project, there is an AssemblyInfor.cs file.  Add the following line to it: [assembly:InternalsVisibleTo("YOURWEBPROJECT")]
+11. Under the Properties folder in your test project, there is an AssemblyInfo.cs file.  Add the following line to it: [assembly:InternalsVisibleTo("YOURWEBPROJECT")]
 12. When you installed rake-dot-net, a dev.yml file was added in the solution directory.  Open it up and update the entries for your application: solution name, mvc project directory, test dll, and iis express install location [sample dev.yml file](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/DynamicBlog/dev.yml)
 13. Again, it's better to just use WarmuP to boot strap a new application, I would recommend these steps if you want to add Oak to an existing application.
 
