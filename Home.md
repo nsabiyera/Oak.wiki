@@ -23,6 +23,9 @@ To run the sample refer to the [Oak's github page](http://amirrajan.github.com/O
 The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak) for instructions on building the sample apps).  After that, you can dig into this stuff:
 
 ###Getting Started
+- Read through [Oak's GitHub Page](http://amirrajan.github.com/Oak)
+  - install the pre-requisites (the information is on the github page)
+  - watch the screencast(s) (they are also on Oak's GitHub page)
 - [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 
 ###Oak's Entity Model - Cambium
