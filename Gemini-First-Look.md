@@ -7,3 +7,6 @@ Here is a simple way you can use Gemini to create a dynamic object.
     dynamic gemini = new Gemini(new { FirstName = "Jane", LastName = "Doe" });
 
 
+you can add properties to this entity through simple assignment:
+
+    gemini.MiddleInitial = "J";
