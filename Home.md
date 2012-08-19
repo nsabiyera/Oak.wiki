@@ -30,7 +30,10 @@ The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) wi
 - [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 
 ###Oak's Entity Model - Cambium
-- [Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)
+- [Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository).  Topics covered on the Associations Page:
+    - Intercepting Retrieval
+    - Intercepting Persistance
+
 - [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel). Topics covered on the Validations Page:
     - Acceptance
     - Confirmation
