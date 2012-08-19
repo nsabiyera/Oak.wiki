@@ -31,7 +31,7 @@ The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) wi
 
 ###Oak's Entity Model - Cambium
 - [Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)
-- [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel), the following topics are covered on the validations page:
+- [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel), <b>the following topics are covered on the validations page</b>:
     - Acceptance
     - Confirmation
     - Exclusion
@@ -41,7 +41,15 @@ The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) wi
     - Presence
     - Uniqueness
     - Conditional Validation
-- [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)
+- [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel), <b>the following topics are covered on the associations page</b>:
+    - HasMany
+    - BelongsTo
+    - HasManyAndBelongsTo
+    - HasManyThrough
+    - HasOne
+    - HasOneThrough
+    - Eager Loading
+
 - [Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)
 
 ###Oak's Schema Generation - Seed
