@@ -25,7 +25,7 @@ Once you have defined the basic DynamicModel, you can add associations by adding
             
         }
 
-        //adding this method to your DynamicModel gives it validation capabilities
+        //adding this method to your DynamicModel gives it association capabilities
         IEnumerable<dynamic> Associates()
         {
             yield return //you associations will go here.
