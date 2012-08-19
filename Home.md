@@ -31,9 +31,7 @@ The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) wi
 
 ###Oak's Entity Model - Cambium
 - [Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)
-- [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel), 
-
-### Topics covered on the Validations Page:
+- [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel). Topics covered on the Validations Page:
     - Acceptance
     - Confirmation
     - Exclusion
@@ -44,9 +42,7 @@ The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) wi
     - Uniqueness
     - Conditional Validation
 
-- [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel), 
-
-### Topics covered on the Associations Page:
+- [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel). Topics covered on the Associations Page:
     - HasMany
     - BelongsTo
     - HasManyAndBelongsTo
@@ -55,10 +51,17 @@ The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) wi
     - HasOneThrough
     - Eager Loading
 
-- [Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)
+- [Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel).  Topics covered on the Change Tracking Page:
+    - HasChanged
+    - Original
+    - Changes
 
 ###Oak's Schema Generation - Seed
-- [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
+- [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
+   - CreateTable
+   - AddColumn
+   - Adhoc Changes
+
 - [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 ###Oak's Core Dynamic Construct - Gemini
