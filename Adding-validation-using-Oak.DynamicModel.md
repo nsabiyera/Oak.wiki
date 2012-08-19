@@ -45,7 +45,7 @@ By adding the `public IEnumerable<dynamic> Validates()` method to your DynamicMo
 Here are the validation options that are currently available along with sample usage.
 
 ####Acceptance
- 
+<a name="acceptance"></a> 
     dynamic legalDocument = new LegalDocument();
     legalDocument = new LegalDocument();
     legalDocument.TermsOfService = true;
