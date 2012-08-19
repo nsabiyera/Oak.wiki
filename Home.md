@@ -2,16 +2,15 @@
 
 Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
 - Read through and watch the two 10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
-- [Here is a blog series](http://amirrajan.net/Blog/dynamic-asp.net-mvc) on dynamic ASP.NET MVC that you may want to skim through.
 
-###What's Next?
-The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak) for instructions on building the sample apps).  After that, you can dig into this stuff:
 
 ###Getting Started
 - Read through [Oak's GitHub Page](http://amirrajan.github.com/Oak)
   - install the pre-requisites (the information is on Oak's GitHub page)
   - watch the screencast(s) (they are also on Oak's GitHub page)
+- [Here is a blog series](http://amirrajan.net/Blog/dynamic-asp.net-mvc) on dynamic ASP.NET MVC that you may want to skim through.
 - <b>Did I mention that it's probably a good idea to read through [Oak's GitHub Page](http://amirrajan.github.com/Oak) ... :-)</b>
+- The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak) for instructions on building the sample apps).  After that, you can dig into this stuff:
 - [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 
 ###Oak's Entity Model - Cambium
