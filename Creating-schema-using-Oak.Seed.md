@@ -39,12 +39,11 @@ Here is an example of creating a table that has a unique identifier as a primary
 
         public string CreateSampleTable()
         {
-            return Seed.CreateTable("SampleTable", new dynamic[] 
-            { 
+            return Seed.CreateTable("SampleTable",
                 new { Id = "uniqueidentifier", PrimaryKey = true },
                 new { Foo = "nvarchar(max)", Default = "Hello" },
                 new { Bar = "int", Nullable = false }
-            });
+            );
         }
     }
 
@@ -61,46 +60,41 @@ Here is an example of creating a table that has a an auto increment primary key:
 
         public string CreateSampleTable()
         {
-            return Seed.CreateTable("CreateSampleTable", new dynamic[] 
-            { 
+            return Seed.CreateTable("CreateSampleTable", 
                 new { Id = "int", Identity = true, PrimaryKey = true },
                 new { Foo = "nvarchar(max)", Default = "Hello", Nullable = false },
-            });
+            );
         }
 
         public string AnotherWay()
         {
-            return Seed.CreateTable("AnotherWay", new dynamic[] 
-            { 
+            return Seed.CreateTable("AnotherWay",
                 Seed.Id(),
                 new { Foo = "nvarchar(max)", Default = "Hello", Nullable = false },
-            });
+            );
         }
     }      
 
 Here is an example of two tables where one has a foreign key to another:
 
-    Seed.CreateTable("Blogs", new dynamic[] 
-    {
+    Seed.CreateTable("Blogs",
         new { Id = "int", Identity = true, PrimaryKey = "true" },
         new { Title = "nvarchar(1000)" },
         new { Body = "nvarchar(max)" }
-    });
+    );
 
-    Seed.CreateTable("Comments", new dynamic[] 
-    {
+    Seed.CreateTable("Comments",
         new { Id = "int", Identity = true, PrimaryKey = "true" },
         new { BlogId = "int", ForeignKey = "Blogs(Id)" },
         new { Text = "nvarchar(max)" }
-    });
+    );
 
 Here is how you can add columns to an existing table:
 
-    Seed.AddColumns("SampleTable", new dynamic[] 
-    {
+    Seed.AddColumns("SampleTable"
         new { AnotherColumn = "bigint" },
         new { YetAnotherColumn = "nvarchar(max)" }
-    });
+    );
 
 For anything not directly supported by Seed, you can create an AdHoc change:
 
