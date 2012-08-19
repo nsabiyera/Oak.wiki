@@ -54,6 +54,7 @@ Here is an example of creating a table that has a unique identifier as a primary
         }
     }
 
+###Primary Keys
 Here is an example of creating a table that has a an auto increment primary key:  
 
     public class Schema
