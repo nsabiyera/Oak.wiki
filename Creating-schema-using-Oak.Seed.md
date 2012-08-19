@@ -3,9 +3,9 @@ When you have oak installed, a SeedController.cs file is added to your MVC appli
 ###rake-dot-net integration
 Executing the command _rake reset_ will run the PurgeDb() and All() controller actions defined in SeedController.
 
-###Schema Generation
 Executing the command _rake export_ will export all the queries currently written to named Sql scripts.
 
+###Schema Generation
     public class Schema
     {
         public IEnumerable<Func<dynamic>> Scripts()
