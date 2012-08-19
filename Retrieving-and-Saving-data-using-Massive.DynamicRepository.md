@@ -34,4 +34,23 @@ You can do more interesting thing than just return a new type.  Because the valu
         }
     }
 
+Here is another example where aliasing is performed on the columns that are returned to be more friendly to a developer:
+
+    public class People : DynamicRepository
+    {
+        public People()
+        {
+            //you can perform any aliasing at this point and 
+            //change values to your liking
+            Projection = d =>
+            {
+                //the column in the database is called First_Name
+                //we can add properties on the fly like so
+                d.FirstName = d.First_Name;
+
+                return d;
+            }
+        }
+    }
+
 ##Intercepting Persistance
