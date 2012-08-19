@@ -138,22 +138,26 @@ For anything not directly supported by Seed, you can create an AdHoc change:
 Here is how you can drop a column:
 
 Given:
+
     seed.CreateTable("Table1", 
         seed.Id(),
         new { Name = "nvarchar(255)" }
     );
 
 You can do:
+
     seed.DropColumn("Table1", "Name");
 
 ###Renaming Columns
 Here is how you can rename columns:
 
 Given:
+
     seed.CreateTable("Table1",
         seed.Id(),
         new { Name = "nvarchar(255)" }
     );
 
 You can do:
+
     seed.RenameColumn("Table1", "Name", "NewName");
