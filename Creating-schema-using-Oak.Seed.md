@@ -1,8 +1,9 @@
 When you have oak installed, a SeedController.cs file is added to your MVC application.  The SeedController.cs file has an additional class defined in there called Schema.  The Schema class along with the SeedController exposes schema api's that can be executed via HTTP requests (http requests must come locally).  Rake-dot-net has commands built in that interact with these hook points.  
 
-**Executing the command _rake reset_ will run the PurgeDb() and All() controller actions defined in SeedController**.
+###rake-dot-net integration
+Executing the command _rake reset_ will run the PurgeDb() and All() controller actions defined in SeedController.
 
-**Executing the command _rake export_ will export all the queries currently written to named Sql scripts**.
+Executing the command _rake export_ will export all the queries currently written to named Sql scripts.
 
     public class Schema
     {
