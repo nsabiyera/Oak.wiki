@@ -10,7 +10,7 @@ Here is an example of a projection being defined for a DynamicRepository:
     {
         public Blogs()
         {
-            //for any query given, a Blog will be returned as opposed to an <del>ExpandoObject</del> Gemini
+            //for any query given, a Blog will be returned as opposed to a Gemini
             Projection = d => new Blog(d);
         }
     }
