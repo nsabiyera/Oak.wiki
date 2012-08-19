@@ -17,7 +17,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
 
 ###Sample Project
 The best way to see Oak in action is to run the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps).  The sample projects are: Dynamic Blog, Battle Ship, CRIB, and BorrowedGames.
-To run the sample **refer to the [Oak's github page](http://amirrajan.github.com/Oak) **
+To run the sample <b>refer to the [Oak's github page](http://amirrajan.github.com/Oak)</b>
 
 ###What's Next?
 The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak) for instructions on building the sample apps).  After that, you can dig into this stuff:
