@@ -1,4 +1,4 @@
-DynamicModel is a C# rendition of ActiveModel.  A DynamicModel MUST be defined as follows:
+DynamicModel allows you to extend behavior of a class dynamically. This mechanism is used by Cambium's Validations Module. A DynamicModel MUST be defined as follows:
 
     public class Blog : DynamicModel
     {
