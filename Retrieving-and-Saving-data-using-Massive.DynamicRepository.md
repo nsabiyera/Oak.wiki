@@ -2,34 +2,33 @@ DynamicRepository is an altered version of [Massive](https://github.com/robconer
 
 ##Crud
 Here is a dynamic repository:
-
+<pre>
     public class Blogs : DynamicRepository { }
-
-Here are a slew of CRUD ops:
+</pre>
 
 ###Retrieval
-
+Here are a few of the retrieval methods:
+<pre>
    var blogs = new Blogs();
    var allBlogs = blogs.All();
    var someBlogs = blogs.All(where: "DateCreated > @0", args: "1/1/2000");
    var aBlog = blogs.Single(someBlogId);
    var anotherBlog = blogs.SingleWhere("Title = @0", args: "Cool");
    var paged = blogs.Paged(pageSize: 10, currentPage: 1);
-
+</pre>
 
 ###Insert, Update, Save
-
+<pre>
    var newBlogId = blogs.Insert(new { Title = "Some Title" });
-
    blogs.Update(new { Title = "new title" }, newBlogId);
-
    blogs.Save(new { Title = "This will insert" });
    blogs.Save(new { Id = newBlogId, Title = "This will update" });
+</pre>
 
 ###Delete
-
+<pre>
    blogs.Delete(someBlogId);
-
+</pre>
 ##Intercepting Retrieval
 
 In DynamicRepository, a property: `public Func<dynamic, dynamic> Projection { get; set; }` has been added.  **Setting this property will tell DynamicRepository to execute the projection for any query that is executed.**
