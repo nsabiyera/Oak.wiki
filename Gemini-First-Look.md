@@ -56,4 +56,4 @@ Here is how you can get all the re-definable members on Gemini:
     IEnumerable<string, object> methods = gemini.Delegates();
 
 ##TL;DR;
-Gemini is really malleable.  Oak uses this malleable constructs to make your life easier.
+Gemini is really malleable.  Oak uses this malleable construct to make your life easier.
