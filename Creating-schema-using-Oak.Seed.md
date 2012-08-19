@@ -34,6 +34,7 @@ Executing the command _rake export_ will export all the queries currently writte
         }        
     }
 
+###Creating Tables
 Here is an example of creating a table that has a unique identifier as a primary key:
     
     public class Schema
@@ -81,6 +82,16 @@ Here is an example of creating a table that has a an auto increment primary key:
         }
     }      
 
+###Composite Primary Keys
+Here is an example of how you can create a table with a composite primary key:
+
+    Seed.CreateTable("WithComposites",
+        new { Id = "int", PrimaryKey = true },
+        new { CustomerId = "int", PrimaryKey = true },
+        new { Name = "nvarchar(255)" }
+    );
+
+###Foreign Keys
 Here is an example of two tables where one has a foreign key to another:
 
     Seed.CreateTable("Blogs",
@@ -95,6 +106,7 @@ Here is an example of two tables where one has a foreign key to another:
         new { Text = "nvarchar(max)" }
     );
 
+###Adding Columns
 Here is how you can add columns to an existing table:
 
     Seed.AddColumns("SampleTable"
@@ -102,6 +114,7 @@ Here is how you can add columns to an existing table:
         new { YetAnotherColumn = "nvarchar(max)" }
     );
 
+###Adhoc Changes
 For anything not directly supported by Seed, you can create an AdHoc change:
 
     public IEnumerable<string> AdHocChange()
@@ -119,3 +132,27 @@ For anything not directly supported by Seed, you can create an AdHoc change:
 
         yield return "drop table AnotherSampleTable";
     }
+
+###Dropping Columns
+Here is how you can drop a column:
+
+Given:
+    seed.CreateTable("Table1", 
+        seed.Id(),
+        new { Name = "nvarchar(255)" }
+    );
+
+You can do:
+    seed.DropColumn("Table1", "Name");
+
+###Renaming Columns
+Here is how you can rename columns:
+
+Given:
+    seed.CreateTable("Table1",
+        seed.Id(),
+        new { Name = "nvarchar(255)" }
+    );
+
+You can do:
+    seed.RenameColumn("Table1", "Name", "NewName");
