@@ -61,10 +61,16 @@ The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) wi
 
 ###Oak's Schema Generation - Seed
 - [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
-   - CreateTable
-   - AddColumn
+   - Creating Tables
+   - Primary Keys
+   - Default Values
+   - Nullable
+   - Foreign Keys
+   - Adding Columns
    - Adhoc Changes
-
+   - Dropping Columns
+   - Renaming Columns
+   
 - [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 ###Oak's Core Dynamic Construct - Gemini
