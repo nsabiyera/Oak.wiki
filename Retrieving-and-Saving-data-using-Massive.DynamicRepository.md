@@ -54,3 +54,13 @@ Here is another example where aliasing is performed on the columns that are retu
     }
 
 ##Intercepting Persistance
+
+If you've changed the what's being returned from a DyanmicRepository, you may have to override what gets saved to the repository.  You can do so by overriding `public virtual IDictionary<string, object> GetAttributesToSave(object o)`  Here is an example of how to override this method.
+
+        public override IDictionary<string, object> GetAttributesToSave(object o)
+        {
+            var attributes = base.GetAttributesToSave(o);
+            attributes.Remove("SomeProperty);
+            attributes.Add("LastSaved", DateTime.Now);
+            return attributes;
+        }
