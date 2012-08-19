@@ -17,6 +17,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
 
 ###Oak's Entity Model - Cambium
 - [Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository).  Topics covered on the Associations Page:
+    - CRUD
     - Intercepting Retrieval
     - Intercepting Persistance
 
