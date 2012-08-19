@@ -48,6 +48,11 @@ Here is another example where aliasing is performed on the columns that are retu
                 //we can add properties on the fly like so
                 d.FirstName = d.First_Name;
 
+                //the class type for d is Gemini
+                //Gemini has methods that allow you to delete properties
+                //all together
+                d.DeleteMember("First_Name");
+
                 return d;
             }
         }
@@ -55,7 +60,7 @@ Here is another example where aliasing is performed on the columns that are retu
 
 ##Intercepting Persistance
 
-If you've changed the what's being returned from a DyanmicRepository, you may have to override what gets saved to the repository.  You can do so by overriding `public virtual IDictionary<string, object> GetAttributesToSave(object o)`  Here is an example of how to override this method.
+If you've changed what's being returned from a DynamicRepository, you may have to override what gets saved to the repository.  You can do so by overriding `public virtual IDictionary<string, object> GetAttributesToSave(object o)`  Here is an example of how to override this method.
 
         public override IDictionary<string, object> GetAttributesToSave(object o)
         {
