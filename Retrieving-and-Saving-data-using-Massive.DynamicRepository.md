@@ -21,6 +21,8 @@ You can do more interesting thing than just return a new type.  Because the valu
     {
         public Animals()
         {
+            //these objects returned from this method do not have to 
+            //derive from the same type (it's dynamic)
             Projection = d =>
             {
                 if(d.SomeColumnInRow == "Mammal") return new Mammal(d);
