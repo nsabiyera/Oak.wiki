@@ -1,4 +1,4 @@
-DynamicRepository is an altered version of [Massive](https://github.com/robconery/massive).  The api is mostly the same except a few hooks have been added to allow for queries to return and save something other than just an ExpandoObject.  
+DynamicRepository is an altered version of [Massive](https://github.com/robconery/massive).  The api is mostly the same except a few hooks have been added to allow for queries to return and save something other than just an <del>ExpandoObject</del> Gemini.  
 
 ##Intercepting Retrieval
 
@@ -10,7 +10,7 @@ Here is an example of a projection being defined for a DynamicRepository:
     {
         public Blogs()
         {
-            //for any query given, a Blog will be returned as opposed to an ExpandoObject
+            //for any query given, a Blog will be returned as opposed to an <del>ExpandoObject</del> Gemini
             Projection = d => new Blog(d);
         }
     }
