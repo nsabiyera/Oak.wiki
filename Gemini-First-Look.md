@@ -11,13 +11,26 @@ you can add properties to this entity through simple assignment:
 
     gemini.MiddleInitial = "J";
 
-you can add methods on a Gemini if you are so inclined:
+##ToString
+Gemini's ToString() will give you it's entire object graph.  An example:
+    
+    this (Gemini):
+        FirstName: "Jane"
+        LastName: "Doe"
+        MiddleInitial: "J"
+
+In the immediate window for Visual Studio, you can get this nice output using this line (observer the ",nq"):
+
+    gemini.ToString(),nq   
+
+##Adding Methods
+You can add methods on a Gemini if you are so inclined:
 
     gemini.SayHello = new DynamicFunction(() => "Hello");
     //calling method
     gemini.SayHello();
 
-you can add methods that take in parameters:
+You can add methods that take in parameters:
 
     gemini.SayHello = new DynamicFunctionWithParam(d => "Hello " + d.NickName);
     //calling method
@@ -25,7 +38,8 @@ you can add methods that take in parameters:
     //or
     gemini.SayHello(new { NickName = "Slick" });
 
-here are a few more things you can do with Gemini.  This are used heavily by Cambium (Oaks dynamic entity model) to provide you an incredibly rich object graph.
+##Introspection
+Here are a few more things you can do with Gemini.  This are used heavily by Cambium (Oaks dynamic entity model) to provide you an incredibly rich object graph.
 
     gemini.SetMember("FirstName", "New First Name");
     gemini.GetMember("LastName");
