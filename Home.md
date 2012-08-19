@@ -12,6 +12,9 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
 - The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak) for instructions on building the sample apps).
 - [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 
+###Gemini First Look
+- Gemini is really important piece of Oak, take a moment to read [Gemini First Look](https://github.com/amirrajan/Oak/wiki/Gemini-First-Look)
+
 ###Oak's Entity Model - Cambium
 - [Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository).  Topics covered on the Associations Page:
     - Intercepting Retrieval
