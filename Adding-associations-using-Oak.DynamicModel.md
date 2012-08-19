@@ -306,3 +306,22 @@ An customer has one supplier through a distribution channel.
     Customers customers = new Customers();
     dynamic customer = customers.Single(/* some id */);
     customer.Supplier();
+
+
+##Eager Loading
+Eager loading is provided on all enumerable that exist on a dynamic model.  <b>Eager loading is performed through the Include method</b>.  Here are some examples of how to eager load.
+
+Eager loading an association where a Blog has many Comments:
+    
+    dynamic blogs = new Blogs(); //this is a class of type DynamicRepository
+    dynamic allBlogs = blogs.All().Include("Comments"); //at this point all comments for all blogs have been eagerloaded
+
+Eager loading an assocation where a Comment belongs to a Blog:
+
+    dynamic comments = new Comments(); //this is a class of type DynamicRepository
+    dynamic allComments = comments.All().Include("Blog"); //at this point Blogs have been eager loaded into comment references
+
+Eager loading multiple associations.  In this example a Screencast has many Presenters and Tags:
+
+    dynamic screencasts = new Screencasts();
+    dynamic allScreencasts = screencasts.All().Include("Presenters", "Tags");
