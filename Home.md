@@ -20,8 +20,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - CRUD
     - Intercepting Retrieval
     - Intercepting Persistance
-
-
+<br/><br/>
 - [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel). Topics covered on the Validations Page:
     - Acceptance
     - Confirmation
@@ -32,7 +31,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - Presence
     - Uniqueness
     - Conditional Validation
-<br/>
+<br/><br/>
 - [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel). Topics covered on the Associations Page:
     - HasMany
     - BelongsTo
@@ -41,12 +40,12 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - HasOne
     - HasOneThrough
     - Eager Loading
-<br/>
+<br/><br/>
 - [Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel).  Topics covered on the Change Tracking Page:
     - HasChanged
     - Original
     - Changes
-<br/>
+<br/><br/>
 ###Oak's Schema Generation - Seed
 - [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
    - Creating Tables
@@ -58,7 +57,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
    - Adhoc Changes
    - Dropping Columns
    - Renaming Columns
-<br/>
+<br/><br/>
 - [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 ###Oak's Core Dynamic Construct - Gemini
