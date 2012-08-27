@@ -23,6 +23,12 @@ In the immediate window for Visual Studio, you can get this nice output using th
 
     gemini.ToString(),nq   
 
+##RespondsTo
+This is a really helpful method that you should get familiar with.  An example:
+
+    gemini.RespondsTo("FirstName"); //this would return true
+    gemini.RespondsTo("IDontExist"); //this would return false
+
 ##Adding Methods
 You can add methods on a Gemini if you are so inclined:
 
