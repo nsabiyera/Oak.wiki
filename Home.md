@@ -45,7 +45,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - HasChanged
     - Original
     - Changes
-<br/><br/>
+<br/>
 
 ###Oak's Schema Generation - Seed
 - [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
