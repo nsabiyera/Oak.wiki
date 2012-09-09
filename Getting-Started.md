@@ -22,24 +22,21 @@ You can add Oak to an existing application using the some or all of the steps be
 ###Bootstrap Web App
 5. Add the following line to your global asax to boot strap dynamic model binding: 
 <pre>
-    using Oak;
+using Oak;
    
-    //global.asax.cs
-    public class MvcApplication : HttpApplication
+//global.asax.cs
+public class MvcApplication : HttpApplication
+{
+    public MvcApplication()
     {
-        public MvcApplication()
-        {
-             DebugBootStrap.Init(this);
-        }
-
-        protected void Application_Start()
-        {
-            ...
-
-            BootStrap.Init();
-        }
+         DebugBootStrap.Init(this);
     }
-
+    protected void Application_Start()
+    {
+        ...
+        BootStrap.Init();
+    }
+}
 </pre>    
 
 ###Setup Tests
