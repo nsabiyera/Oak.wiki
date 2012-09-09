@@ -36,7 +36,7 @@ You can add Oak to an existing application using the some or all of the steps be
             ...
             BootStrap.Init();
         }
-}
+    }
     
 
 ###Setup Tests
