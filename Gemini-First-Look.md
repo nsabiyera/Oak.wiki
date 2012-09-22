@@ -19,7 +19,7 @@ Gemini's ToString() will give you it's entire object graph.  An example:
         LastName: "Doe"
         MiddleInitial: "J"
 
-In the immediate window for Visual Studio, you can get this nice output using this line (observer the ",nq"):
+In the immediate window for Visual Studio, you can get this nice output using this line (observe the ",nq"):
 
     gemini.ToString(),nq   
 
