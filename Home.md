@@ -21,6 +21,15 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - Intercepting Retrieval
     - Intercepting Persistance
 <br/><br/>
+- [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel). Topics covered on the Associations Page:
+    - HasMany
+    - BelongsTo
+    - HasManyAndBelongsTo
+    - HasManyThrough
+    - HasOne
+    - HasOneThrough
+    - Eager Loading
+<br/><br/>
 - [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel). Topics covered on the Validations Page:
     - Acceptance
     - Confirmation
@@ -31,15 +40,6 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - Presence
     - Uniqueness
     - Conditional Validation
-<br/><br/>
-- [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel). Topics covered on the Associations Page:
-    - HasMany
-    - BelongsTo
-    - HasManyAndBelongsTo
-    - HasManyThrough
-    - HasOne
-    - HasOneThrough
-    - Eager Loading
 <br/><br/>
 - [Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel).  Topics covered on the Change Tracking Page:
     - HasChanged
