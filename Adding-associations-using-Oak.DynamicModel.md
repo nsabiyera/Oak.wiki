@@ -2,28 +2,20 @@ DynamicModel allows you to extend behavior of a class dynamically. This mechanis
 
     public class Blog : DynamicModel
     {
-        public Blog() : this(new { }) //parameterless contructor is optional
-        { 
-        }
+        //parameterless contructor is optional
+        public Blog() : this(new { }) { }
 
-        public Blog(dynamic dto) : base(dto)
-        {
-
-        }
+        public Blog(dynamic dto) : base(dto) { }
     }
 
 Once you have defined the basic DynamicModel, you can add associations by adding the following method:
     
     public class Blog : DynamicModel
     {
-        public Blog() : this(new { }) //parameterless contructor is optional
-        { 
-        }
+        //parameterless contructor is optional
+        public Blog() : this(new { }) { }
 
-        public Blog(dynamic dto) : base(dto)
-        {
-            
-        }
+        public Blog(dynamic dto) : base(dto) { }
 
         //adding this method to your DynamicModel gives it association capabilities
         IEnumerable<dynamic> Associates()
@@ -80,11 +72,17 @@ Let's assume that a blog with Id **1** has a few comments:
 
     Blogs blogs = new Blogs();
     dynamic blog = blogs.Single(1); //retrieve a blog with id 1 using the dynamic repository
+    var comments = new Comments(); //dynamic repository declared for comments
     blog.Comments(); //HasMany added a method Comments()
     blog.CommentsIds(); //HasMany added a method CommentIds() 
     var newComment = blog.Comments().New(); //this method will create a comment associated with this blog
+    comments.Insert(newComment);
     var anotherNewComment = 
         blog.Comments().New(new { Text = "Some Value" }); //same thing except it sets properties too
+    comments.Insert(anotherNewComment);
+    var oneMoreComment = 
+        blog.NewComment(new { Text = "Some Value });
+    comments.Insert(oneMoreComment);
 
 ###BelongsTo
 ---
