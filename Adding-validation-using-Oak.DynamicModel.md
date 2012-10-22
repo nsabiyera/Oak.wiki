@@ -59,7 +59,9 @@ Here are the validation options that are currently available along with sample u
                 ErrorMessage = "You have not typed out the acceptance. Type I Accept."
                 /*
                 The ErrorMessage property can be defined for lazy evaluation using the following:
-                ErrorMessage = new DynamicFunction(() => "You have not typed out the acceptance. Type I Accept. The current value is: " + _.TypedOutAcceptance);
+                ErrorMessage = 
+                    new DynamicFunction(() => 
+                        "You have not typed out the acceptance. Type I Accept. The current value is: " + _.TypedOutAcceptance);
                 */
             };
         }
