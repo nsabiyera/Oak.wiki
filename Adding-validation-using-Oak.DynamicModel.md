@@ -2,28 +2,18 @@ DynamicModel allows you to extend behavior of a class dynamically.  This mechani
 
     public class Blog : DynamicModel
     {
-        public Blog() : this(new { }) //parameterless contructor is optional
-        { 
-        }
+        public Blog() : this(new { }) { } //parameterless contructor is optional
 
-        public Blog(dynamic dto) : base(dto)
-        {
-            
-        }
+        public Blog(dynamic dto) : base(dto) { }
     }
 
 Once you have defined the basic DynamicModel, you can add validation by adding the following method:
     
     public class Blog : DynamicModel
     {
-        public Blog() : this(new { }) //parameterless contructor is optional
-        { 
-        }
+        public Blog() : this(new { }) { } //parameterless contructor is optional
 
-        public Blog(dynamic dto) : base(dto)
-        {
-            
-        }
+        public Blog(dynamic dto) : base(dto) { }
 
         //adding this method to your DynamicModel gives it validation capabilities
         public IEnumerable<dynamic> Validates()
@@ -67,6 +57,10 @@ Here are the validation options that are currently available along with sample u
             {
                 Accept = "I Agree",
                 ErrorMessage = "You have not typed out the acceptance. Type I Accept."
+                /*
+                The ErrorMessage property can be defined for lazy evaluation using the following:
+                ErrorMessage = new DynamicFunction(() => "You have not typed out the acceptance. Type I Accept. The current value is: " + _.TypedOutAcceptance);
+                */
             };
         }
     }
