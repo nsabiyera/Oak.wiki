@@ -64,7 +64,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
 - [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 ###Oak's Core Dynamic Construct - Gemini
-- Gemini: C# dynamic typing (TODO)
+- [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive)
 
 ###Supporting Frameworks
 - Continuous testing using [NSpec](http://nspec.org)
