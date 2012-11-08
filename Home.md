@@ -45,6 +45,10 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - HasChanged
     - Original
     - Changes
+<br/><br/>
+- [Memoize](https://github.com/amirrajan/Oak/wiki/memoize)
+<br/>
+- [StrongParameters](https://github.com/amirrajan/Oak/wiki/strongparameters)
 <br/>
 
 ###Oak's Schema Generation - Seed
