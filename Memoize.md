@@ -25,7 +25,7 @@ The Memoize module allows you to cache values of methods.  Declare a method call
         }
     }
 
-Usage:
+Behavior:
 
     dynamic slowPerson = new SlowPerson();
 
