@@ -1,3 +1,5 @@
+The Memoize module allows you to cache values of methods.  Declare a method called Memoize and return all methods that you want cached.  The method return value is cached for each variation of parameters.  Here is a sample usage:
+
     public class SlowPerson : Gemini
     {
         //we can define this at the entry point of our application
