@@ -16,12 +16,12 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
 - Gemini is a really important piece of Oak, take a moment to read [Gemini First Look](https://github.com/amirrajan/Oak/wiki/Gemini-First-Look)
 
 ###Oak's Entity Model - Cambium
-- [Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository).  Topics covered on the Associations Page:
+- **[Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**.  Topics covered on the Associations Page:
     - CRUD
     - Intercepting Retrieval
     - Intercepting Persistance
 <br/><br/>
-- [Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel). Topics covered on the Associations Page:
+- **[Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**. Topics covered on the Associations Page:
     - HasMany
     - BelongsTo
     - HasManyAndBelongsTo
@@ -30,7 +30,7 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - HasOneThrough
     - Eager Loading
 <br/><br/>
-- [Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel). Topics covered on the Validations Page:
+- **[Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**. Topics covered on the Validations Page:
     - Acceptance
     - Confirmation
     - Exclusion
@@ -41,12 +41,12 @@ Oak brings **frictionless development and dynamic typing** to ASP.NET MVC.
     - Uniqueness
     - Conditional Validation
 <br/><br/>
-- [Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel).  Topics covered on the Change Tracking Page:
+- **[Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**.  Topics covered on the Change Tracking Page:
     - HasChanged
     - Original
     - Changes
 <br/><br/>
-- [Memoize](https://github.com/amirrajan/Oak/wiki/memoize)
+- **[Memoize](https://github.com/amirrajan/Oak/wiki/memoize)**
 <br/>
 
 ###Oak's Schema Generation - Seed
