@@ -1,16 +1,17 @@
 dynamic C#
 ======================
-One of the most underutilized features in C# 4.0+ is the dynamic keyword.  There is some serious power that can be leveraged and I hope to shed some light on this neglected little feature.
+One of the most underutilized and useful features in C# 4.0+ is the dynamic keyword.  There is some serious power that can be leveraged and I hope to shed some light on this neglected little feature.
 
 TL;DR;
 ======================
-I've created a nuget package called [gemini](http://nuget.org/packages/gemini), and have created a dynamic stack built on ASP.NET MVC called [Oak](http://amirrajan.github.com/Oak). Use them to kickstart dynamic work that you want to do.  If you want to create your own dynamic runtime objects, take a look at System.DynamicObject and study its API.
+I've created a nuget package called [gemini](http://nuget.org/packages/gemini) that you can use to kickstart dynamic work that you want to do.  If you want to create your own dynamic runtime objects, take a look at System.DynamicObject and study its API.
 
-Level 1 - Introducing ExpandoObject
+Introducing ExpandoObject
 ======================
 The .Net Framework comes with a dynamic object called ExpandoObject.  This class inherits from System.DynamicObject which gives it some interesting capabilities.  Here is an example:
 
     //instantiate an instance of ExpandoObject
+    //but use the dynamic keyword
     dynamic person = new ExpandoObject();
 
     //add properties on the fly. cool
@@ -27,14 +28,14 @@ The .Net Framework comes with a dynamic object called ExpandoObject.  This class
     //this would print out "Jane Doe says hello";
     Console.WriteLine(person.SayHello());
 
-It's a pretty nifty little class.  Wouldn't it be cool if you could inherit from ExpandoObject and add the ability to take on properties and methods to your own class?  **Well...you cant.**
+It's a pretty nifty little class.  Wouldn't it be cool if you could inherit from ExpandoObject and add the ability to take on properties and methods to your own class?  **Well...you cant.**  Keep in mind that ExpandoObject doesn't contain any compile time properties, which is why you have to use the dynamic keyword.  If you used the typed version of ExpandoObject, you would get compiler errors when setting the FirstName, LastName and SayHello members.
 
-Level 2 - Enter Gemini 
+Enter Gemini 
 ======================
-Surely there are some benefits to attaching methods and properties to your own classes dynamically.  Let's use a dynamic class that I've created and explore the dynamic capabilities of C#.  We'll start with saying hello and build up to some very interesting examples:
+Surely there are some benefits to attaching methods and properties to your own classes dynamically.  Let's use a class that I've created and explore the dynamic capabilities of C#.  We'll start with saying hello and build up to some very interesting examples:
 
-    //class inerhits from gemini
-    //a construct that gives you dynamic awesomeness
+    //class inerhits from gemini, a construct
+    //that gives you dynamic awesomeness
     public class Person : Gemini 
     {
         //base constructors for setting initial values
@@ -92,8 +93,10 @@ Some subtle things to note:
   - no need to create auto-properties, any dynamic member on a class can be accessed via the _ property
   - the SayHelloTo method can take in parameters in many different forms, you'll notice that all the variations work because the objects passed in all respond the FirstName and LastName properties
 
+We are again using the dynamic keyword.  The Person class doesn't have any compile time properties defined (or public methods for that matter).  We use the dynamic keyword to bypass the compiler (otherwise we would get compiler errors).  This allows us to create properties and methods on the fly during runtime.
 
-Level 3 - Adding Members on the Fly
+
+Adding Members on the Fly
 ===================================
 Now that you have an understanding of the general mechanics of Gemini (how to access properties, how to call dynamic methods). Let's do something crazy. We'll redefine what SayHelloTo does, ninja style.  We can add this line to some entry point to our application:
 
@@ -104,7 +107,7 @@ Now that you have an understanding of the general mechanics of Gemini (how to ac
     //for all instances of Person
     Gemini.Extend<Person>(person =>
     {
-        //redefine the SayHelloTo method to casually say
+        //redefine the SayHelloTo method to "casually" say
         //hello to another person as opposed to its default
         //behavior
         person.SayHelloTo = new DynamicFunctionWithParam(otherPerson => 
@@ -131,8 +134,13 @@ You can also change the implementation on the fly for a single instance, it's us
     //prints "Mock hello to Jane Doe"
     Console.WriteLine(person.SayHello(FirstName: "Jane", LastName: "Doe"));
 
+Gemini is a construct that inherits from DynamicObject, a class in the .Net 4.0 Base Common Library.  DynamicObject paired up with the dynamic keyword gives us the ability to intercept pretty much any call made to an object.  Gemini uses this interception capability to hook up and execute runtime bound methods like the ones defined above.  Here are just a few of the methods you have at your disposal if you inherit from System.DynamicObject:
+  - TryGetMember: this method is invoked if an object is attempting to access a property that doesn't exist
+  - TrySetMember: this method is invoked if an object is attempting to set a property that doesn't exist
+  - TryInvokeMember: this method is invoked if an object is attempting to execute a method that doesn't exist
 
-Level 4 - Do Something Useful
+
+Do Something Useful
 ==============================
 All the examples so far have been trivial (I wanted to ease you into this new paradigm). Here is an example where we surgically add a method that does HTML formatting: 
 
@@ -167,7 +175,9 @@ All the examples so far have been trivial (I wanted to ease you into this new pa
 
 Now, any instance of Person will automatically get an Html method for each property. Any class that inherits from Person would also get this capability.
 
-Level 5 - Modules
+I hope you are starting to see some of the benefits of using the dynamic keyword in conjunction with classes that inherit from DynamicObject. If you were to create this kind of capability with strict static typing, you would have to define a method for **every** property on **every** class.  Because we have bypassed the compiler, we can use a convention based approach and dynamically invoke these methods instead.
+
+Modules
 ========================
 Gemini's Extend method can take in a delegate to do some light changes to objects. You can create modules to do more of the heavy lifting. Here is the same HTML capability but as a module:
 
@@ -207,14 +217,17 @@ Gemini's Extend method can take in a delegate to do some light changes to object
     //extend all instances of Person with HtmlFormatting
     Gemini.Extend<Person, HtmlFormatting>()
     
-    //and of course, if you have other modules defined,
+    //Extra Credit:
+    //if you have other modules defined,
     //you can extend an object with those also (a form of multiple inheritence)
     Gemini.Extend<Person, ModuleA>()
     Gemini.Extend<Person, ModuleB>()
 
 There are some inherit benefits to using modules like this. During design time, you can independently test each module and then "mix" them all together during run time.  It leads to a very component based approach where an object gains capabilities at different layers. jQuery is a perfect example of a module based approach, you download a plug-in, which get's mixed into all jQuery object...instant awesomeness!
 
-Level 6 - Lazy 
+Being able to mix in different modules gives you a form of multiple inheritence. You can have independent components that all perform a specific task and then mix these capabilities into your objects at runtime.  With static C#, you are limited to extension methods and interfaces (and the contraints of the compiler).
+
+Lazy 
 =========================
 With dynamic typing, you can lazily add methods to a class.  Here is another way you can add HTML capabilities to a class on demand.
 
@@ -276,6 +289,7 @@ And here is the usage:
 
 Keep in mind that dynamic objects just need to have a method before invocation. The method missing on Person could have also been defined like this:
 
+    //an empty Person class
     public class Person : Gemini
     {
     }
@@ -302,9 +316,9 @@ Keep in mind that dynamic objects just need to have a method before invocation. 
         });
     });
 
-I can't stress enough how many incredible things can be done with the ability to manipulate objects on the fly.  Let's take a look at a few modules that have been developed are available in [Oak](http://amirrajan.github.com/Oak).
+I can't stress enough how many incredible things can be done with the ability to manipulate objects on the fly.  Now we can have classes that create methods **only when the need them**...the dynamic keyword has afforded us this capability :-)
 
-Level 7 - Show me MOAR
+Show me MOAR
 =========================
 Let's take this module pattern for a test drive and see how a class can quickly gain some powerful capabilities.  Let's say I have a module called Validations.  We'll take a UserRegistration class and see how the object morphs as this module is mixed in:
     
@@ -343,7 +357,7 @@ Now lets include Validations:
 
         //defining a method called validates gives an object validation capabilities,
         //if you don't define this method, the validations module simply ignores
-        //the request and won't attach validation methods to your object
+        //the mixin and won't attach validation methods to your object
         IEnumerable<dynamic> Validates()
         {
             //verify that the email matches a specfic format
@@ -372,6 +386,7 @@ With the Validations module mixed in, performing a ToString() on this object wil
 
 The validations module **added properties and methods for us without the need for inheritance**.  Specifically, we stated that the password requires confirmation.  Given that, the validation rule added the PasswordConfirmation property for us. Here is a sample of using the validations module:
 
+    //all dynamically typed so we bypass the compiler
     dynamic userRegistration = new UserRegistration(new
     {
         Email = "user@example.com",
@@ -398,7 +413,8 @@ The validations module **added properties and methods for us without the need fo
     //this would return "Email is invalid."
     userRegistration.FirstError();
 
-Level 8 - Still not convinced, show me MOAR
+
+Still not convinced, show me MOAR
 ===========================================
 Ever wanted to cache the values returned from long running methods?  Here is an example of a module called Memoize.
 
@@ -434,7 +450,8 @@ Now lets memoize the long running SayHello method using a module:
 
         dynamic SayHello(dynamic otherPerson)
         {
-            System.Threading.Thread.Sleep(10000); //wait an uncomfortable 10 seconds and then say hello
+            //wait an uncomfortable 10 seconds and then say hello
+            System.Threading.Thread.Sleep(10000);
 
             return "Hello " + otherPerson.Name;
         }
@@ -458,13 +475,11 @@ That's it.  The SayHello method is now memoized. Here is the behavior of the mem
 
 Take a moment and reflect on this module.  With very little code, I was able to do a parameter by parameter cache for a method.  It's hard to create something this elegant in a strongly typed world (I've searched around and the best I've seen is memoization at the functional level, if someone can think of a elegant solution I'll be happy to update this blog post with your implementation).  Also, **keep in mind that you can include multiple modules into any class**.
 
-Level 9 - Step aside, Compiler.
-================================
-There are some instances where going dynamic gives you a significant advantage.  **When you start using more of these dynamic techniques, you'll find that you don't need IOC containers, dependency inversion, and AOP frameworks. These constructs were invented to get around the limitations of a statically typed language**.  Creating modules that are mixed into your components flat out reduces the amount of repetitive code that you write...it's simply just less code that you have to maintain.  When you start using dynamic constructs, you may find that you stop caring about what something is and just concentrate on what something does. You also stop using interfaces to define contracts and just rely on introspection (eg: "does this object respond to this method?").  I expect a healthy amount of skepticism.  It's jarring to take this approach to development to say the least.  But that's why I wrote this wiki entry.  It's gives us a means to have a conversation about dynamic C# (open a github issue if you'd like).  Evaluate dynamic C#, try it out, take a look at [Oak](http://amirrajan.github.com/Oak), and ask yourself the hard questions about what benefits the compiler is really giving you...you may find yourself saying "step aside, compiler".
+The Validations and Memoize modules are actually part of [Oak](http://amirrajan.github.com/Oak) (a dynamic suite that augments ASP.NET MVC).
 
 All the source is online:
-  - [Oak](http://amirrajan.github.com/Oak)
   - [Nuget package for Gemini](http://nuget.org/packages/Gemini)
+  - [Oak](http://amirrajan.github.com/Oak)
   - [Source for the core Gemini construct](https://github.com/amirrajan/Oak/blob/master/Oak/Gemini.cs)
   - [Validations Module Usage](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)
   - [Source for the Validations Module](https://github.com/amirrajan/Oak/blob/master/Oak/Validation.cs)
