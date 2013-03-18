@@ -4,7 +4,7 @@ DynamicModel allows you to extend behavior of a class dynamically.  This mechani
     {
         public Blog() : this(new { }) { } //parameterless contructor is optional
 
-        public Blog(dynamic dto) : base(dto) { }
+        public Blog(object dto) : base(dto) { }
     }
 
 Once you have defined the basic DynamicModel, you can add validation by adding the following method:
@@ -13,7 +13,7 @@ Once you have defined the basic DynamicModel, you can add validation by adding t
     {
         public Blog() : this(new { }) { } //parameterless contructor is optional
 
-        public Blog(dynamic dto) : base(dto) { }
+        public Blog(object dto) : base(dto) { }
 
         //adding this method to your DynamicModel gives it validation capabilities
         public IEnumerable<dynamic> Validates()
@@ -80,7 +80,7 @@ Here are the validation options that are currently available along with sample u
         {
         }
 
-        public Person(dynamic dto)
+        public Person(object dto)
         {
             
         }
@@ -161,7 +161,7 @@ Here are the validation options that are currently available along with sample u
         {
         }
 
-        public Player(dynamic dto)
+        public Player(object dto)
         {
             
         }
@@ -193,7 +193,7 @@ Here are the validation options that are currently available along with sample u
 
         }
 
-        public Book(dynamic dto)
+        public Book(object dto)
         {
             
         }
@@ -239,7 +239,7 @@ Here are the validation options that are currently available along with sample u
         {
         }
 
-        public User(dynamic dto)
+        public User(object dto)
         {
             users = new Users();
 
