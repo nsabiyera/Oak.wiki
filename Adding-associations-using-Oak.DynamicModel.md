@@ -5,7 +5,7 @@ DynamicModel allows you to extend behavior of a class dynamically. This mechanis
         //parameterless contructor is optional
         public Blog() : this(new { }) { }
 
-        public Blog(dynamic dto) : base(dto) { }
+        public Blog(object dto) : base(dto) { }
     }
 
 Once you have defined the basic DynamicModel, you can add associations by adding the following method:
@@ -15,7 +15,7 @@ Once you have defined the basic DynamicModel, you can add associations by adding
         //parameterless contructor is optional
         public Blog() : this(new { }) { }
 
-        public Blog(dynamic dto) : base(dto) { }
+        public Blog(object dto) : base(dto) { }
 
         //adding this method to your DynamicModel gives it association capabilities
         IEnumerable<dynamic> Associates()
@@ -59,7 +59,7 @@ For example, if Blogs HasMany Comments:
         Comments comments = new Comments();
         public Blog() : this(new { }) { }
 
-        public Blog(dynamic entity) : base(dto) { }
+        public Blog(object entity) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
@@ -105,7 +105,7 @@ A comment belongs to a blog.
     public class Comment : DynamicModel
     {
         Blogs blogs = new Blogs();
-        public Comment(dynamic dto) : base(dto) { }
+        public Comment(object dto) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
@@ -149,7 +149,7 @@ A student has many courses, courses have many students.
         Students students = new Students();
         Courses courses = new Courses();
 
-        public User(dynamic entity) : base(dto) { }
+        public User(object entity) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
@@ -162,7 +162,7 @@ A student has many courses, courses have many students.
         Students students = new Students();
         Courses courses = new Courses();
 
-        public Course(dynamic entity) : base(dto) { }
+        public Course(object entity) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
@@ -214,7 +214,7 @@ A user has many games through a library.
         Games games = new Games();
         Library library = new Library();
 
-        public User(dynamic entity) : base(dto) { }
+        public User(object entity) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
@@ -252,7 +252,7 @@ An author has one profile.
     public class Author : DynamicModel
     {
         Profiles profiles = new Profiles();
-        public Author(dynamic dto) : base(dto) { }
+        public Author(object dto) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
@@ -292,7 +292,7 @@ An customer has one supplier through a distribution channel.
         Suppliers suppliers = new Suppliers();
         DistributionChannels distributionChannel = new DistributionChannels();
 
-        public Customer(dynamic dto) : base(dto) { }
+        public Customer(object dto) : base(dto) { }
 
         public IEnumerable<dynamic> Associates()
         {
