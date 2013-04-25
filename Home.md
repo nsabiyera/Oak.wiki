@@ -6,8 +6,6 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
 - Read through [Oak's GitHub Page](http://amirrajan.github.com/Oak)
   - install the pre-requisites (the information is on Oak's GitHub page)
   - watch the screencast(s) (they are also on Oak's GitHub page)
-- [Here is a blog series](http://amirrajan.net/Blog/dynamic-asp.net-mvc) on dynamic ASP.NET MVC that you may want to skim through.
-- <b>Did I mention that it's probably a good idea to read through [Oak's GitHub Page](http://amirrajan.github.com/Oak) ... :-)</b>
 - The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
 - [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 
