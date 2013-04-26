@@ -2,12 +2,12 @@
 Oak brings frictionless development for ASP.NET MVC single page web apps, and brings prototypical and dynamic capabilities C#.
 
 ###Getting Started
-- Watch the four 10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
 - Read through [Oak's GitHub Page](http://amirrajan.github.com/Oak)
-  - install the pre-requisites (the information is on Oak's GitHub page)
-  - watch the screencast(s) (they are also on Oak's GitHub page)
-  - try out the interactive tutorial: instructions are on Oak's GitHub Page.
-- The [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) will give you the lay of the land (refer to [Oak's github page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
+- Watch the four 10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
+- Install the pre-requisites (the information is on Oak's GitHub page)
+- Try out the interactive tutorial (instructions are on Oak's GitHub Page).
+- Take a look at the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps). They will give you the lay of the land (refer to [Oak's GitHub page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
+- Wiki topics will give you API's and sample usages.
 - [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 
 ###Gemini First Look
