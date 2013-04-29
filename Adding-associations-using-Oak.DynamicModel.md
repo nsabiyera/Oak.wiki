@@ -129,6 +129,11 @@ Overrides to change what columns and values are used:
 
 Sample usage:
 
+    Given Schema:
+    - Blogs table with columns: BlogId, Name
+    - tbl\_Comments table with columns: Id, Text, fk\_BlogId
+
+    //assciation method on Blog : DynamicModel
     public IEnumerable<dynamic> Associates()
     {
         yield return new HasMany(comments) 
@@ -172,6 +177,58 @@ A comment belongs to a blog.
     Comments comments = new Comments();
     var comment = comments.Single(/*some id*/);
     var blog = comment.Blog(); //Blog method is added to Comment
+
+####Sql and Overrides
+BelongsTo has a number of overrides, to control how the association queries for data. The overrides are provided as auto properties.
+
+Here are the overrides for BelongsTo:
+
+- MethodName: changes the name of the association method
+
+Sample usage:
+
+    public IEnumerable<dynamic> Associates()
+    {
+        yield return new BelongsTo(blogs) { MethodName = "TheBlog" }
+    }
+
+    //instead of 
+    comment.Blog()
+
+    //the method will now be called
+    comment.TheBlog()
+
+Here is the sql that will be generated for BelongsTo:
+    
+    select * from {fromTable} 
+    where {primaryKey}
+    in ({inClause})
+
+Overrides to change what columns and values are used:
+
+- IdColumnOfParentTable: changes the {primaryKey}
+- PropertyContainingIdValue: the name of the property on the class that contains the id value {inClause}
+- Repository.TableName: maps to the {fromTable}, the TableName is supplied by the repository passed into the constructor.
+
+Sample usage:
+
+    //repository reference with table name override
+    public Blogs : DynamicRepository
+    {
+        public Blogs() : base(tableName: "tbl_Blog") { }
+    }
+
+    //in Comment : DynamicModel
+    Blogs blogs = new Blogs();
+
+    public IEnumerable<dynamic> Associates()
+    {
+        yield return new BelongsTo(blogs) 
+        { 
+            IdColumnOfParentTable = "BlogId",
+            PropertyContainingIdValue = "RelatedToBlogId"
+        }
+    }
 
 ###HasManyAndBelongsTo
 ---
