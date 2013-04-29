@@ -1,5 +1,5 @@
 ##Links
-- [General Usage](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#general-usage)
+- [General Usage](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#general-usage) eg: A blog has many comments.
 - [HasMany](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany)
 - [BelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#belongsto)
 - [HasManyAndBelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmanyandbelongsto)
