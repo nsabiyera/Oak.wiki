@@ -131,7 +131,7 @@ Sample usage:
 
     Given Schema:
     - Blogs table with columns: BlogId, Name
-    - tbl\_Comments table with columns: Id, Text, fk\_BlogId
+    - tbl_Comments table with columns: Id, Text, fk_BlogId
 
     //assciation method on Blog : DynamicModel
     public IEnumerable<dynamic> Associates()
