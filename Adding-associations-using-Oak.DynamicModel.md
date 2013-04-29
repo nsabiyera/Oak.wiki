@@ -85,12 +85,6 @@ Let's assume that a blog with Id **1** has a few comments:
     comments.Insert(oneMoreComment);
 
 ####Sql and Overrides
-Here is the sql that will be generated for HasMany:
-    
-    select {childTable}.* 
-    from {childTable} 
-    where {foreignKey} in ({inClause})
-
 HasMany has a number of overrides, to control how the association queries, the overrides are provided as auto properties.
 
 Here are the overrides for HasMany (reference sql above):
@@ -107,6 +101,14 @@ Here are the overrides for HasMany (reference sql above):
 
     //the method will now be called
     blog.TheComments()
+
+Here is the sql that will be generated for HasMany:
+    
+    select {childTable}.* 
+    from {childTable} 
+    where {foreignKey} in ({inClause})
+
+Overrides to change what columns and values are used:
 
 - ForeignKey: changes the {foreignKey}
 - TableName: changes the {childTable}
