@@ -311,6 +311,45 @@ Let's assume a course with an Id **1** has a few students:
     course.StudentIds();
     course.Students().First().Course(); //reference back to the course that the student belongs to
 
+####Sql and Overrides
+HasManyAndBelongsTo has a number of overrides, to control how the association queries for data. The overrides are provided as auto properties.
+
+Here are the overrides for HasManyAndBelongsTo:
+
+- MethodName: changes the name of the association method
+
+Sample usage:
+
+    public IEnumerable<dynamic> Associates()
+    {
+        yield return new HasManyAndBelongsTo(repository: students, references: courses) { Named = "TheStudents" };
+    }
+
+    //instead of 
+    course.Students()
+
+    //the method will now be called
+    course.TheStudents()
+
+Here is the sql that will be generated for HasManyAndBelongsTo:
+
+    select {toTable}.*, {xRefTable}.{xRefFromColumn}
+    from {xRefTable}
+    inner join {toTable}
+    on {xRefTable}.{xRefToColumn} = {toTable}.{toTableColumn}
+    where {xRefTable}.{xRefFromColumn} in ({inClause})
+
+Overrides to change what columns and values are used:
+
+- XRefTable: changes the {xRefTable} 
+- XRefToColumn: changes the {xRefToColumn} 
+- XRefFromColumn: changes the {xRefFromColumn}
+- ToTableColumn: changes the {toTableColumn}
+- PropertyContainingIdValue: changes the value provided to the {inClause}
+- Repository.TableName: changes the {toTable}
+
+Sample usage: (todo)
+
 ###HasManyThrough
 ---
 A user has many games through a library.
@@ -355,6 +394,45 @@ Let's assume that a blog with Id **1** has a few comments:
     dynamic user = users.Single(1);
     user.Games();
     user.GameIds();
+
+####Sql and Overrides
+HasManyThrough has a number of overrides, to control how the association queries for data. The overrides are provided as auto properties.
+
+Here are the overrides for HasManyThrough:
+
+- MethodName: changes the name of the association method
+
+Sample usage:
+
+    public IEnumerable<dynamic> Associates()
+    {
+        yield return new HasManyThrough(repository: games, through: library) { MethodName = "TheGames" };
+    }
+
+    //instead of 
+    user.Games()
+
+    //the method will now be called
+    course.TheGames()
+
+Here is the sql that will be generated for HasManyThrough:
+
+    select {toTable}.*, {xRefTable}.{xRefFromColumn}
+    from {xRefTable}
+    inner join {toTable}
+    on {xRefTable}.{xRefToColumn} = {toTable}.{toTableColumn}
+    where {xRefTable}.{xRefFromColumn} in ({inClause})
+
+Overrides to change what columns and values are used:
+
+- Repository.TableName: changes the {toTable} value, the first parameter in the constructor for HasManyThrough
+- through.TableName: changes the {xRefTable} value, the second parameter in the constructor for HasManyThrough
+- XRefToColumn: changes the {xRefToColumn} value
+- XRefFromColumn: changes the {xRefFromColumn} value
+- ToTableColumn: changes the {toTableColumn} value
+- PropertyContainingIdValue: where to retrieve the value for the {inClause}
+
+Sample usage: (todo)
 
 ###HasOne
 ---
