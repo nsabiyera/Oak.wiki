@@ -84,6 +84,35 @@ Let's assume that a blog with Id **1** has a few comments:
         blog.NewComment(new { Text = "Some Value });
     comments.Insert(oneMoreComment);
 
+####Sql and Overrides
+Here is the sql that will be generated for HasMany:
+    
+    select {childTable}.* 
+    from {childTable} 
+    where {foreignKey} in ({inClause})
+
+HasMany has a number of overrides, to control how the association queries, the overrides are provided as auto properties.
+
+Here are the overrides for HasMany (reference sql above):
+
+- MethodName: changes the name of the association method
+
+    public IEnumerable<dynamic> Associates()
+    {
+        yield return new HasMany(comments) { MethodName = "TheComments" }
+    }
+
+    //instead of 
+    blog.Comments()
+
+    //the method will now be called
+    blog.TheComments()
+
+- ForeignKey: changes the {foreignKey}
+- TableName: changes the {childTable}
+- PropertyContainingIdValue: the name of the property on the class that contains the id value {inClause}
+
+
 ###BelongsTo
 ---
 A comment belongs to a blog.
