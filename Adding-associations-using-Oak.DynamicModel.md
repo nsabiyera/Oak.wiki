@@ -133,7 +133,9 @@ Sample usage:
     - Blogs table with columns: BlogId, Name
     - tbl_Comments table with columns: Id, Text, fk_BlogId
 
-    //assciation method on Blog : DynamicModel
+    This alteration of the association will retrieve successfully.
+
+    //association method on Blog : DynamicModel
     public IEnumerable<dynamic> Associates()
     {
         yield return new HasMany(comments) 
@@ -211,6 +213,12 @@ Overrides to change what columns and values are used:
 - Repository.TableName: maps to the {fromTable}, the TableName is supplied by the repository passed into the constructor.
 
 Sample usage:
+    
+    Given Schema:
+    tbl_Blogs with columns: BlogId, Name
+    Comments table with columns: Id, Text, RelatedToBlogId
+
+    This alteration of the association will retrieve successfully.
 
     //repository reference with table name override
     public Blogs : DynamicRepository
