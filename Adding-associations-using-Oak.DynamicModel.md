@@ -2,7 +2,7 @@
 - [General Usage](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#general-usage) 
 - [HasMany](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany) eg: A blog has many comments.
 - [BelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#belongsto) eg: A comment belongs to a blog.
-- [HasManyAndBelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmanyandbelongsto)
+- [HasManyAndBelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmanyandbelongsto) eg: A student has many courses, courses have many students.
 - [HasManyThrough](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmanythrough)
 - [HasOne](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasone)
 - [HasOneThrough](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasonethrough)
