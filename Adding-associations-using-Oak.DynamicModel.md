@@ -151,6 +151,8 @@ Sample usage:
 A comment belongs to a blog.
 
 ####Schema
+    Here is the schema for Blogs and Comments using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
+
     seed.CreateTable("Blogs", new dynamic[] {
         new { Id = "int", Identity = true, PrimaryKey = true },
         new { Title = "nvarchar(255)" },
@@ -243,6 +245,8 @@ Sample usage:
 A student has many courses, courses have many students.
 
 ####Schema
+    Here is the schema for Students and Courses using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
+
     seed.CreateTable("Students", new dynamic[] { 
         seed.Id(),
         new { Name = "nvarchar(255)" }
@@ -312,6 +316,8 @@ Let's assume a course with an Id **1** has a few students:
 A user has many games through a library.
 
 ####Schema
+    Here is the schema for Users, Games and Library using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
+
     seed.CreateTable("Users", new dynamic[] {
         new { Id = "int", Identity = true, PrimaryKey = true },
         new { Email = "nvarchar(255)" }
@@ -355,6 +361,8 @@ Let's assume that a blog with Id **1** has a few comments:
 An author has one profile.
 
 ####Schema
+    Here is the schema for Authors, and Profiles using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
+
     seed.CreateTable("Authors", new dynamic[] 
     {
         new { Id = "int", Identity = true, PrimaryKey = true },
@@ -390,6 +398,8 @@ An author has one profile.
 A customer has one supplier through a distribution channel.
 
 ####Schema
+    Here is the schema for Customers, Supplies, and DistributionChannels using [Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed):
+
     seed.CreateTable("Customers", new dynamic[] { 
         new { Id = "int", Identity = true, PrimaryKey = true },
         new { Name = "nvarchar(255)" }
