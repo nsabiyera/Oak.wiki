@@ -91,6 +91,8 @@ Here are the overrides for HasMany (reference sql above):
 
 - MethodName: changes the name of the association method
 
+Sample usage:
+
     public IEnumerable<dynamic> Associates()
     {
         yield return new HasMany(comments) { MethodName = "TheComments" }
