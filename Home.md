@@ -20,7 +20,7 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
     - Intercepting Persistance
 <br/><br/>
 - **[Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**. Topics covered on the Associations Page:
-    - HasMany
+    - [HasMany](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany)
     - BelongsTo
     - HasManyAndBelongsTo
     - HasManyThrough
