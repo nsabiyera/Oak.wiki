@@ -85,9 +85,9 @@ Let's assume that a blog with Id **1** has a few comments:
     comments.Insert(oneMoreComment);
 
 ####Sql and Overrides
-HasMany has a number of overrides, to control how the association queries, the overrides are provided as auto properties.
+HasMany has a number of overrides, to control how the association queries for data. The overrides are provided as auto properties.
 
-Here are the overrides for HasMany (reference sql above):
+Here are the overrides for HasMany:
 
 - MethodName: changes the name of the association method
 
@@ -116,6 +116,17 @@ Overrides to change what columns and values are used:
 - TableName: changes the {childTable}
 - PropertyContainingIdValue: the name of the property on the class that contains the id value {inClause}
 
+Sample usage:
+
+    public IEnumerable<dynamic> Associates()
+    {
+        yield return new HasMany(comments) 
+        { 
+            ForeignKey = "fk_BlogId",
+            ChildTable = "tbl_Comments",
+            PropertyContainingIdValue = "BlogId"
+        }
+    }
 
 ###BelongsTo
 ---
