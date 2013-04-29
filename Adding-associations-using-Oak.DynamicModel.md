@@ -1,3 +1,7 @@
+##Links
+- [General Usage](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany)
+
+##General Usage
 DynamicModel allows you to extend behavior of a class dynamically. This mechanism is used by Cambium's Validations Module. A DynamicModel MUST be defined as follows:
 
     public class Blog : DynamicModel
