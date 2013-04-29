@@ -5,7 +5,7 @@
 - [HasManyAndBelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmanyandbelongsto) eg: A student has many courses, courses have many students.
 - [HasManyThrough](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmanythrough) eg: A user has many games through a library.
 - [HasOne](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasone) eg: An author has one profile.
-- [HasOneThrough](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasonethrough)
+- [HasOneThrough](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasonethrough) eg: A customer has one supplier through a distribution channel.
 - [Eager Loading](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#eagerloading)
 
 ##General Usage
@@ -322,7 +322,7 @@ An author has one profile.
 
 ###HasOneThrough
 ---
-An customer has one supplier through a distribution channel.
+A customer has one supplier through a distribution channel.
 
 ####Schema
     seed.CreateTable("Customers", new dynamic[] { 
