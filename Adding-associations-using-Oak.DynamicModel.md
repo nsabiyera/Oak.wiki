@@ -106,7 +106,10 @@ Sample usage:
 
     public IEnumerable<dynamic> Associates()
     {
-        yield return new HasMany(comments) { MethodName = "TheComments" }
+        yield return new HasMany(comments)
+        {
+            MethodName = "TheComments"
+        };
     }
 
     //instead of 
@@ -138,12 +141,12 @@ Sample usage:
     //association method on Blog : DynamicModel
     public IEnumerable<dynamic> Associates()
     {
-        yield return new HasMany(comments) 
+        yield return new HasMany(comments)
         { 
             ForeignKey = "fk_BlogId",
             ChildTable = "tbl_Comments",
             PropertyContainingIdValue = "BlogId"
-        }
+        };
     }
 
 ###BelongsTo
@@ -193,7 +196,10 @@ Sample usage:
 
     public IEnumerable<dynamic> Associates()
     {
-        yield return new BelongsTo(blogs) { MethodName = "TheBlog" }
+        yield return new BelongsTo(blogs)
+        {
+            MethodName = "TheBlog"
+        };
     }
 
     //instead of 
@@ -237,7 +243,7 @@ Sample usage:
         { 
             IdColumnOfParentTable = "BlogId",
             PropertyContainingIdValue = "RelatedToBlogId"
-        }
+        };
     }
 
 ###HasManyAndBelongsTo
@@ -322,7 +328,10 @@ Sample usage:
 
     public IEnumerable<dynamic> Associates()
     {
-        yield return new HasManyAndBelongsTo(repository: students, references: courses) { Named = "TheStudents" };
+        yield return new HasManyAndBelongsTo(repository: students, references: courses)
+        {
+            Named = "TheStudents"
+        };
     }
 
     //instead of 
@@ -406,7 +415,10 @@ Sample usage:
 
     public IEnumerable<dynamic> Associates()
     {
-        yield return new HasManyThrough(repository: games, through: library) { MethodName = "TheGames" };
+        yield return new HasManyThrough(repository: games, through: library)
+        {
+            MethodName = "TheGames"
+        };
     }
 
     //instead of 
@@ -471,6 +483,43 @@ Here is the schema for Authors, and Profiles using [Oak.Seed](https://github.com
     dynamic author = authors.Single(/* some id */);
     author.Profile();
 
+####Sql and Overrides
+HasOne has a number of overrides, to control how the association queries for data. The overrides are provided as auto properties.
+
+Here are the overrides for HasOne:
+
+- MethodName: changes the name of the association method
+
+Sample usage:
+
+    public IEnumerable<dynamic> Associates()
+    {
+        yield return new HasOne(profile)
+        {
+            MethodName = "TheProfile"
+        };
+    }
+
+    //instead of 
+    author.Profile()
+
+    //the method will now be called
+    author.TheProfile()
+
+Here is the sql that will be generated for HasOne:
+    
+    select * from {fromTable} 
+    where {foreignKey}
+    in ({inClause})
+
+Overrides to change what columns and values are used:
+
+- Repository.TableName: changes the {fromTable}
+- ForeignKey: changes the {foreignKey}
+- Repository.PrimaryKeyField: the name of the property on the class that contains the id value {inClause}
+
+Sample usage: (todo)
+
 ###HasOneThrough
 ---
 A customer has one supplier through a distribution channel.
@@ -513,6 +562,48 @@ Here is the schema for Customers, Supplies, and DistributionChannels using [Oak.
     dynamic customer = customers.Single(/* some id */);
     customer.Supplier();
 
+####Sql and Overrides
+HasOneThrough has a number of overrides, to control how the association queries for data. The overrides are provided as auto properties.
+
+Here are the overrides for HasOneThrough:
+
+- MethodName: changes the name of the association method
+
+Sample usage:
+
+    public IEnumerable<dynamic> Associates()
+    {
+        yield return new HasOneThrough(suppliers, through: distributionChannel)
+        {
+            MethodName = "TheSuppliers"
+        };
+    }
+
+    //instead of 
+    user.Suppliers()
+
+    //the method will now be called
+    course.TheSuppliers()
+
+Here is the sql that will be generated for HasOneThrough:
+
+    //returns the first row (or null) of:
+    select {toTable}.*, {xRefTable}.{xRefFromColumn}
+    from {xRefTable}
+    inner join {toTable}
+    on {xRefTable}.{xRefToColumn} = {toTable}.{toTableColumn}
+    where {xRefTable}.{xRefFromColumn} in ({inClause})
+
+Overrides to change what columns and values are used:
+
+- Repository.TableName: changes the {toTable} value, the first parameter in the constructor for HasOneThrough
+- through.TableName: changes the {xRefTable} value, the second parameter in the constructor for HasOneThrough
+- XRefToColumn: changes the {xRefToColumn} value
+- XRefFromColumn: changes the {xRefFromColumn} value
+- ToTableColumn: changes the {toTableColumn} value
+- PropertyContainingIdValue: where to retrieve the value for the {inClause}
+
+Sample usage: (todo)
 
 ##Eager Loading
 Eager loading is provided on all enumerable that exist on a dynamic model.  <b>Eager loading is performed through the Include method</b>.  Here are some examples of how to eager load.
