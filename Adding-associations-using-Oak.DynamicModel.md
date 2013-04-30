@@ -357,8 +357,6 @@ Overrides to change what columns and values are used:
 - PropertyContainingIdValue: changes the value provided to the {inClause}
 - Repository.TableName: changes the {toTable}
 
-Sample usage: (todo)
-
 ###HasManyThrough
 ---
 A user has many games through a library.
@@ -444,8 +442,6 @@ Overrides to change what columns and values are used:
 - ToTableColumn: changes the {toTableColumn} value
 - PropertyContainingIdValue: where to retrieve the value for the {inClause}
 
-Sample usage: (todo)
-
 ###HasOne
 ---
 An author has one profile.
@@ -517,8 +513,6 @@ Overrides to change what columns and values are used:
 - Repository.TableName: changes the {fromTable}
 - ForeignKey: changes the {foreignKey}
 - Repository.PrimaryKeyField: the name of the property on the class that contains the id value {inClause}
-
-Sample usage: (todo)
 
 ###HasOneThrough
 ---
@@ -602,8 +596,6 @@ Overrides to change what columns and values are used:
 - XRefFromColumn: changes the {xRefFromColumn} value
 - ToTableColumn: changes the {toTableColumn} value
 - PropertyContainingIdValue: where to retrieve the value for the {inClause}
-
-Sample usage: (todo)
 
 ##Eager Loading
 Eager loading is provided on all enumerable that exist on a dynamic model.  <b>Eager loading is performed through the Include method</b>.  Here are some examples of how to eager load.
