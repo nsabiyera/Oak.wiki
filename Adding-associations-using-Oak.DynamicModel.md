@@ -9,7 +9,7 @@
 - [Eager Loading](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#eagerloading)
 
 ##General Usage
-DynamicModel allows you to extend behavior of a class dynamically. This mechanism is used by Cambium's Validations Module. A DynamicModel MUST be defined as follows:
+DynamicModel allows you to extend behavior of a class dynamically. This mechanism is used by Cambium's Associations Module. A DynamicModel MUST be defined as follows:
 
     public class Blog : DynamicModel
     {
