@@ -35,7 +35,7 @@ Once you have defined the basic DynamicModel, you can add associations by adding
         }
     }
 
-By adding the `IEnumerable<dynamic> Associates()` method to your DynamicModel will get methods specific to the associations you declare.  
+By adding the `IEnumerable<dynamic> Associates()` method to your DynamicModel, it will get methods specific to the associations you declare.  
 
 ##Associations
 Here is a list of Associations supported by Oak:
