@@ -116,3 +116,7 @@ foreach(var blog in blogs)
   }
 }
 </pre>
+
+<h3>Evolution</h3>
+
+Some of your entities will evolve past DynamicDb. At this point you'll need to create <a href="https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository">DynamicRepository</a> and <a href="https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel">DynamicModel</a> classes.  This is a quick way for you to do data access.  In some instances this is perfect, and in others you'll have to expand past this convention based approach.
