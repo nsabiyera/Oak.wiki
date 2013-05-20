@@ -38,6 +38,8 @@ Columns:
 - [Blogs]: [Id, AuthorId, Title]
 - [Comments]: [Id, BlogId, Text]
 
+Schema generation via Seed:
+
 <pre>
 Seed seed = new Seed();
 
