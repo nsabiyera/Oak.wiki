@@ -67,7 +67,7 @@ seed.CreateTable("Comments",
 ).ExecuteNonQuery();
 </pre>
 
-<h3>Accessing DynamicRepostory instances</h3>
+<h3>Accessing DynamicRepository instances</h3>
 
 The following methods will return instances of [DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository) that you can use to insert, update and delete records. There will be a top level method in DynamicDb for every table in your database.
 
