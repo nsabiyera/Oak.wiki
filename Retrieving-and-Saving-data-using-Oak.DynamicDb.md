@@ -68,7 +68,9 @@ db.Authors();
 db.Authors();
 </pre>
 
-For information now CRUD using DynamicRepository, go [here](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository).  Here is a quick example of setting up an Author, a Profile, a Blog and Comments.
+<h3>Inserting Records</h3>
+
+For information on CRUD operations using DynamicRepository, refer to the [DynamicRepository wiki entry](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository).  Here is a quick example of setting up an Author, a Profile, a Blog and some Comments.
 
 <pre>
 //new up a DynamicDb, be sure to cast it as dynamic
