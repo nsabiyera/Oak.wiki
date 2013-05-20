@@ -89,3 +89,30 @@ var blogId = db.Blogs().Insert(new { Title = "A Blog", authorId });
 db.Comments().Insert(new { Text = "comment 1", blogId });
 db.Comments().Insert(new { Text = "comment 2", blogId });
 </pre>
+
+<h3>Retrieving Records</h3>
+
+Based on the conventions in the schema, the following api's will work without a hitch! Relationships are inferred based on the database schema.
+
+<pre>
+//new up a DynamicDb, be sure to cast it as dynamic
+dynamic db = new DynamicDb();
+
+//this will give you an IEnumerable&lt;dynamic&gt; of Blogs
+var blogs = db.Blogs().All();
+
+foreach(var blog in blogs)
+{
+  //accessing the Author through a [BelongsTo] relationship
+  Console.WriteLine(blog.Author().Name);
+
+  //accessing the Author's Profile through a [HasOne] relationship
+  Console.WriteLine(blog.Author().Profile().Email);
+
+  //accessing the Comments for the Blog through a [HasMany] relationship
+  foreach(var comment in blog.Comments())
+  {
+    Console.WriteLine(comment.Text);
+  }
+}
+</pre>
