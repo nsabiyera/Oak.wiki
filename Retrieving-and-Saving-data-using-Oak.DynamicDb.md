@@ -103,7 +103,7 @@ var blogs = db.Blogs().All();
 
 foreach(var blog in blogs)
 {
-  //accessing the Author through a <a href="https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#belongsto">BelongsTo</a> relationship\
+  //accessing the Author through a <a href="https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#belongsto">BelongsTo</a> relationship
   //note that all associations are accessed as method (not properties)
   Console.WriteLine(blog.Author().Name);
 
