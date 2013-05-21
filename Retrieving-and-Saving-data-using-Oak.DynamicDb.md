@@ -38,34 +38,7 @@ Columns:
 - [Blogs]: [Id, AuthorId, Title]
 - [Comments]: [Id, BlogId, Text]
 
-Schema generation via Seed:
 
-<pre>
-Seed seed = new Seed();
-
-seed.CreateTable("Authors",
-  seed.Id(),
-  new { Name = "nvarchar(255)" }
-).ExecuteNonQuery();
-
-seed.CreateTable("Profiles",
-    seed.Id(),
-    new { Email = "nvarchar(255)" },
-    new { AuthorId = "int" }
-).ExecuteNonQuery();
-
-seed.CreateTable("Blogs",
-    seed.Id(),
-    new { Title = "nvarchar(255)" },
-    new { AuthorId = "int" }
-).ExecuteNonQuery();
-
-seed.CreateTable("Comments",
-    seed.Id(),
-    new { BlogId = "int" },
-    new { Text = "nvarchar(255)" }
-).ExecuteNonQuery();
-</pre>
 
 <h3>Accessing DynamicRepository instances</h3>
 
