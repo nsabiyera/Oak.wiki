@@ -25,6 +25,8 @@ Here is an example of how to use DynamicDb.
 <h3>The Schema</h3>
 Lets assume you have the following schema. It's a simple Blogging database:
 
+<img src="http://i.imgur.com/Fsj7kZ2.png" />
+
 Relationships:
 
 - [Blogs] have many [Comments]
