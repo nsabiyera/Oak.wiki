@@ -1,5 +1,5 @@
 <p>
-DynamicDb gives you the ability to perform <i>zero class</i> CRUD operations based on some assumptions. It will even find table relationships for you. Here are the conventions DynamicDb will look for: 
+DynamicDb gives you instant data access to your database without the need to declare any classes and wire them to an ORM, ie. zero class data access. It will even find table relationships for you. Here are the conventions DynamicDb will look for: 
 </p>
 <ul>
     <li>Invoking an assocation that ends with ""s"" will return a collection. Example:
