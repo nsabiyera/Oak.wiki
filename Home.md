@@ -56,14 +56,14 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 - Conditional Validation
 
 
-**[Change Tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
+####**[Change Tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
 
 - HasChanged
 - Original
 - Changes
 
 
-**[Memoize](https://github.com/amirrajan/Oak/wiki/memoize)**
+####**[Memoize](https://github.com/amirrajan/Oak/wiki/memoize)**
 
 
 ###Oak's Schema Generation - Seed
