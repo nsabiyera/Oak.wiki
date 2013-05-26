@@ -23,9 +23,9 @@ Gemini is a really important piece of Oak, take a moment to read [Gemini First L
 
 Cambium can be used outside of Oak, the nuget package command is: `install-package cambium`
 
-####**[Retrieving and Saving data using DynamicDb](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Oak.DynamicDb)**
+####**[Retrieving and Saving Data Using DynamicDb](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Oak.DynamicDb)**
 
-####**[Retrieving and Saving data using DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**.
+####**[Retrieving and Saving Data Using DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**.
 
 - [CRUD](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#crud)
 - [Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)
@@ -70,7 +70,7 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 
 Cambium can be used outside of Oak, the nuget package command is: `install-package seed`
 
-####[Creating schema using Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
+####[Creating Schema Using Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
 
 - Creating Tables
 - Primary Keys
@@ -82,7 +82,7 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 - Dropping Columns
 - Renaming Columns
 
-####[Creating sample data using Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
+####[Creating Sample Data Using Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 ###Supporting Frameworks
 - Continuous testing using [NSpec](http://nspec.org)
