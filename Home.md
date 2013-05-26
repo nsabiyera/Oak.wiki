@@ -27,16 +27,12 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 
 ####**[Retrieving and Saving data using DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**.
 
-Topics covered on the Associations Page:
-
 - [CRUD](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#crud)
 - [Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)
 - [Intercepting Persistance](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-persistance)
 
 
-####**[Adding associations using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**.
-
-Topics covered on the Associations Page:
+####**[Adding associations using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**
 
 - [HasMany](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany)
 - [BelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#belongsto)
@@ -47,7 +43,7 @@ Topics covered on the Associations Page:
 - [Eager Loading](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#eagerloading)
 
 
-**[Adding validation using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**. Topics covered on the Validations Page:
+**[Adding validation using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**
 
 - Acceptance
 - Confirmation
@@ -60,7 +56,7 @@ Topics covered on the Associations Page:
 - Conditional Validation
 
 
-**[Change tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**.  Topics covered on the Change Tracking Page:
+**[Change tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
 
 - HasChanged
 - Original
@@ -74,7 +70,7 @@ Topics covered on the Associations Page:
 
 Cambium can be used outside of Oak, the nuget package command is: `install-package seed`
 
-[Creating schema using Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
+####[Creating schema using Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
 
 - Creating Tables
 - Primary Keys
@@ -86,8 +82,7 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 - Dropping Columns
 - Renaming Columns
 
-
-[Creating sample data using Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
+####[Creating sample data using Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 ###Supporting Frameworks
 - Continuous testing using [NSpec](http://nspec.org)
