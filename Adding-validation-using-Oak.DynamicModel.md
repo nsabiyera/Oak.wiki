@@ -1,3 +1,16 @@
+##Links
+- [General Usage]() 
+- [Acceptance]()
+- [Confirmation]()
+- [Exclusion]()
+- [Format]()
+- [Inclusion]()
+- [Numericality]()
+- [Presence]()
+- [Uniqueness]()
+- [Conditional Validation]()
+
+##General Usage
 DynamicModel allows you to extend behavior of a class dynamically.  This mechanism is used by Cambium's Validations Module.  A DynamicModel MUST be defined as follows:
 
     public class Blog : DynamicModel
@@ -36,6 +49,7 @@ Here are the validation options that are currently available along with sample u
 
 ####Acceptance
 <a name="acceptance" id="acceptance" href="#acceptance"></a> 
+
     dynamic legalDocument = new LegalDocument();
     legalDocument = new LegalDocument();
     legalDocument.TermsOfService = true;
