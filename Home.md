@@ -25,7 +25,8 @@ If you have the time and want to really dive in, read [Gemini Deep Dive: C# dyna
 - [CRUD](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#crud)
 - [Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)
 - [Intercepting Persistance](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-persistance)
-<br/><br/>
+
+
 **[Adding associations using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**. Topics covered on the Associations Page:
 
 - [HasMany](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany)
@@ -35,7 +36,8 @@ If you have the time and want to really dive in, read [Gemini Deep Dive: C# dyna
 - [HasOne](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasone)
 - [HasOneThrough](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasonethrough)
 - [Eager Loading](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#eagerloading)
-<br/><br/>
+
+
 **[Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**. Topics covered on the Validations Page:
 
 - Acceptance
@@ -47,15 +49,17 @@ If you have the time and want to really dive in, read [Gemini Deep Dive: C# dyna
 - Presence
 - Uniqueness
 - Conditional Validation
-<br/><br/>
+
+
 **[Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**.  Topics covered on the Change Tracking Page:
 
 - HasChanged
 - Original
 - Changes
-<br/><br/>
+
+
 **[Memoize](https://github.com/amirrajan/Oak/wiki/memoize)**
-<br/>
+
 
 ###Oak's Schema Generation - Seed
 [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
@@ -69,7 +73,8 @@ If you have the time and want to really dive in, read [Gemini Deep Dive: C# dyna
 - Adhoc Changes
 - Dropping Columns
 - Renaming Columns
-<br/><br/>
+
+
 [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 ###Supporting Frameworks
