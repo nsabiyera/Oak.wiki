@@ -32,7 +32,7 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 - [Intercepting Persistance](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-persistance)
 
 
-####**[Adding associations using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**
+####**[Adding Associations Using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**
 
 - [HasMany](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany)
 - [BelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#belongsto)
@@ -43,7 +43,7 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 - [Eager Loading](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#eagerloading)
 
 
-**[Adding validation using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**
+####**[Adding Validation Using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**
 
 - Acceptance
 - Confirmation
@@ -56,7 +56,7 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 - Conditional Validation
 
 
-**[Change tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
+**[Change Tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
 
 - HasChanged
 - Original
