@@ -45,8 +45,6 @@ An incremental evolution of this would be to use a DTO (the default MVC model bi
         [HttpPost]
         public dynamic Register(UserDto user)
         {
-            //@params could contain other properties such as IsAdmin
-            //which could be posted by a rouge html form
             db.Users().Insert(user);
         }
     }
