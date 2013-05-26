@@ -68,7 +68,7 @@ If you find that you need white listing in multiple places and need a real domai
         dynamic db = new DynamicDb();
 
         [HttpPost]
-        public dynamic Register(cynamic @paramas)
+        public dynamic Register(dynamic @paramas)
         {
             dynamic user = new Users().SetMembers(@params);
             db.Users().Insert(user);
