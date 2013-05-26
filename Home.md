@@ -7,7 +7,7 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
 - Install the [pre-requisites](http://amirrajan.github.com/Oak#prerequisites).
 - Try out the [interactive tutorial] (http://amirrajan.github.io/Oak/#bootstrapoak).
 - Get the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) up and running. They will give you the lay of the land (refer to [Oak's GitHub page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
-- Skim the wiki topics, they will give you API's and sample usages.
+- Skim the wiki topics, they will give you API's and sample usages.  There are just a handful of pages, so please take the time to read them :-).
 
 ###Want to Use Oak on an Existing Project?
 - [Using Oak on an existing ASP.NET MVC project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
@@ -84,6 +84,8 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 
 ####[Creating Schema Using Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed)
 
+Seed allows you to quickly generate a database with a simple API.
+
 - Creating Tables
 - Primary Keys
 - Default Values
@@ -95,6 +97,8 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 - Renaming Columns
 
 ####[Creating Sample Data Using Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
+
+Seed allows you to quickly generate sample data for testing and creating mockups.
 
 ###Supporting Frameworks
 - Continuous testing using [NSpec](http://nspec.org)
