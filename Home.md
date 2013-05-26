@@ -53,15 +53,16 @@ DynamicModel's Associations module lets you declare relationships between your o
 
 DynamicModel's Validations module lets you declare validations for your objects. For a better understanding of the term "module", refer to [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive).
 
-- Acceptance
-- Confirmation
-- Exclusion
-- Format
-- Inclusion
-- Numericality
-- Presence
-- Uniqueness
-- Conditional Validation
+- [General Usage](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#general-usage) 
+- [Acceptance](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#acceptance) - A legal document's terms must be accepted.
+- [Confirmation](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#confirmation) - A password must be confirmed.
+- [Exclusion](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#exclusion) - A username cannot be "admin" or "administrator".
+- [Format](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#format) - A product code must match this regex.
+- [Inclusion](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#inclusion) - A coffee comes in three sizes only: "small", "medium" and "large".
+- [Numericality](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#numericality) - A number can be only integers, greater than 10.
+- [Presence](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#presence) - A book's title is required.
+- [Uniqueness](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#uniqueness) - A username must be unique in the database.
+- [Conditional Validation](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#conditional-validation) - Conditions applied to validations.
 
 
 ####**[Change Tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
