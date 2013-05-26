@@ -38,7 +38,7 @@ DynamicRepository gives you CRUD access to a single table and provides a "place"
 
 ####**[Adding Associations Using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**
 
-DynamicModel's Associations module lets you declare relationships between your objects and the database (this is your dynamic "ORM").
+DynamicModel's Associations module lets you declare relationships between your objects and the database (this is your dynamic "ORM"). For a better understanding of the term "module", refer to [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive).
 
 - [HasMany](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany)
 - [BelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#belongsto)
@@ -51,7 +51,7 @@ DynamicModel's Associations module lets you declare relationships between your o
 
 ####**[Adding Validation Using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**
 
-DynamicModel's Validations module lets you declare validations for your objects.
+DynamicModel's Validations module lets you declare validations for your objects. For a better understanding of the term "module", refer to [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive).
 
 - Acceptance
 - Confirmation
@@ -66,7 +66,7 @@ DynamicModel's Validations module lets you declare validations for your objects.
 
 ####**[Change Tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
 
-DynamicModel's Changes module lets you track changes to properties of your object.
+DynamicModel's Changes module lets you track changes to properties of your object. For a better understanding of the term "module", refer to [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive).
 
 - HasChanged
 - Original
@@ -75,8 +75,7 @@ DynamicModel's Changes module lets you track changes to properties of your objec
 
 ####**[Memoize](https://github.com/amirrajan/Oak/wiki/memoize)**
 
-The Memoize module can be mixed into your classes which gives you method level cacheing of return values.
-
+The Memoize module can be mixed into your classes which gives you method level cacheing of return values. For a better understanding of the term "module", refer to [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive).
 
 ###Oak's Schema Generation - Seed
 
