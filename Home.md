@@ -7,7 +7,7 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
 - Install the pre-requisites (the information is on Oak's GitHub page)
 - Try out the interactive tutorial (instructions are on Oak's GitHub Page).
 - Get the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) up and running. They will give you the lay of the land (refer to [Oak's GitHub page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
-- Skim the wiki topics will give you API's and sample usages.
+- Skim the wiki topics, they will give you API's and sample usages.
 
 ###Want to Use Oak on an Existing Project?
 - [Using Oak on an existing ASP.NET MVC project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
