@@ -1,4 +1,4 @@
-Given the dynamic nature of Oak's ModelBinder, it's important to white list parameters if the situation arises.  Here is a sample of where mass assignment could be detrimental.  Here is some more information about [Mass Assignment incident that existed with GitHub and Rails](https://github.com/blog/1068-public-key-security-vulnerability-and-mitigation).  Keep in mind that [ASP.NET MVC is also vulnerable to these kind of threats](http://odetocode.com/blogs/scott/archive/2012/03/11/complete-guide-to-mass-assignment-in-asp-net-mvc.aspx):
+Given the dynamic nature of Oak's ModelBinder, it's important to white list parameters if the situation arises.  Here is a sample of where mass assignment could be detrimental.  Here is some more information about [Mass Assignment incident that existed with GitHub and Rails](https://github.com/blog/1068-public-key-security-vulnerability-and-mitigation).  Keep in mind that [ASP.NET MVC without Oak is also vulnerable to these kind of threats](http://odetocode.com/blogs/scott/archive/2012/03/11/complete-guide-to-mass-assignment-in-asp-net-mvc.aspx):
 
     public class RegistrationController
     {
