@@ -2,13 +2,13 @@
 Oak brings frictionless development for ASP.NET MVC single page web apps, and brings prototypical and dynamic capabilities C#.
 
 ###Getting Started
-- Read through [Oak's GitHub Page](http://amirrajan.github.com/Oak)
-- Watch the four ~10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
-- Install the pre-requisites (the information is on Oak's GitHub page)
-- Try out the interactive tutorial (instructions are on Oak's GitHub Page).
-- Get the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) up and running. They will give you the lay of the land (refer to [Oak's GitHub page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
-- Skim the wiki topics will give you API's and sample usages.
-- [Using Oak an existing project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
+Read through [Oak's GitHub Page](http://amirrajan.github.com/Oak)
+Watch the four ~10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
+Install the pre-requisites (the information is on Oak's GitHub page)
+Try out the interactive tutorial (instructions are on Oak's GitHub Page).
+Get the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) up and running. They will give you the lay of the land (refer to [Oak's GitHub page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
+Skim the wiki topics will give you API's and sample usages.
+[Using Oak on an existing project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 
 ###Gemini First Look
 Gemini is a really important piece of Oak, take a moment to read [Gemini First Look](https://github.com/amirrajan/Oak/wiki/Gemini-First-Look)
