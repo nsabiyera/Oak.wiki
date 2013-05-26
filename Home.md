@@ -29,12 +29,16 @@ DynamicDb gives you instant data access to your database without the need to dec
 
 ####**[Retrieving and Saving Data Using DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**.
 
+DynamicRepository gives you CRUD access to a single table and provides a "place" to add custom retrieval logic.
+
 - [CRUD](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#crud)
 - [Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)
 - [Intercepting Persistance](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-persistance)
 
 
 ####**[Adding Associations Using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)**
+
+DynamicModel's Associations module lets you declare relationships between your objects and the database (this is your dynamic "ORM").
 
 - [HasMany](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasmany)
 - [BelongsTo](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#belongsto)
@@ -46,6 +50,8 @@ DynamicDb gives you instant data access to your database without the need to dec
 
 
 ####**[Adding Validation Using DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**
+
+DynamicModel's Validations module lets you declare validations for your objects.
 
 - Acceptance
 - Confirmation
@@ -60,12 +66,16 @@ DynamicDb gives you instant data access to your database without the need to dec
 
 ####**[Change Tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
 
+DynamicModel's Changes module lets you track changes to properties of your object.
+
 - HasChanged
 - Original
 - Changes
 
 
 ####**[Memoize](https://github.com/amirrajan/Oak/wiki/memoize)**
+
+The Memoize module can be mixed into your classes which gives you method level cacheing of return values.
 
 
 ###Oak's Schema Generation - Seed
