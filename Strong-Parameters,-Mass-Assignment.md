@@ -28,3 +28,28 @@ The simplest way to keep this from happening is by white listing:
             db.Users().Insert(@params.Select("UserName", "Password"));
         }
     }
+
+###DTO
+An incremental evolution of this would be to use a DTO (the default MVC model binding will ignore other properties):
+
+    public class UserDto
+    {
+        public string UserName { get; set; }
+        public string Password { get; set; }
+    }
+
+    public class RegistrationController
+    {
+        dynamic db = new DynamicDb();
+
+        [HttpPost]
+        public dynamic Register(UserDto user)
+        {
+            //@params could contain other properties such as IsAdmin
+            //which could be posted by a rouge html form
+            db.Users().Insert(user);
+        }
+    }
+
+###Strong Parameters
+If you find that you need strong parameters and multiple places
