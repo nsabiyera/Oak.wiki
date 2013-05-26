@@ -1,14 +1,14 @@
 ##Links
-- [General Usage]() 
-- [Acceptance]() - A legal document's terms must be accepted.
-- [Confirmation]() - A password must be confirmed.
-- [Exclusion]() - A username cannot be "admin" or "administrator".
-- [Format]() - A product code must match this regex.
-- [Inclusion]() - A coffee comes in three sizes only: "small", "medium" and "large".
-- [Numericality]() - A number can be only integers, greater than 10.
-- [Presence]() - A book's title is required.
-- [Uniqueness]() - A username must be unique in the database.
-- [Conditional Validation]() - Conditions applied to validations.
+- [General Usage](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#general-usage) 
+- [Acceptance](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#acceptance) - A legal document's terms must be accepted.
+- [Confirmation](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#confirmation) - A password must be confirmed.
+- [Exclusion](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#exclusion) - A username cannot be "admin" or "administrator".
+- [Format](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#format) - A product code must match this regex.
+- [Inclusion](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#inclusion) - A coffee comes in three sizes only: "small", "medium" and "large".
+- [Numericality](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#numericality) - A number can be only integers, greater than 10.
+- [Presence](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#presence) - A book's title is required.
+- [Uniqueness](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#uniqueness) - A username must be unique in the database.
+- [Conditional Validation](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#conditional-validation) - Conditions applied to validations.
 
 ##General Usage
 DynamicModel allows you to extend behavior of a class dynamically.  This mechanism is used by Cambium's Validations Module.  A DynamicModel MUST be defined as follows:
