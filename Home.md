@@ -3,20 +3,22 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
 
 ###Getting Started
 - Read through [Oak's GitHub Page](http://amirrajan.github.com/Oak)
-- Watch the four 10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
+- Watch the four ~10 minute screencasts on [Oak's github page](http://amirrajan.github.com/Oak). 
 - Install the pre-requisites (the information is on Oak's GitHub page)
 - Try out the interactive tutorial (instructions are on Oak's GitHub Page).
-- Take a look at the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps). They will give you the lay of the land (refer to [Oak's GitHub page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
-- Wiki topics will give you API's and sample usages.
-- [Using oak and rake-dot-net for your project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
+- Get the [Sample Apps](https://github.com/amirrajan/Oak/tree/master/Sample%20Apps) up and running. They will give you the lay of the land (refer to [Oak's GitHub page](http://amirrajan.github.com/Oak/#sampleapps) for instructions on building the sample apps).
+- Skim the wiki topics will give you API's and sample usages.
+- [Using Oak an existing project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 
 ###Gemini First Look
-- Gemini is a really important piece of Oak, take a moment to read [Gemini First Look](https://github.com/amirrajan/Oak/wiki/Gemini-First-Look)
+Gemini is a really important piece of Oak, take a moment to read [Gemini First Look](https://github.com/amirrajan/Oak/wiki/Gemini-First-Look)
+
+If you have the time and want to really dive in, read [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive)
 
 ###Oak's Entity Model - Cambium
-- **[Retrieving and Saving data using Oak.DynamicDb](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Oak.DynamicDb)**
+**[Retrieving and Saving data using Oak.DynamicDb](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Oak.DynamicDb)**
 
-- **[Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**.  Topics covered on the Associations Page:
+**[Retrieving and Saving data using Massive.DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**.  Topics covered on the Associations Page:
     - [CRUD](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#crud)
     - [Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)
     - [Intercepting Persistance](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-persistance)
@@ -30,7 +32,7 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
     - [HasOneThrough](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#hasonethrough)
     - [Eager Loading](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel#eagerloading)
 <br/><br/>
-- **[Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**. Topics covered on the Validations Page:
+**[Adding validation using Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel)**. Topics covered on the Validations Page:
     - Acceptance
     - Confirmation
     - Exclusion
@@ -41,16 +43,16 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
     - Uniqueness
     - Conditional Validation
 <br/><br/>
-- **[Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**.  Topics covered on the Change Tracking Page:
+**[Change tracking in Oak.DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**.  Topics covered on the Change Tracking Page:
     - HasChanged
     - Original
     - Changes
 <br/><br/>
-- **[Memoize](https://github.com/amirrajan/Oak/wiki/memoize)**
+**[Memoize](https://github.com/amirrajan/Oak/wiki/memoize)**
 <br/>
 
 ###Oak's Schema Generation - Seed
-- [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
+[Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
    - Creating Tables
    - Primary Keys
    - Default Values
@@ -61,10 +63,7 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
    - Dropping Columns
    - Renaming Columns
 <br/><br/>
-- [Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
-
-###Oak's Core Dynamic Construct - Gemini
-- [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive)
+[Creating sample data using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 ###Supporting Frameworks
 - Continuous testing using [NSpec](http://nspec.org)
