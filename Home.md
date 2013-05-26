@@ -27,7 +27,7 @@ Cambium can be used outside of Oak, the nuget package command is: `install-packa
 
 DynamicDb gives you instant data access to your database without the need to declare any classes and wire them to an ORM, ie. zero class data access. It will even find table relationships for you.
 
-####**[Retrieving and Saving Data Using DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**.
+####**[Retrieving and Saving Data Using DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository)**
 
 DynamicRepository gives you CRUD access to a single table and provides a "place" to add custom retrieval logic.
 
