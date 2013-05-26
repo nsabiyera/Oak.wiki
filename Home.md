@@ -78,6 +78,10 @@ DynamicModel's Changes module lets you track changes to properties of your objec
 
 The Memoize module can be mixed into your classes which gives you method level cacheing of return values. For a better understanding of the term "module", refer to [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive).
 
+####**[Strong Parameters, Mass Assignment](https://github.com/amirrajan/Oak/wiki/Strong-Parameters,-Mass-Assignment)**
+
+Given the dynamic nature of Oak's ModelBinder, it's important to white list parameters if the situation arises.
+
 ###Oak's Schema Generation - Seed
 
 Cambium can be used outside of Oak, the nuget package command is: `install-package seed`
