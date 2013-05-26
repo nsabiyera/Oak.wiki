@@ -52,4 +52,25 @@ An incremental evolution of this would be to use a DTO (the default MVC model bi
     }
 
 ###Strong Parameters
-If you find that you need strong parameters and multiple places
+If you find that you need white listing in multiple places and need a real domain object (as opposed to a simple DTO), use the StrongParameters module.
+
+    public class User : Gemini
+    {
+        static User() { Gemini.Extend<User, StrongParameters>(); }
+        public class User() 
+        {
+            _.Permit("UserName", "Password");
+        }
+    }
+
+    public class RegistrationController
+    {
+        dynamic db = new DynamicDb();
+
+        [HttpPost]
+        public dynamic Register(cynamic @paramas)
+        {
+            dynamic user = new Users().SetMembers(@params);
+            db.Users().Insert(user);
+        }
+    }
