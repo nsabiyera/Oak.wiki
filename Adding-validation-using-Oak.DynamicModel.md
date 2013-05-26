@@ -1,14 +1,14 @@
 ##Links
 - [General Usage]() 
-- [Acceptance]()
-- [Confirmation]()
-- [Exclusion]()
-- [Format]()
-- [Inclusion]()
-- [Numericality]()
-- [Presence]()
-- [Uniqueness]()
-- [Conditional Validation]()
+- [Acceptance]() - A legal document's terms must be accepted.
+- [Confirmation]() - A password must be confirmed.
+- [Exclusion]() - A username cannot be "admin" or "administrator".
+- [Format]() - A product code must match this regex.
+- [Inclusion]() - A coffee comes in three sizes only: "small", "medium" and "large".
+- [Numericality]() - A number can be only integers, greater than 10.
+- [Presence]() - A book's title is required.
+- [Uniqueness]() - A username must be unique in the database.
+- [Conditional Validation]() - Conditions applied to validations.
 
 ##General Usage
 DynamicModel allows you to extend behavior of a class dynamically.  This mechanism is used by Cambium's Validations Module.  A DynamicModel MUST be defined as follows:
