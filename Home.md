@@ -13,7 +13,7 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
 - [Using Oak on an existing ASP.NET MVC project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 - [Using components of Oak outside of ASP.NET MVC](https://github.com/amirrajan/Oak/wiki/Using-components-of-Oak-outside-of-ASP.NET-MVC)
 
-###Gemini First Look
+###Gemini
 
 Gemini can be used outside of Oak, the nuget package command is: install-package gemini
 
