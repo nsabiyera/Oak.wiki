@@ -1,4 +1,4 @@
-Given the dynamic nature of Oak's ModelBinder, it's important to white list parameters if the situation arises.  Here is a sample of where mass assignment could be detrimental.  Here is some more information about [Mass Assignment issues that existed with GitHub and Rails](https://github.com/blog/1068-public-key-security-vulnerability-and-mitigation):
+Given the dynamic nature of Oak's ModelBinder, it's important to white list parameters if the situation arises.  Here is a sample of where mass assignment could be detrimental.  Here is some more information about [Mass Assignment incident that existed with GitHub and Rails](https://github.com/blog/1068-public-key-security-vulnerability-and-mitigation):
 
     public class RegistrationController
     {
@@ -45,6 +45,7 @@ An incremental evolution of this would be to use a DTO (the default MVC model bi
         [HttpPost]
         public dynamic Register(UserDto user)
         {
+            //implicit white listing based on dto properties.
             db.Users().Insert(user);
         }
     }
