@@ -15,13 +15,13 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
 
 ###Gemini
 
-Gemini can be used outside of Oak, the nuget package command is: install-package gemini
+Gemini can be used outside of Oak, the nuget package command is: `install-package gemini`
 
 Gemini is a really important piece of Oak, take a moment to read [Gemini First Look](https://github.com/amirrajan/Oak/wiki/Gemini-First-Look). If you have the time and want to really dive in, read [Gemini Deep Dive: C# dynamic typing](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive).
 
 ###Oak's Entity Model - Cambium
 
-Cambium can be used outside of Oak, the nuget package command is: install-package cambium
+Cambium can be used outside of Oak, the nuget package command is: `install-package cambium`
 
 ####**[Retrieving and Saving data using Oak.DynamicDb](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Oak.DynamicDb)**
 
@@ -72,7 +72,7 @@ Topics covered on the Associations Page:
 
 ###Oak's Schema Generation - Seed
 
-Cambium can be used outside of Oak, the nuget package command is: install-package seed
+Cambium can be used outside of Oak, the nuget package command is: `install-package seed`
 
 [Creating schema using Oak.Seed](https://github.com/amirrajan/Oak/wiki/Creating-schema-using-Oak.Seed).  Topics covered on Schema Generation:
 
