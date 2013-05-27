@@ -113,7 +113,7 @@ If you find that you're using the same query over and over again, you may want t
       }
     }
 
-    dynamic blog = blogs.WithTitle("Title = @0", "Some Title");
+    dynamic blog = blogs.WithTitle("Some Title");
 
 ###Retrieving Multiple Records by Where Clause
 How to retrieving multiple records with a where clause.
