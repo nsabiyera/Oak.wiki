@@ -80,7 +80,7 @@ Retrieving a single record by Id.  Null will be returned if no record is found.
     dynamic blog = blogs.Single(blogId):
 
 ###Inspecting Returned Objects
-Any object inheriting from Gemini will return a nicely formatted object hierarchy.  
+Any object inheriting from [Gemini](https://github.com/amirrajan/Oak/wiki/Gemini-First-Look) will return a nicely formatted object hierarchy.  
 
 **To Display Object in the IISExpress Console**
 
@@ -90,7 +90,7 @@ Any object inheriting from Gemini will return a nicely formatted object hierarch
 
     blog.ToString(),nq
 
-**To Inspect Object in a Razor template**
+**To Inspect Object in a Razor Template**
 
     <pre>@blog</pre>
 
