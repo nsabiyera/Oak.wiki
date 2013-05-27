@@ -1,5 +1,14 @@
 DynamicRepository is an *significantly* altered version of [Massive](https://github.com/robconery/massive).  
 
+###Links
+[Declaration]()
+[Enable Logging]()
+[Inserting a Record]()
+[Updating a Record]()
+[Saving a Record]()
+[Intercepting Insert, Update, Save]()
+[Intercepting Retrieval]()
+
 ###Declaration
 You can create an instance of a DynamicRepository like so:
 
@@ -55,7 +64,7 @@ Deleting a record is peformed by passing an Id to delete by.
 
     blogs.Delete(blogId);
 
-###Intercepting Persistance
+###Intercepting Insert, Update, Save
 
 You can explicitly set what properties are saved by overriding `public virtual IDictionary<string, object> GetAttributesToSave(object o)` in your derivation of DynamicRepository.  Here is an example of how to override this method:
 
