@@ -63,19 +63,23 @@ Deleting a record is peformed by passing an Id to delete by.
 
     blogs.Delete(blogId);
 
+or a where clause
+
+    blogs.Delete(where: "IsPublished = @0", args: new object[] { false });
+
 ###Intercepting Insert, Update, Save
 You can explicitly set what properties are saved by overriding `public virtual IDictionary<string, object> GetAttributesToSave(object o)` in your derivation of DynamicRepository.  Here is an example of how to override this method:
 
         public override IDictionary<string, object> GetAttributesToSave(object o)
         {
-            var attributes = base.GetAttributesToSave(o);
-            attributes.Remove("SomeProperty);
-            attributes.Add("LastSaved", DateTime.Now);
-            return attributes;
+          var attributes = base.GetAttributesToSave(o);
+          attributes.Remove("SomeProperty);
+          attributes.Add("LastSaved", DateTime.Now);
+          return attributes;
         }
 
 ###Get a Record by Id
-Retrieving a single record by Id.  Null will be returned if no record is found.
+How to retrieve a single record by Id. Null will be returned if no record is found.
 
     dynamic blog = blogs.Single(blogId):
 
@@ -93,6 +97,55 @@ Any object inheriting from [Gemini](https://github.com/amirrajan/Oak/wiki/Gemini
 **To Inspect Object in a Razor Template**
 
     <pre>@blog</pre>
+
+###Get a Single Record by Where Clause
+How to retrieve a single record with a where clause. Null will be returned if no record is found.
+
+    dynamic blog = blogs.SingleWhere("Title = @0", "Some Title");
+
+If you find that you're using the same query over and over again, you may want to add a method to your DynamicRepository that encapsulates the query:
+
+    class Blogs : DynamicRepository
+    {
+      public dynamic WithTitle(string title)
+      {
+        return SingleWhere("Title = @0", title);
+      }
+    }
+
+    dynamic blog = blogs.WithTitle("Title = @0", "Some Title");
+
+###Retrieving Multiple Records by Where Clause
+How to retrieving multiple records with a where clause.
+
+    //retrieve all records
+    IEnumerable<dynamic> result = blogs.All();
+
+    //retrieve records with a where clause
+    IEnumerable<dynamic> result = blogs.All(where: "PostedDate > @0", args: new object[] { DateTime.Today });
+
+    //where clause over loads
+    IEnumerable<dynamic> result = blogs.All(
+      where: "PostedDate > @0",
+      orderBy: "PostedDate desc",
+      columns: "Id, Title",
+      limit: 20,
+      args: new object[] { DateTime.Today });
+
+###Pagination
+Paged results can also be returned.
+      
+      dynamic result = blogs.Paged(
+        where: "PostedDate > @0",
+        orderBy: "PostedDate desc",
+        columns: "Id, Title",
+        pageSize: 20,
+        currentPage: 1,
+        args: new object[] { DateTime.Today });
+
+      int totalRecords = result.TotalRecords;
+      int totalPages = result.TotalPages;
+      IEnumerable<dynamic> items = result.Items;
 
 
 ###Intercepting Retrieval
