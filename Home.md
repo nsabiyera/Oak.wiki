@@ -32,6 +32,7 @@ DynamicDb gives you instant data access to your database without the need to dec
 DynamicRepository gives you CRUD access to a single table and provides a "place" to add custom retrieval logic.
 
 - [CRUD](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#crud)
+- [Querying](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#querying)
 - [Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)
 - [Intercepting Persistance](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-persistance)
 
