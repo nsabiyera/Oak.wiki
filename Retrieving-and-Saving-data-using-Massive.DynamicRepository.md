@@ -147,6 +147,16 @@ Paged results can also be returned.
     int totalPages = result.TotalPages;
     IEnumerable<dynamic> items = result.Items;
 
+###Ad Hoc Queries
+If you need to go right against the metal, and deviate from the table convention, you can do so (with great power comes great responsibility):
+
+    IEnumerable<dynamic> result = blogs.Query(
+      "select Id, Text from Comments where BlogId = @0 order by BlogId",
+      new object[] { blogId }
+    )";
+
+consider using [Dynamic Model Assocations](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)
+
 ###Intercepting Retrieval
 
 In DynamicRepository, a property: `public Func<dynamic, dynamic> Projection { get; set; }` has been added.  **Setting this property will tell DynamicRepository to execute the projection for any query that is executed.**
