@@ -5,8 +5,14 @@
 - [Updating a Record](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#updating-a-record)
 - [Saving a Record](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#saving-a-record)
 - [Delete](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#delete)
-- [Intercepting Insert, Update, Save](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-insert-update-save)
-- [Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)
+- **[Intercepting Insert, Update, Save](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-insert-update-save)**
+- [Get a Record by Id](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#get-a-record-by-id)
+- [Inspecting Returned Objects](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#inspecting-returned-objects)
+- [Get a Single Record by Where Clause](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#get-a-single-record-by-where-clause)
+- [Retrieving Multiple Records by Where Clause](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#retrieving-multiple-records-by-where-clause)
+- [Pagination](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#pagination)
+- [Ad Hoc Queries](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#ad-hoc-queries)
+- **[Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)**
 
 ###Declaration
 You can create an instance of a DynamicRepository like so:
