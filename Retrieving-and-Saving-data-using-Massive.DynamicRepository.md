@@ -165,52 +165,52 @@ Here is an example of a projection being defined for a DynamicRepository:
 
     public class Blogs : DynamicRepository
     {
-        public Blogs()
-        {
-            //for any query given, a Blog will be returned as opposed to a Gemini
-            Projection = d => new Blog(d);
-        }
+      public Blogs()
+      {
+        //for any query given, a Blog will be returned as opposed to a Gemini
+        Projection = d => new Blog(d);
+      }
     }
 
 You can do more interesting thing than just return a new type.  Because the value returned is dynamic, you can return different types based on the data returned:
 
     public class Animals : DynamicRepository
     {
-        public Animals()
+      public Animals()
+      {
+        //these objects returned from this method do not have to 
+        //derive from the same type (it's dynamic)
+        Projection = d =>
         {
-            //these objects returned from this method do not have to 
-            //derive from the same type (it's dynamic)
-            Projection = d =>
-            {
-                if(d.SomeColumnInRow == "Mammal") return new Mammal(d);
+          if(d.SomeColumnInRow == "Mammal") return new Mammal(d);
 
-                else if(d.SomeColumnInRow == "Reptile") return new Reptile(d);
+          else if(d.SomeColumnInRow == "Reptile") return new Reptile(d);
 
-                else return d;
-            }
+          else return d;
         }
+      }
     }
 
 Here is another example where aliasing is performed on the columns that are returned to be more friendly to a developer:
 
     public class People : DynamicRepository
     {
-        public People()
+      public People()
+      {
+        //you can perform any aliasing at this point and 
+        //change values to your liking
+        Projection = d =>
         {
-            //you can perform any aliasing at this point and 
-            //change values to your liking
-            Projection = d =>
-            {
-                //the column in the database is called First_Name
-                //we can add properties on the fly like so
-                d.FirstName = d.First_Name;
+          //the column in the database is called First_Name
+          //we can add properties on the fly like so
+          d.FirstName = d.First_Name;
 
-                //the class type for d is Gemini
-                //Gemini has methods that allow you to delete properties
-                //all together
-                d.DeleteMember("First_Name");
+          //the class type for d is Gemini
+          //Gemini has methods that allow you to delete properties
+          //all together
+          d.DeleteMember("First_Name");
 
-                return d;
-            }
+          return d;
         }
+      }
     }
