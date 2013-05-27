@@ -1,5 +1,3 @@
-DynamicRepository is an *significantly* altered version of [Massive](https://github.com/robconery/massive).  
-
 ###Links
 - [Declaration](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#declaration)
 - [Enable Logging](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#enable-logging)
