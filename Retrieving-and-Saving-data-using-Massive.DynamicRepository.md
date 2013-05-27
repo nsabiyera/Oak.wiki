@@ -64,7 +64,6 @@ Deleting a record is peformed by passing an Id to delete by.
     blogs.Delete(blogId);
 
 ###Intercepting Insert, Update, Save
-
 You can explicitly set what properties are saved by overriding `public virtual IDictionary<string, object> GetAttributesToSave(object o)` in your derivation of DynamicRepository.  Here is an example of how to override this method:
 
         public override IDictionary<string, object> GetAttributesToSave(object o)
@@ -74,6 +73,27 @@ You can explicitly set what properties are saved by overriding `public virtual I
             attributes.Add("LastSaved", DateTime.Now);
             return attributes;
         }
+
+###Get a Record by Id
+Retrieving a single record by Id.  Null will be returned if no record is found.
+
+    dynamic blog = blogs.Single(blogId):
+
+###Inspecting Returned Objects
+Any object inheriting from Gemini will return a nicely formatted object hierarchy.  
+
+**To Display Object in the IISExpress Console**
+
+    Console.Out.WriteLine(blog)
+
+**To Inspect Object in the Immediate Window**
+
+    blog.ToString(),nq
+
+**To Inspect Object in a Razor template**
+
+    &lt;pre&gt;@blog@lt;&gt;
+
 
 ###Intercepting Retrieval
 
