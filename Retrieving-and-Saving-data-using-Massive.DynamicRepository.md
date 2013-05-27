@@ -136,16 +136,16 @@ How to retrieving multiple records with a where clause.
 Paged results can also be returned.
       
     dynamic result = blogs.Paged(
-       where: "PostedDate > @0",
-       orderBy: "PostedDate desc",
-       columns: "Id, Title",
-       pageSize: 20,
-       currentPage: 1,
-       args: new object[] { DateTime.Today });
+      where: "PostedDate > @0",
+      orderBy: "PostedDate desc",
+      columns: "Id, Title",
+      pageSize: 20,
+      currentPage: 1,
+      args: new object[] { DateTime.Today });
 
-     int totalRecords = result.TotalRecords;
-     int totalPages = result.TotalPages;
-     IEnumerable<dynamic> items = result.Items;
+    int totalRecords = result.TotalRecords;
+    int totalPages = result.TotalPages;
+    IEnumerable<dynamic> items = result.Items;
 
 ###Intercepting Retrieval
 
