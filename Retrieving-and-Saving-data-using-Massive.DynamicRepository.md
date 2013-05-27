@@ -92,7 +92,7 @@ Any object inheriting from Gemini will return a nicely formatted object hierarch
 
 **To Inspect Object in a Razor template**
 
-    &lt;pre&gt;@blog@lt;&gt;
+    <pre>@blog</pre>
 
 
 ###Intercepting Retrieval
