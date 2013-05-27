@@ -1,13 +1,14 @@
 DynamicRepository is an *significantly* altered version of [Massive](https://github.com/robconery/massive).  
 
 ###Links
-- [Declaration]()
-- [Enable Logging]()
-- [Inserting a Record]()
-- [Updating a Record]()
-- [Saving a Record]()
-- [Intercepting Insert, Update, Save]()
-- [Intercepting Retrieval]()
+- [Declaration](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#declaration)
+- [Enable Logging](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#enable-logging)
+- [Inserting a Record](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#inserting-a-record)
+- [Updating a Record](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#updating-a-record)
+- [Saving a Record](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#saving-a-record)
+- [Delete](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#delete)
+- [Intercepting Insert, Update, Save](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-insert-update-save)
+- [Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)
 
 ###Declaration
 You can create an instance of a DynamicRepository like so:
@@ -76,7 +77,7 @@ You can explicitly set what properties are saved by overriding `public virtual I
             return attributes;
         }
 
-##Intercepting Retrieval
+###Intercepting Retrieval
 
 In DynamicRepository, a property: `public Func<dynamic, dynamic> Projection { get; set; }` has been added.  **Setting this property will tell DynamicRepository to execute the projection for any query that is executed.**
 
