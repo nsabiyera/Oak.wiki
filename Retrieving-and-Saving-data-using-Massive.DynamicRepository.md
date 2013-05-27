@@ -1,33 +1,73 @@
-DynamicRepository is an altered version of [Massive](https://github.com/robconery/massive).  The api is mostly the same except a few hooks have been added to allow for queries to return and save something other than just an <del>ExpandoObject</del> Gemini.  
+DynamicRepository is an *significantly* altered version of [Massive](https://github.com/robconery/massive).  
 
-##Crud
-Here is a dynamic repository:
+###Declaration
+You can create an instance of a DynamicRepository like so:
 
     public class Blogs : DynamicRepository { }
 
+this will give you access to CRUD operations associated with a Blogs table.
 
-###Querying
-Here are a few of the retrieval methods:
+There are overrides if you need to support unconventional schema:
 
-    var blogs = new Blogs();
-    var allBlogs = blogs.All();
-    var someBlogs = blogs.All(where: "DateCreated > @0", args: "1/1/2000");
-    var aBlog = blogs.Single(someBlogId);
-    var anotherBlog = blogs.SingleWhere("Title = @0", args: "Cool");
-    var paged = blogs.Paged(pageSize: 10, currentPage: 1);
+    public class Blogs : DynamicRepository
+    {
+      public Blogs() : base(tableName: "Blog", primaryKeyField: "BlogId");
+    }
+
+It's recommended that you stay with conventions (you'll have a much better development experience, and less code).
+
+###Enable Logging
+Logging can be enabled globally.  DynamicRepository has built in logging to the console by setting a static field and setting the logging delegate.
+
+    DynamicRepository.WriteDevLog = true;
+    DynamicRepository.LogSqlCommand = DynamicRepository.LogSqlDelegate
+
+If you've [bootstrapped a solution with Oak](http://amirrajan.github.io/Oak/#bootstrapoak), logging will automatically be enabled for debug builds running under IISExpress.
+
+You can define the logging delegate to be your custom implementation if you need to log elsewhere:
+
+    DynamicRepository.WriteDevLog = true;
+    DynamicRepository.LogSqlCommand = (sender, query, parameters) =>
+    {
 
 
-###Insert, Update, Save
+    }
 
-    var newBlogId = blogs.Insert(new { Title = "Some Title" });
-    blogs.Update(new { Title = "new title" }, newBlogId);
-    blogs.Save(new { Title = "This will insert" });
-    blogs.Save(new { Id = newBlogId, Title = "This will update" });
+###Inserting a Record
+Inserting a record can be done by passing an object with public properties to the repository.
 
+    var blogId = blogs.Insert(new { Title = "A blog post" });
+
+###Updating a Record
+Updating a record can be done by passing an object with a key to the repository.
+
+    blogs.Update(new { Title = "An update" }, blogId);
+
+###Saving a Record
+Saving a record will look at the object and determine if an insert or update needs to be performed.
+
+    //performs insert
+    blogs.Save(new { Title = "A blog post" });
+
+    //performs update
+    blogs.Save(new { Id = blogId Title = "A blog post" });
 
 ###Delete
+Deleting a record is peformed by passing an Id to delete by.
 
-    blogs.Delete(someBlogId);
+    blogs.Delete(blogId);
+
+###Intercepting Persistance
+
+You can explicitly set what properties are saved by overriding `public virtual IDictionary<string, object> GetAttributesToSave(object o)` in your derivation of DynamicRepository.  Here is an example of how to override this method:
+
+        public override IDictionary<string, object> GetAttributesToSave(object o)
+        {
+            var attributes = base.GetAttributesToSave(o);
+            attributes.Remove("SomeProperty);
+            attributes.Add("LastSaved", DateTime.Now);
+            return attributes;
+        }
 
 ##Intercepting Retrieval
 
@@ -86,15 +126,3 @@ Here is another example where aliasing is performed on the columns that are retu
             }
         }
     }
-
-##Intercepting Persistance
-
-If you've changed what's being returned from a DynamicRepository, you may have to override what gets saved to the repository.  You can do so by overriding `public virtual IDictionary<string, object> GetAttributesToSave(object o)`  Here is an example of how to override this method:
-
-        public override IDictionary<string, object> GetAttributesToSave(object o)
-        {
-            var attributes = base.GetAttributesToSave(o);
-            attributes.Remove("SomeProperty);
-            attributes.Add("LastSaved", DateTime.Now);
-            return attributes;
-        }
