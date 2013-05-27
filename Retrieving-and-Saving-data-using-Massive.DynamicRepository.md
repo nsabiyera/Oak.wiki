@@ -29,8 +29,6 @@ You can define the logging delegate to be your custom implementation if you need
     DynamicRepository.WriteDevLog = true;
     DynamicRepository.LogSqlCommand = (sender, query, parameters) =>
     {
-
-
     }
 
 ###Inserting a Record
@@ -50,7 +48,7 @@ Saving a record will look at the object and determine if an insert or update nee
     blogs.Save(new { Title = "A blog post" });
 
     //performs update
-    blogs.Save(new { Id = blogId Title = "A blog post" });
+    blogs.Save(new { Id = blogId, Title = "A blog post" });
 
 ###Delete
 Deleting a record is peformed by passing an Id to delete by.
