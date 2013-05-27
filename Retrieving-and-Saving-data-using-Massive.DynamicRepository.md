@@ -6,7 +6,7 @@ Here is a dynamic repository:
     public class Blogs : DynamicRepository { }
 
 
-###Retrieval
+###Querying
 Here are a few of the retrieval methods:
 
     var blogs = new Blogs();
