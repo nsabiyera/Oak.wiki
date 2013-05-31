@@ -11,7 +11,7 @@ There is a WarmuP template for Oak that is already set up with the most recent p
 You can add Oak to an existing application using the some or all of the steps below.  If you're starting a new project, it's better to use WarmuP which is literally a one line command after prerequisites are set up.
 
 ###Install Prerequisites 
-1. The prerequisites are on [Oak's GitHub Page](http://amirrajan.github.com/Oak)
+1. The prerequisites are on [Oak's GitHub Page](http://amirrajan.github.io/Oak/#prerequisites)
 
 ###Setup Web App
 1. Open Visual Studio
