@@ -13,7 +13,7 @@ You can add Oak to an existing application using the some or all of the steps be
 ###Setup Web App
 1. Open Visual Studio
 2. Create a new MVC 3 web application (make sure that when you create the project the "Create directory for solution" is checked). 
-3. Run the following command in the package manager console: install-package oak
+3. Run the following command in the package manager console: `install-package oak`
 
 ###Bootstrap Web App
 4. Add the following line to your global asax to boot strap dynamic model binding: 
