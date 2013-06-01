@@ -17,10 +17,9 @@ You can add Oak to an existing application using the some or all of the steps be
 1. Open Visual Studio
 2. Create a new MVC 3 web application (make sure that when you create the project the "Create directory for solution" is checked). 
 3. Run the following command in the package manager console: install-package oak
-4. Run the following command in the package manager console: install-package rake-dot-net
 
 ###Bootstrap Web App
-5. Add the following line to your global asax to boot strap dynamic model binding: 
+4. Add the following line to your global asax to boot strap dynamic model binding: 
 
 <pre>
     //global.asax.cs
@@ -42,6 +41,7 @@ You can add Oak to an existing application using the some or all of the steps be
 </pre>
 
 ###Setup Tests and Build Automation (Optional)
+5. Run the following command in the package manager console: install-package rake-dot-net
 6. Add a .Net 4.0 class library to your solution and give it a name that ends in ".Tests" (eg. BlogWebsite.Tests)
 7. Select the class library you just created from the package manager console "Default project:" drop down
 8. Run the following command in the package manager console: install-package nspec
