@@ -40,8 +40,10 @@ You can add Oak to an existing application using the some or all of the steps be
     }
 </pre>
 
+At this point you can run your ASP.NET MVC application through Visual Studio and the debugger.  For the full continuous development experience, run the following steps.
+
 ###Setup Tests and Build Automation (Optional)
-5. Run the following command in the package manager console: install-package rake-dot-net
+5. Run the following command in the package manager console: install-package rake-dot-net and install-package specwatchr
 6. Add a .Net 4.0 class library to your solution and give it a name that ends in ".Tests" (eg. BlogWebsite.Tests)
 7. Select the class library you just created from the package manager console "Default project:" drop down
 8. Run the following command in the package manager console: install-package nspec
