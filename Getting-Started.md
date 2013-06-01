@@ -10,9 +10,6 @@ There is a WarmuP template for Oak that is already set up with the most recent p
 
 You can add Oak to an existing application using the some or all of the steps below.  If you're starting a new project, it's better to use WarmuP which is literally a one line command after prerequisites are set up.
 
-###Install Prerequisites 
-1. The prerequisites are on [Oak's GitHub Page](http://amirrajan.github.io/Oak/#prerequisites)
-
 ###Setup Web App
 1. Open Visual Studio
 2. Create a new MVC 3 web application (make sure that when you create the project the "Create directory for solution" is checked). 
@@ -42,8 +39,11 @@ You can add Oak to an existing application using the some or all of the steps be
 
 At this point you can run your ASP.NET MVC application through Visual Studio and the debugger.  For the full continuous development experience, run the following steps.
 
+###Install Prerequisites 
+1. The prerequisites are on [Oak's GitHub Page](http://amirrajan.github.io/Oak/#prerequisites)
+
 ###Setup Tests and Build Automation (Optional)
-5. Run the following command in the package manager console: install-package rake-dot-net and install-package specwatchr
+5. Run the following command in the package manager console: `install-package rake-dot-net` and `install-package specwatchr`
 6. Add a .Net 4.0 class library to your solution and give it a name that ends in ".Tests" (eg. BlogWebsite.Tests)
 7. Select the class library you just created from the package manager console "Default project:" drop down
 8. Run the following command in the package manager console: install-package nspec
