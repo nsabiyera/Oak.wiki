@@ -6,7 +6,7 @@ This page will step you though how to get oak, rake and nspec tests running for 
 
 There is a WarmuP template for Oak that is already set up with the most recent packages.  Refer to the **Boot Strap Your Own App** section on [Oak's github page](http://amirrajan.github.com/Oak) for instructions on how to boot strap an app with Oak using WarmuP.
 
-##Manual Setup (for existing applications)
+##OR - Manual Setup (for existing applications)
 
 You can add Oak to an existing application using the some or all of the steps below.  If you're starting a new project, it's better to use WarmuP which is literally a one line command after prerequisites are set up.
 
