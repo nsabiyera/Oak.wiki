@@ -51,7 +51,7 @@ You can add Oak to an existing application using the some or all of the steps be
 12. When you installed rake-dot-net, a dev.yml file was added in the solution directory.  Open it up and update the entries for your application: solution name, mvc project directory, test dll, and iis express install location [sample dev.yml file](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/DynamicBlog/dev.yml)
 13. Again, it's better to just use WarmuP to boot strap a new application, I would recommend these steps if you want to add Oak to an existing application.
 
-###Run App
+###Run App (Requires Optional Steps)
 13. Start command prompt with ruby and navigate to your solution directory
 14. Run the following command: rake _(this will build your mvc application and deploy to a directory)_
 15. Run the following command: rake server _(this will start up iis express)_
