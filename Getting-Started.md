@@ -41,7 +41,7 @@ You can add Oak to an existing application using the some or all of the steps be
     }
 </pre>
 
-###Setup Tests
+###Setup Tests and Build Automation (Optional)
 6. Add a .Net 4.0 class library to your solution and give it a name that ends in ".Tests" (eg. BlogWebsite.Tests)
 7. Select the class library you just created from the package manager console "Default project:" drop down
 8. Run the following command in the package manager console: install-package nspec
