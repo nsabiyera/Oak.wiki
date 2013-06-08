@@ -60,3 +60,6 @@ At this point you can run your ASP.NET MVC application through Visual Studio and
 14. Run the following command: rake _(this will build your mvc application and deploy to a directory)_
 15. Run the following command: rake server _(this will start up iis express)_
 16. Run the following command: rake tests _(this will run all nspec tests)_
+
+###Stack Trace Preview
+1. TODO
