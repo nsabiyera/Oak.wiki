@@ -5,7 +5,7 @@ DynamicDb gives you instant data access to your database without the need to dec
     <li>Invoking an assocation that ends with ""s"" will return a collection. Example:
         <pre>
 dynamic db = new DynamicDb();
-db.Blogs().Single(blogId)<strong style=""font-size: large"" >.Comments()</strong></pre>
+db.Blogs().Single(blogId)<strong style=""font-size: large"" >.Comments()</strong>.All()</pre>
         will return an IEnumerable&lt;dynamic&gt; that represents a collection of Comments.<br/><br/>
     </li>
     <li>Invoking an assocation that doesn't end with ""s"" will return a single item. Example:
