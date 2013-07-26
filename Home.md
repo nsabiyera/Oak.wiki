@@ -111,6 +111,8 @@ Seed allows you to quickly generate a database with a simple API.
 - Dropping Columns
 - Renaming Columns
 
+####[Recommendations for Migrations](https://github.com/amirrajan/Oak/wiki/Recommendations-for-Migrations)
+
 ####[Creating Sample Data Using Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 Seed allows you to quickly generate sample data for testing and creating mockups.
