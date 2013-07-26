@@ -113,6 +113,8 @@ Seed allows you to quickly generate a database with a simple API.
 
 ####[Recommendations for Migrations](https://github.com/amirrajan/Oak/wiki/Recommendations-for-Migrations)
 
+Migrating schemas is a tough problem in general. Seed will give you a spring board into schema generation, but you may need more advanced capabilities (which are discussed in the link above).
+
 ####[Creating Sample Data Using Seed](https://github.com/amirrajan/Oak/wiki/Creating-sample-data-using-Oak.Seed)
 
 Seed allows you to quickly generate sample data for testing and creating mockups.
