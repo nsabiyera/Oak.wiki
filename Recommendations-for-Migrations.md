@@ -92,4 +92,4 @@ And here is the [`rake`](https://github.com/amirrajan/Oak/blob/master/Sample%20A
       return "#{ exe_location } \"#{ connection_string }\""
     end
 
-With this approach, your own console app can use the migration framework of your choosing (my recommendations are to take a look at roundhouse and Fluent Migrator (links above). Ideally, you'll be able to run migrations as an executable using the DSL's provided by these frameworks (as opposed to delivering bare sql files).
+With this approach, **your onsole app can use the migration framework of your choosing** (my recommendations are to take a look at roundhouse and Fluent Migrator (links above). Ideally, you'll be able to run migrations as an executable using the DSL's provided by these frameworks (as opposed to delivering bare sql files).
