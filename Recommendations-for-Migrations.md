@@ -46,3 +46,22 @@ and the `rake` tasks
     task :export => :rake_dot_net_initialize do
       puts Net::HTTP.post_form(URI.parse("http://localhost:#{@website_port.to_s}/seed/Export"), { })
     end
+
+###Customizing Migrations
+
+The [Borrowed Games](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/BorrowedGames/BorrowedGames.SchemaGen/Program.cs) reference implementation shells out to an executable as opposed to running migrations through an HTTP Request. Depending on your deployment strategy, this may work well for you.  I've been in environments where migrations can only be performed via sql scripts. You'll want to taylor your own solutions with these constraints in mind.
+
+Here is a customized migration where schema is no long done through HTTP:
+
+I've changed the [`SeedController`](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/BorrowedGames/BorrowedGames/Controllers/SeedController.cs) to just have a `DeleteAllRecords` method (used for development):
+
+    [HttpPost]
+    public ActionResult DeleteAllRecords()
+    {
+      Seed.DeleteAllRecords();
+      return new EmptyResult();
+    }
+
+And have created a console app which does the full migration:
+
+
