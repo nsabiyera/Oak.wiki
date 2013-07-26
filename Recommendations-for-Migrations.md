@@ -49,7 +49,7 @@ and the `rake` tasks
 
 ###Customizing Migrations
 
-The [Borrowed Games](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/BorrowedGames/BorrowedGames.SchemaGen/Program.cs) reference implementation shells out to an executable as opposed to running migrations through an HTTP Request. Depending on your deployment strategy, this may work well for you.  I've been in environments where migrations can only be performed via sql scripts. You'll want to taylor your own solutions with these constraints in mind.
+The [Borrowed Games](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/BorrowedGames/BorrowedGames.SchemaGen/Program.cs) reference implementation shells out to an executable as opposed to running migrations through an HTTP Request. Depending on your deployment strategy, this may work well for you.  I've been in environments where migrations can only be performed via sql scripts. You'll want to tailor your own solutions with these constraints in mind.
 
 Here is a customized migration where schema is no long done through HTTP:
 
