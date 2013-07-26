@@ -62,6 +62,34 @@ I've changed the [`SeedController`](https://github.com/amirrajan/Oak/blob/master
       return new EmptyResult();
     }
 
-And have created a console app which does the full migration:
+And have created a [console app](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/BorrowedGames/BorrowedGames.SchemaGen/Program.cs) which does the full migration:
 
+    class Program
+    {
+      static void Main(string[] args)
+      {
+        if (args.Length == 0) throw new InvalidOperationException("first argument should be a connection string.");
+        Console.WriteLine("Purging and regenerating schema for " + args[0] + ".");
+        var connection = new ConnectionProfile { ConnectionString = args[0] };
+        var seed = new Seed(connection);
+        var schema = new Schema(seed);
+        seed.PurgeDb();
+        seed.ExecuteTo(schema.Scripts(), schema.Current());
+        Console.WriteLine("Done.");
+      }
+    }
 
+And here is the [`rake`](https://github.com/amirrajan/Oak/blob/master/Sample%20Apps/BorrowedGames/Rakefile.rb) task that performs the migrations:
+
+    desc "purges the database and regenerates schema"
+    task :regen_db => :build do
+      sh regen_db_command("data source=#{ @database_server };Initial Catalog=#{ @database_name };Integrated Security=true")
+      sh regen_db_command("data source=#{ @database_server };Initial Catalog=#{ @test_database_name };Integrated Security=true")
+    end
+
+    def regen_db_command connection_string
+      exe_location = "BorrowedGames.SchemaGen\\bin\\debug\\BorrowedGames.SchemaGen.exe"
+      return "#{ exe_location } \"#{ connection_string }\""
+    end
+
+With this approach, your own console app can use the migration framework of your choosing (my recommendations are to take a look at roundhouse and Fluent Migrator (links above). Ideally, you'll be able to run migrations as an executable using the DSL's provided by these frameworks (as opposed to delivering bare sql files).
