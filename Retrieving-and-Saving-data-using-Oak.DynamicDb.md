@@ -8,13 +8,13 @@ You can use `DynamicDb` independent of Oak via nuget:
 
 ###Conventions
 <ul>
-    <li>Invoking an assocation that ends with ""s"" will return a collection. Example:
+    <li>Invoking an assocation that ends with "s" will return a collection. Example:
         <pre>
 dynamic db = new DynamicDb();
 db.Blogs().Single(blogId)<strong style=""font-size: large"" >.Comments()</strong>.All()</pre>
         will return an IEnumerable&lt;dynamic&gt; that represents a collection of Comments.<br/><br/>
     </li>
-    <li>Invoking an assocation that doesn't end with ""s"" will return a single item. Example:
+    <li>Invoking an assocation that doesn't end with "s" will return a single item. Example:
         <pre>
 dynamic db = new DynamicDb();
 db.Comments().Single(commentId)<strong style=""font-size: large"">.Blog()</strong></pre>
