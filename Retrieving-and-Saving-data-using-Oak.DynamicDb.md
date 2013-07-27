@@ -1,4 +1,4 @@
-DynamicDb gives you instant data access to your database without the need to declare any classes and wire them to an ORM, ie. zero class data access. It will even find table relationships for you. 
+`DynamicDb` gives you instant data access to your database without the need to declare any classes and wire them to an ORM, ie. zero class data access. It will even find table relationships for you. 
 
 You can use `DynamicDb` independent of Oak via nuget:
 
