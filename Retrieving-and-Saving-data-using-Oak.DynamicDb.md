@@ -6,8 +6,7 @@ You can use `DynamicDb` independent of Oak via nuget:
 
     install-package cambium
 
-<p>Here are the conventions DynamicDb will look for: 
-</p>
+###Conventions
 <ul>
     <li>Invoking an assocation that ends with ""s"" will return a collection. Example:
         <pre>
