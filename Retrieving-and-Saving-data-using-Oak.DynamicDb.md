@@ -1,5 +1,12 @@
 <p>
-DynamicDb gives you instant data access to your database without the need to declare any classes and wire them to an ORM, ie. zero class data access. It will even find table relationships for you. Here are the conventions DynamicDb will look for: 
+DynamicDb gives you instant data access to your database without the need to declare any classes and wire them to an ORM, ie. zero class data access. It will even find table relationships for you. 
+</p>
+
+You can use `DynamicDb` independent of Oak via nuget:
+
+    install-package cambium
+
+<p>Here are the conventions DynamicDb will look for: 
 </p>
 <ul>
     <li>Invoking an assocation that ends with ""s"" will return a collection. Example:
@@ -15,8 +22,8 @@ db.Comments().Single(commentId)<strong style=""font-size: large"">.Blog()</stron
         will return a dynamic entity that represents a Blog.<br/><br/>
     </li>
     <li>Tables must have an Id column.</li>
-    <li>Foreign keys must be in the format [Table in Singular Form]Id. For example: a foreign key to the Blogs table would be BlogId</li>
-    <li>Many to many tables need to be in the format [Table1Table2 Alphabetically].  For example: [Students] have many [Courses] through a [CoursesStudents] table.</li>
+    <li>Foreign keys must be in the format [Table in Singular Form]Id. For example: a `foreign` key to the `Blogs` table would be `BlogId`</li>
+    <li>Many to many tables need to be in the format [Table1Table2 Alphabetically].  For example: `Students` have many `Courses` through a `CoursesStudents` table.</li>
 </ul>
 
 <h2>Example</h2>
@@ -29,20 +36,20 @@ Lets assume you have the following schema. It's a simple Blogging database:
 
 Relationships:
 
-- [Blogs] have many [Comments]
-- [Blogs] belong to a single [Authors]
-- Each [Authors] has one [Profiles]
+- 'Blogs' have many 'Comments'
+- 'Blogs' belong to a single 'Authors'
+- Each 'Authors' has one 'Profiles'
 
 Columns:
 
-- [Authors]: [Id, Name]
-- [Profiles]: [Id, AuthorId, Email]
-- [Blogs]: [Id, AuthorId, Title]
-- [Comments]: [Id, BlogId, Text]
+- `Authors`: `Id`, `Name`
+- `Profiles`: `Id`, `AuthorId`, `Email`
+- `Blogs`: `Id`, `AuthorId`, `Title`
+- `Comments`: `Id`, `BlogId`, `Text`
 
-<h3>Accessing DynamicRepository instances</h3>
+<h3>Accessing Tables</h3>
 
-The following methods will return instances of [DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository) that you can use to insert, update and delete records. There will be a top level method in DynamicDb for every table in your database.
+The following methods will return instances of [DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository) that you can use to insert, update and delete records. There will be a top level method in `DynamicDb` for every table in your database.
 
 <pre>
 dynamic db = new DynamicDb();
