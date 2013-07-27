@@ -1,4 +1,4 @@
-`DynamicDb` gives you instant data access to your database without the need to declare any classes and wire them to an ORM, ie. zero class data access. It will even find table relationships for you. 
+DynamicDb gives you instant data access to your database without the need to declare any classes and wire them to an ORM, ie. zero class data access. It will even find table relationships for you. 
 
 You can use `DynamicDb` independent of Oak via nuget:
 
@@ -6,19 +6,6 @@ You can use `DynamicDb` independent of Oak via nuget:
 
 ###Conventions
 
-Invoking an assocation that ends with "s" will return a collection. Example:
-
-    dynamic db = new DynamicDb();
-    db.Blogs().Single(blogId).Comments().All()
-
-will return an `IEnumerable<dynamic>` that represents a collection of Comments.
-
-Invoking an assocation that doesn't end with "s" will return a single item. Example:
-
-    dynamic db = new DynamicDb();
-    db.Comments().Single(commentId).Blog()
-
-will return a dynamic entity that represents a Blog.
 
 Tables must have an `Id` column.
 
@@ -49,13 +36,27 @@ Columns:
 
 ###Accessing Tables
 
-The following methods will return instances of [DynamicRepository](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository) that you can use to insert, update and delete records. There will be a top level method in `DynamicDb` for every table in your database.
+The following methods will return instances of [`DynamicRepository`](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository) that you can use to insert, update and delete records. There will be a top level method in `DynamicDb` for every table in your database.
 
     dynamic db = new DynamicDb();
     db.Blogs();
     db.Comments();
     db.Authors();
     db.Authors();
+
+From the top level table, you can access [`DynamicRepository`](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository) methods and then use [`DynamicModel`](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel) associations
+
+Invoking an assocation that ends with "s" will return a collection.
+
+    db.Blogs().Single(blogId).Comments()
+
+will return an `IEnumerable<dynamic>` that represents a collection of comments for a blog with `blogId`
+
+Invoking an assocation that doesn't end with "s" will return a single item.
+
+    db.Comments().Single(commentId).Blog()
+
+will return a dynamic entity that represents a blog that belongs to a comment with `commentId`
 
 ###Inserting Records
 
@@ -118,4 +119,4 @@ Accessing the Comments for the Blog through a [`HasMany`](https://github.com/ami
 
 ###Evolution
 
-Some of your entities will evolve past DynamicDb. At this point you'll need to create [`DynamicRepository`](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository) and [`DynamicModel`](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel) classes. This is a quick way for you to do data access. In some instances `DynamicDb` perfect, and in others you'll have to evolve past this convention based approach.
+Some of your entities will evolve past DynamicDb. At this point you'll need to create [`DynamicRepository`](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository) and [`DynamicModel`](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel) classes. This is a quick way for you to do data access. In some instances this `DynamicDb` perfect, and in others you'll have to evolve past this convention based approach.
