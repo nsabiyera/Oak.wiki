@@ -6,12 +6,9 @@ You can use `DynamicDb` independent of Oak via nuget:
 
 ###Conventions
 
-
-Tables must have an `Id` column.
-
-Foreign keys must be in the format [Table in Singular Form]Id. For example: a `foreign` key to the `Blogs` table would be `BlogId`
-
-Many to many tables need to be in the format [Table1Table2 Alphabetically].  For example: `Students` have many `Courses` through a `CoursesStudents` table.
+- Tables must have an `Id` column.
+- Foreign keys must be in the format [Table in Singular Form]Id. For example: a `foreign` key to the `Blogs` table would be `BlogId`
+- Many to many tables need to be in the format [Table1Table2 Alphabetically].  For example: `Students` have many `Courses` through a `CoursesStudents` table.
 
 ###Example of using `DynamicDb`
 
