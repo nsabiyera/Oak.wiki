@@ -2,7 +2,7 @@
 
 ###You can contribute to Oak without coding :-)
 - any time anyone mentions **Single Page Applications with ASP.NET MVC**, have them take a look at [Oak's Github Page](http://amirrajan.github.com/Oak)
-- any time anyone mentions **dynamic typing for C#**, tell them to look at [Gemini](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive)
+- any time anyone mentions **dynamic typing for C#**, have them to look at [Gemini](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive)
 - dealing with conversations about **Rails vs ASP.NET MVC**? You have an answer now. have them take a look at [Oak's Github Page](http://amirrajan.github.com/Oak)
 - have a dev that is **struggling with UI automation and Selenium**? Direct them to [Canopy](http://lefthandedgoat.github.io/canopy/)
 - devs complaining that there isn't a testing framework similar to **RSpec, Jasmine, or Mocha?** Direct them to [NSpec](http://nspec.org/)
