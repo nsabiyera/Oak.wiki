@@ -7,10 +7,11 @@
 - Have a dev that is **struggling with UI automation and Selenium**? Direct them to [Canopy](http://lefthandedgoat.github.io/canopy/)
 - Have devs complaining that there isn't a testing framework similar to **RSpec, Jasmine, or Mocha?** Direct them to [NSpec](http://nspec.org/) and [SpecWatchr](http://nspec.org/continuoustesting/)
 - Simply **say thanks** to [Amir Rajan](https://twitter.com/amirrajan), [Chris Holt](https://twitter.com/lefthandedgoat) and [Matt Florence](https://twitter.com/mattflo)
+- **Let us know** if you're using Oak, Canopy, or NSpec/SpecWatchr on your projects. It's always nice to hear the things we build are helping others.
 
 ###Setting up your environment
 
-This assumes you are starting from a completely clean slate.  Given that, you may not need to run all of these steps.
+This assumes you are starting from a completely clean slate.  Given that, you may not need to run all of these steps. If you need help with _any_ of this, **don't hesitate to reach out to me** via (twitter)[https://twitter.com/amirrajan], or email me at ar@amirrajan.net.
 
 Install [Chocolatey](https://chocolatey.org/) by running the powershell script below
 
@@ -127,3 +128,7 @@ If you ever need to step into the debugger. Use `System.Diagnostics.Debugger.Lau
     ....
 
 You can also use `Oak.Tests\DebuggerShim.cs` to debug a test (which may be a more comfortable workflow if you use ReSharper or TDD.NET.
+
+###Get Sample Apps Up and Running
+
+The sample apps that come with Oak give you a nice sandbox to play with the new features you've added. For instructions on getting the sample apps up and running, refer to the [Oak Github Page](http://amirrajan.net/Oak/#sampleapps).
