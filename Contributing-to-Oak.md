@@ -89,6 +89,8 @@ After the commands above have been run, execute all the tests by running:
 
 The tests take a couple of minutes to run (you will not see any output during the test run).
 
+###Hacking on Oak
+
 After the tests have run, open `Oak.sln` in Visual Studio.
 
 Start up `Growl For Windows`
