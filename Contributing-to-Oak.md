@@ -6,7 +6,7 @@
 - Dealing with conversations about **Rails vs ASP.NET MVC**? You have an answer now, have them take a look at [Oak's Github Page](http://amirrajan.github.com/Oak)
 - Have a dev that is **struggling with UI automation and Selenium**? Direct them to [Canopy](http://lefthandedgoat.github.io/canopy/)
 - Have devs complaining that there isn't a testing framework similar to **RSpec, Jasmine, or Mocha?** Direct them to [NSpec](http://nspec.org/) and [SpecWatchr](http://nspec.org/continuoustesting/)
-- Simply say thanks to (Amir Rajan)[https://twitter.com/amirrajan], (Chris Holt)[https://twitter.com/lefthandedgoat] and (Matt Florence)[https://twitter.com/mattflo]
+- Simply say thanks to [Amir Rajan](https://twitter.com/amirrajan), [Chris Holt](https://twitter.com/lefthandedgoat) and [Matt Florence](https://twitter.com/mattflo)
 
 ###Setting up your environment
 
