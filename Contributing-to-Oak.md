@@ -96,4 +96,33 @@ And run the following command in a command prompt that supports ruby:
 
 The command above starts up a file watchr script that will automatically run tests for you whenever you save a file.
 
-Try it out by opening `Oak\Gemini.cs` and save the file (`ctrl+s`). You should see a Growl notification show up stating that all tests have passed.
+Try it out by opening `Oak\Gemini.cs` and save the file (`ctrl+s`). You should see a Growl notification show up stating that all tests have passed.  Test output can be seen in the ruby console window where you started `watchr`.
+
+Now open `Oak.Tests\describe_Gemini\accessing_property.cs` and save the file (`ctrl+s`). You should see a Growl notification stating that all tests have passed.
+
+You can `focus` on a set of tests by adding `[Tag("focus"]) to any test class or method.  Doing so will cause only those tests to run _regardless_ of what file you save. Here is an example:
+
+    ....
+
+    [Tag("focus")]
+    void when_retrieving_property_from_gemini()
+    {
+        it["calls values for geminied entity"] = () =>
+            (gemini.Title as string).should_be("Some Name");
+    ....
+
+If you ever need to step into the debugger. Use `System.Diagnostics.Debugger.Launch()`.  This will open up a dialog that you can use to debug a test:
+
+    ....
+
+    [Tag("focus")]
+    void when_retrieving_property_from_gemini()
+    {
+        it["calls values for geminied entity"] = () =>
+        {
+            System.Diagnostics.Debugger.Launch
+            (gemini.Title as string).should_be("Some Name");
+        }
+    ....
+
+You can also use `Oak.Tests\DebuggerShim.cs` to debug a test (which may be a more comfortable workflow if you use ReSharper or TDD.NET.
