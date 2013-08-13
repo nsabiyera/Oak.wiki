@@ -1,6 +1,6 @@
 > Only those who have learned the power of sincere and selfless contribution experience life's deepest joy: true fulfillment.
 
-###You can contribute to Oak without coding :-)
+####Contribute to Oak without coding :-)
 - Any time anyone mentions **Single Page Applications with ASP.NET MVC**, have them take a look at [Oak's Github Page](http://amirrajan.github.com/Oak)
 - Any time anyone mentions **dynamic typing for C#**, have them to look at [Gemini](https://github.com/amirrajan/Oak/wiki/gemini-deep-dive)
 - Dealing with conversations about **Rails vs ASP.NET MVC**? You have an answer now, have them take a look at [Oak's Github Page](http://amirrajan.github.com/Oak)
@@ -47,3 +47,51 @@ Download the following Growl Theme: [Translucent Dark](http://softwarebakery.com
 And set it as your default Growl theme with the following settings:
     
 <img src="http://i.imgur.com/buWyf.png" />
+
+Fork and clone the repository.
+
+    git clone git@github.com:yourusername/Oak.git
+
+In a command prompt that supports ruby. `cd` into the directory
+
+    cd Oak
+
+And install the following ruby gem:
+
+    gem install watchr
+
+Before building Oak, ensure that `sqlcmd` is available in your path
+
+    where sqlcmd
+
+If the command above returns an error, try restarting your computer (so that the `PATH` gets updated). `sqlcmd` (if you installed SQL Express 2012) should be located at:
+
+    c:\Program Files\Microsoft SQL Server\110\Tools\Binn\SQLCMD.EXE
+
+Next run the following command to build the application:
+
+    rake
+
+If all went well, you should see any errors. Then run the following command to generate the Oak databases:
+
+    rake create_db
+
+If you see errors, follow the messages on the screen. You'll get instructions that will help you set your connection strings.
+
+After the commands above have been run, execute all the tests by running:
+
+    rake tests
+
+The tests take a couple of minutes to run (you will not see any output during the test run).
+
+After the tests have run, open `Oak.sln` in Visual Studio.
+
+Start up `Growl For Windows`
+
+And run the following command in a command prompt that supports ruby:
+
+    watchr dev.watchr.rb
+
+The command above starts up a file watchr script that will automatically run tests for you whenever you save a file.
+
+Try it out by opening `Oak\Gemini.cs` and save the file (`ctrl+s`). You should see a Growl notification show up stating that all tests have passed.
