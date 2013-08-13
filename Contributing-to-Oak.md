@@ -10,7 +10,7 @@
 
 ###Setting up your environment
 
-This assumes you are starting from a completely clean slate.  Given that you may not need to run all of these steps.
+This assumes you are starting from a completely clean slate.  Given that, you may not need to run all of these steps.
 
 Install [Chocolatey](https://chocolatey.org/) by running the powershell script below
 
