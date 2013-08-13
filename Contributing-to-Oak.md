@@ -131,7 +131,7 @@ If you ever need to step into the debugger. Use `System.Diagnostics.Debugger.Lau
         }
     ....
 
-You can also use `Oak.Tests\DebuggerShim.cs` to debug a test (which may be a more comfortable workflow if you use ReSharper or TDD.NET.
+You can also use `Oak.Tests\DebuggerShim.cs` to debug a test (which may be a more comfortable workflow if you use ReSharper or TDD.NET).
 
 ###Get Sample Apps Up and Running
 
