@@ -68,6 +68,8 @@ If the command above returns an error, try restarting your computer (so that the
 
     c:\Program Files\Microsoft SQL Server\110\Tools\Binn\SQLCMD.EXE
 
+###Building and Testing Oak
+
 Next run the following command to build the application:
 
     rake
