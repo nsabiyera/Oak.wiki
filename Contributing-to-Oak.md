@@ -1,1 +1,21 @@
-TODO
+> Only those who have learned the power of sincere and selfless contribution experience life's deepest joy: true fulfillment.
+
+###Setting up your environment
+
+This assumes you are starting from a completely clean slate.  Given that you may not need to run all of these steps.
+
+Install [Chocolatey](https://chocolatey.org/) by running the powershell script below
+
+    @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%systemdrive%\chocolatey\bin 
+
+Install ruby using [Chocolatey](https://chocolatey.org/)
+
+    cinst ruby
+
+Install Visual Studio 2012 Express (the Oak solution also work with Visual Studio 2010, so you don't have to run this step if you already have Visual Studio installed)
+
+    cinst VisualStudioExpress2012Web
+
+Install Sql Server 2012 Express with Management Studio (Oak works with Sql Server 2008 also). To avoid some headache with connection strings, be sure to install SQL server as the **default instance as opposed to a ./sqlexpress instance**
+
+    cinst SqlServer2012Express
