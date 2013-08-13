@@ -16,7 +16,7 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
 
 ###Contributing to Oak
 
-Oak is open source software released under MIT and would love your help. [Here are detailed instructions that will help you contributed to Oak](https://github.com/amirrajan/Oak/wiki/Contributing-to-Oak)
+Oak is open source software released under MIT and would love your help. [Here are detailed instructions that will help you contributed to Oak.](https://github.com/amirrajan/Oak/wiki/Contributing-to-Oak)
 
 ###Gemini
 
