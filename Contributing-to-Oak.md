@@ -17,6 +17,8 @@ Install [Chocolatey](https://chocolatey.org/) by running the powershell script b
 
     @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%systemdrive%\chocolatey\bin 
 
+You may have to restart your command prompt after running the command above.
+
 Install ruby using Chocolatey
 
     cinst ruby
