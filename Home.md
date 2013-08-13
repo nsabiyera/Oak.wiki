@@ -14,7 +14,7 @@ Oak brings frictionless development for ASP.NET MVC single page web apps, and br
 - [Using Oak on an existing ASP.NET MVC project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 - [Using components of Oak outside of ASP.NET MVC](https://github.com/amirrajan/Oak/wiki/Using-components-of-Oak-outside-of-ASP.NET-MVC)
 
-###[*Contributing to Oak*](https://github.com/amirrajan/Oak/wiki/Contributing-to-Oak)
+###[_Contributing to Oak_](https://github.com/amirrajan/Oak/wiki/Contributing-to-Oak)
 
 Oak is open source software released under MIT and would love your help (link above to see how you can contribute).
 
