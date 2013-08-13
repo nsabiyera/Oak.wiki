@@ -105,7 +105,7 @@ Try it out by opening `Oak\Gemini.cs` and save the file (`ctrl+s`). You should s
 
 Now open `Oak.Tests\describe_Gemini\accessing_property.cs` and save the file (`ctrl+s`). You should see a Growl notification stating that all tests have passed.
 
-You can `focus` on a set of tests by adding `[Tag("focus"]) to any test class or method.  Doing so will cause only those tests to run _regardless_ of what file you save. Here is an example:
+You can `focus` on a set of tests by adding `[Tag("focus"])` to any test class or method.  Doing so will cause only those tests to run _regardless_ of what file you save. Here is an example:
 
     ....
     in Oak.Tests\describe_Gemini\accessing_property.cs
