@@ -11,7 +11,7 @@
 
 ###Setting up your environment
 
-This assumes you are starting from a completely clean slate.  Given that, you may not need to run all of these steps. If you need help with _any_ of this, **don't hesitate to reach out to me** via (twitter)[https://twitter.com/amirrajan], or email me at ar@amirrajan.net.
+This assumes you are starting from a completely clean slate.  Given that, you may not need to run all of these steps. If you need help with _any_ of this, **don't hesitate to reach out to me** via [twitter](https://twitter.com/amirrajan), or email me at ar@amirrajan.net.
 
 Install [Chocolatey](https://chocolatey.org/) by running the powershell script below
 
