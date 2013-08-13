@@ -1,5 +1,9 @@
 > Only those who have learned the power of sincere and selfless contribution experience life's deepest joy: true fulfillment.
 
+###You can contribute to Oak without coding :-)
+- any time anyone mentions Single Page Applications with ASP.NET MVC, have them take a look at [Oak's Github Page](http://amirrajan.github.com/Oak)
+- any time anyone mentions dynamic typing for C#, tell them to look at [Gemini](
+
 ###Setting up your environment
 
 This assumes you are starting from a completely clean slate.  Given that you may not need to run all of these steps.
