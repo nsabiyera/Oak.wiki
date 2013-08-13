@@ -8,11 +8,15 @@ Install [Chocolatey](https://chocolatey.org/) by running the powershell script b
 
     @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%systemdrive%\chocolatey\bin 
 
-Install ruby using Chocolatey(https://chocolatey.org/)
+Install ruby using Chocolatey
 
     cinst ruby
 
-Install Visual Studio 2012 Express using Chocolatey (the Oak solution also work with Visual Studio 2010, so you don't have to run this step if you already have Visual Studio installed)
+Install ruby DevKit using Chocolatey
+
+    cinst ruby.devkit
+
+Install Visual Studio 2012 Express using Chocolatey (the Oak solution also work with Visual Studio 2010, so you don't have to run this step if you already have Visual Studio 2010 installed)
 
     cinst VisualStudioExpress2012Web
 
