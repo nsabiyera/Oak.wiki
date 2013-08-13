@@ -87,11 +87,11 @@ After the commands above have been run, execute all the tests by running:
 
     rake tests
 
-The tests take a couple of minutes to run (you will not see any output during the test run).
+The tests take a couple of minutes to run (you will not see any output during the test run). If all tests pass, you're good to go!
 
-###Hacking on Oak
+###Working on Oak
 
-After the tests have run, open `Oak.sln` in Visual Studio.
+Open `Oak.sln` in Visual Studio.
 
 Start up `Growl For Windows`
 
