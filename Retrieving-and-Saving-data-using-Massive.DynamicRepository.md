@@ -12,6 +12,7 @@
 - [Retrieving Multiple Records by Where Clause](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#retrieving-multiple-records-by-where-clause)
 - [Pagination](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#pagination)
 - [Ad Hoc Queries](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#ad-hoc-queries)
+- [Stored Procedures](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#stored-procedures)
 - **[Intercepting Retrieval](https://github.com/amirrajan/Oak/wiki/Retrieving-and-Saving-data-using-Massive.DynamicRepository#intercepting-retrieval)**
 
 ###Declaration
@@ -162,6 +163,11 @@ If you need to go right against the metal, and deviate from the table convention
     )";
 
 consider using [Dynamic Model Assocations](https://github.com/amirrajan/Oak/wiki/Adding-associations-using-Oak.DynamicModel)
+
+###Stored Procedures
+You can also call stored procedures using the `Query` method:
+
+    IEnumerable<dynamic> result = blogs.Query("GetRecords @0", "Name");
 
 ###Intercepting Retrieval
 
