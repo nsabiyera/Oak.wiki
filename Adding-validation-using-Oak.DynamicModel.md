@@ -256,8 +256,6 @@ Here are the validation options that are currently available along with sample u
         public User(object dto)
         {
             users = new Users();
-
-            
         }
 
         public IEnumerable<dynamic> Validates()
@@ -294,3 +292,30 @@ Validation can be executed conditionally:
             return This().ItemType == "Digital";
         }
     }
+
+####Creating Your Own Validators
+
+To create your validation, create a class that inherits from `Oak.Validation` and define a `public bool Validate(dynamic entity)` method. The `Validate` method will be given a reference to the entire dynamic object when `IsValid()` is called.
+
+Here is an example of how you can add validation for an empty `Guid`.
+
+    public class GuidNotEmpty : Validation
+    {
+      public GuidNotEmpty(string property) : base(property) { }
+
+      public override void Init(dynamic entity)
+      {
+        base.Init(entity as object);
+
+        if (string.IsNullOrEmpty(ErrorMessage)) ErrorMessage = Property + " is required.";
+      }
+
+      public bool Validate(dynamic entity)
+      {
+        var value = PropertyValueIn(entity);
+
+        return value != Guid.Empty;
+      }
+    }
+
+For other examples of validation, take a look at the [Validations module's source code](https://github.com/amirrajan/Oak/blob/master/Oak/Validation.cs#L175).
