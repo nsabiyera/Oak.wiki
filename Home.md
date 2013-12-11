@@ -79,6 +79,7 @@ DynamicModel's Validations module lets you declare validations for your objects.
 - [Presence](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#presence)
 - [Uniqueness](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#uniqueness)
 - [Conditional Validation](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#conditional-validation)
+- [Creating Your Own Validators](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#creating-your-own-validators)
 
 
 ####**[Change Tracking in DynamicModel](https://github.com/amirrajan/Oak/wiki/Change-tracking-in-Oak.DynamicModel)**
