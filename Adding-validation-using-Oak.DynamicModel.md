@@ -9,6 +9,7 @@
 - [Presence](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#presence) - A book's title is required.
 - [Uniqueness](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#uniqueness) - A username must be unique in the database.
 - [Conditional Validation](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#conditional-validation) - Conditions applied to validations.
+- [Creating Your Own Validators](https://github.com/amirrajan/Oak/wiki/Adding-validation-using-Oak.DynamicModel#creating-your-own-validators)
 
 ##General Usage
 DynamicModel allows you to extend behavior of a class dynamically.  This mechanism is used by Cambium's Validations Module.  A DynamicModel MUST be defined as follows:
