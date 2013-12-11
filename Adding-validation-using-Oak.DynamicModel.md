@@ -296,7 +296,7 @@ Validation can be executed conditionally:
 
 ####Creating Your Own Validators
 
-To create your validation, create a class that inherits from `Oak.Validation` and define a `public bool Validate(dynamic entity)` method. The `Validate` method will be given a reference to the entire dynamic object when `IsValid()` is called.
+To create your own validators, create a class that inherits from `Oak.Validation` and define a `public bool Validate(dynamic entity)` method. The `Validate` method will be given a reference to the entire dynamic object when `IsValid()` is called.
 
 Here is an example of how you can add validation for an empty `Guid`.
 
