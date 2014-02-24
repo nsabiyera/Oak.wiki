@@ -22,7 +22,7 @@ PS: there are some devs that are trying Oak on Mono/Postgres. [Help out if you'd
 
 ###Contributing to Oak
 
-Oak is open source software released under MIT and would love your help. [Here are detailed instructions that will help you contributed to Oak.](https://github.com/amirrajan/Oak/wiki/Contributing-to-Oak)
+Oak is open source software released under MIT and would love your help. [Here are detailed instructions that will help you contribute to Oak.](https://github.com/amirrajan/Oak/wiki/Contributing-to-Oak)
 
 ###Gemini
 
