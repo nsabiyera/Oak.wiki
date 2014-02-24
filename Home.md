@@ -1,7 +1,7 @@
 ##What is Oak?
 Oak brings frictionless development for ASP.NET MVC single page web apps, and brings prototypical and dynamic capabilities C#.
 
-##Oak is Done
+##Oak is Done, Enjoy
 Oak is Done. The code base is tiny (~5,000 LOC), and developers are very happy using it. It's provided solutions to many pain points with building "single page applications" in ASP.NET MVC and C#. So this section puts a nice little bow on Oak. It's done. Enjoy :-) 
 
 PS: there are some devs that are trying Oak on Mono/Postgres. [Help out if you'd like!](https://github.com/amirrajan/Oak/issues/milestones) And Oak could always use some more sample apps. If you'd like to contribute, [here are some ideas](https://github.com/amirrajan/Oak/issues?labels=up-for-grabs&milestone=&page=1&state=open).
