@@ -18,7 +18,6 @@ PS: there are some devs that are trying Oak on Mono/Postgres. [Help out if you'd
 ###Want to Use Oak on an Existing Project?
 - [Using Oak on an existing ASP.NET MVC project](https://github.com/amirrajan/Oak/wiki/Getting-Started)
 - [Using components of Oak outside of ASP.NET MVC](https://github.com/amirrajan/Oak/wiki/Using-components-of-Oak-outside-of-ASP.NET-MVC)
-- [Using Oak on ASP.NET MVC 4](https://github.com/amirrajan/Oak/wiki/Using-Oak-on-ASP.NET-MVC-4)
 
 ###Contributing to Oak
 
