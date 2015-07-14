@@ -5,10 +5,10 @@ I was facing problem in converting collection of dynamic objects from Oak dynami
 I was able to do it with the following code
 
 Controller:
-`_**    ViewData["NextSteps"]=DynamicToJson.Convert(nextStepRepo.All()):**_`
+    ViewData["NextSteps"]=DynamicToJson.Convert(nextStepRepo.All());
 
 View:
-    `_**var nextSteps=JSON.parse(@Html.Raw(Json.Encode(ViewData["NextSteps"])));**_`
+    var nextSteps=JSON.parse(@Html.Raw(Json.Encode(ViewData["NextSteps"])));
 
 Hope this information will be helpful to someone.
 
