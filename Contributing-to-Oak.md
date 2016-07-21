@@ -21,19 +21,20 @@ You may have to restart your command prompt after running the command above.
 
 Install ruby using Chocolatey
 
-    cinst ruby
+    choco install ruby
 
 Install ruby DevKit using Chocolatey
 
-    cinst ruby.devkit
+    choco install ruby.devkit
 
-Install Visual Studio 2012 Express using Chocolatey (the Oak solution also work with Visual Studio 2010, so you don't have to run this step if you already have Visual Studio 2010 installed)
+Install Visual Studio 2015 Community Edition using Chocolatey
 
-    cinst VisualStudioExpress2012Web
+    choco install visualstudio2015community
 
-Install Sql Server 2012 Express with Management Studio using Chocolatey (Oak works with Sql Server 2008 also). To avoid some headache with connection strings, be sure to install SQL server as the **default instance as opposed to a ./sqlexpress instance**
+Install Sql Server 2014 Express with Management Studio using Chocolatey (Oak works with Sql Server 2008 also). To avoid some headache with connection strings, be sure to install SQL server as the **default instance as opposed to a ./sqlexpress instance**
 
-    cinst SqlServer2012Express
+    choco install mssqlserver2014express
+    choco install mssqlservermanagementstudio2014express
 
 Install Growl for Window using Chocolatey, this is how Oak will report errors to you when a build or test fails.
 
