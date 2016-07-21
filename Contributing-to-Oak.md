@@ -38,7 +38,7 @@ Install Sql Server 2014 Express with Management Studio using Chocolatey (Oak wor
 
 Install Growl for Window using Chocolatey, this is how Oak will report errors to you when a build or test fails.
 
-    cinst growl
+    choco install growl
 
 After growl installs, start it up.  This will create the following directory
 
